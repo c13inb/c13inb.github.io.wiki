@@ -153,7 +153,9 @@ no esta vacío.  Su uso:
 El & (ampersand) es una indicación que se escribe al final de un comando para poder continuar escribiendo dentro de la terminal. Por ejemplo:
 
 display 
+
 [[images/imagen.png]] 
+
 &
 
 Abrira la imagen y se podrá continuar trabajando en la terminal.
