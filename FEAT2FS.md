@@ -25,11 +25,11 @@ First, load the backround, subject-space t1 and surface
 now, load the overlay, but taking care to specify the registration needed to go from fMRI subject space to T1 subject space. The registratin is featDirectory ''/reg/freesurfer/anat2exf.register.dat''
 
 
-{{ ::selection_027.png?200 |}}
+[[images/selection_027.png]]
 
 And, to load data that is in standard space onto the subjects surface, for example after comparing two copes of the same subject using a fixed effects model, we need another transformation, this time anat2std.register.dat.
 
-{{ ::feat2fsl:selection_028.png?200 |}}
+[[images/feat2fsl:selection_028.png]]
 
 
 That same transformation can also be used to load the volumes (e.g. zstat1.nii.gz) to overlay on top of brain.mgz of the subject.
