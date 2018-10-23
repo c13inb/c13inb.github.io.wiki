@@ -22,5 +22,4 @@ Pestaña **stats**. Es importante seleccionar aqui el tipo de ICA que queremos r
 Pestaña **post-stats**. En esta ultima sección es posible indtroducir en las secciones "time series model" y "times contrasts model" los archivos .mat y .con respectivamente, los cuales fueron creados con la herramienta GUI en la elaboración del diseño experimental. 
 
 
-{{:gui.png?300|
-}}
+[[images/gui.png]]
