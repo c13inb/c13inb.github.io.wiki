@@ -48,7 +48,7 @@ Como se muestra en la figura, dependiendo de la conexión sera la ip que usaremo
 Para el acceso externo es importante recordar la configuración de redes de la figura anterior. Ya que la puerta de acceso al cluster es **PENFIELD** que tiene la ip `132.248.142.55`. Podemos escribir simplemente `penfield.inb.unam.mx`
 Con esto en mente, presionamos el boton con una estrella amarilla como se muestra en la figura:
 
-![Crear conexión](./data/media/x2go/crearconexion.png)
+[[images/x2go_crearconexion.png]]
 
 Al hacer click se abre la ventana con las opciones de conexión. En ella se configuran tres parametros:
 
@@ -58,7 +58,7 @@ Al hacer click se abre la ventana con las opciones de conexión. En ella se conf
 
 Es importante que el **nombre de la sesión sea descriptivo** y haga referencia al servidor y a la conexión que se realiza.
 
-![Conexión I](./data/media/x2go/configuracionPenfield1.png)
+[[images/x2go_configuracionPenfield1.png]]
 
 Una opción recomendable es el uso de claves `RSA/DSA` esto brinda mayor seguridad al acceder al cluster y evita la necesidad de introducir el password. De lo contrario cada vez que  hagamos *login*  nos pedira el password de nuestra cuenta, de la misma forma que cuando se inicia sesión en los equipos del cluster.
 
@@ -66,13 +66,13 @@ Una opción recomendable es el uso de claves `RSA/DSA` esto brinda mayor segurid
 
 La pestaña conexión permite cambiar la compresión de las imagenes que se envían del servidor al cliente. Si nuestra conexión es lenta podemos mover el nivel a la opción de **MODEM**, sin embargo esto va en detrimento de la calidad de la imagen.
 
-![Conexión II](./data/media/x2go/configuracionPenfield2.png)
+[[images/x2go_configuracionPenfield2.png]]
 
 #### Propiedades
 
 En esta ventana se puede modificar la resolución de inicio, tanto el ancho y el alto de la ventana donde interactuaremos con el servidor, hasta los DPI de la misma. Sin embargo si se abre la ventana como en el ejemplo `800x600` al maximizar la ventana se adapta a la resolución de la pantalla.
 
-![Conexión III](./data/media/x2go/configuracionPenfield3.png)
+![[images/x2go_configuracionPenfield3.png]]
 
 #### Carpetas compartidas
 
@@ -80,15 +80,15 @@ Una opción muy interesante en **X2Go** es la posibilidad de compartir una carpe
 
 Primero seleccionamos la ruta del directorio **LOCAL** y presionamos **Añadir**.
 
-![Conexión IV](./data/media/x2go/configuracionPenfield4.png)
+![[images/x2go_configuracionPenfield4.png]]
 
 Esto agrega la ruta en el panel mayor donde tenemos la opción de **Automontar** la cual podemos seleccionar para que el directorio se monte inmediatamente despues de que accedemos al equipo.
 
-![Conexión V](./data/media/x2go/configuracionPenfield5.png)
+![[images/x2go_configuracionPenfield5.png]]
 
 Una vez configurada la sesión damos **OK** y se guardará la misma. Para abrir la misma solo sera necesario dar click sobre alguna de ellas.
 
-![Varias Conexión](./data/media/x2go/configuracionPenfield5.png)
+![[images/x2go_variasconexiones.png]]
 
 ### Acceso Interno (IP: 172.24.80.X)
 
@@ -114,18 +114,18 @@ Cambios:
 
 Podemos usar una clave **RSA/DSA**, aunque si no se usa de cualquier forma al acceder se nos pedira el password relacionado con el usuario.
 
-![Conexión Interna](./data/media/x2go_config_01.png)
+![[images/x2go_config_01.png]]
 
 
 ## Cerrar sesión
 
 Al terminar de utilizar el equipo se puede salir de dos formas. Cerrando la sessión en el equipo remoto. Primero usamos el boton para cerrar sesión.
 
-![Cerrar sesión](./data/media/x2go/cerrarsesion2.png)
+![[images/x2go_cerrarsesion2.png]]
 
 Esto desplegara la ventana de sesión y ahí seleccionaremos el boton **Logout** para cerrar la sesión.
 
-![Cerrar sesión II](./data/media/x2go/cerrarsesion3.png)
+![[images/x2go_cerrarsesion3.png]]
 
 
 > **CUIDADO:** No debemos apagar, reiniciar, Hibernar o Suspender el equipo. Podría causar un problema al funcionamiento del cluster.
