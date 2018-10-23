@@ -2,7 +2,7 @@ Registrar dos imágenes distintas es muy fácil cuando son del mismo sujeto y ti
 
 Por ejemplo si hacemos un registro lineal con flirt entre la T1 hacia un mapa de ADC, vemos que la parte mas anterior del cuerpo calloso de la T1 (rojos) está más anterior que la del mapa del ADC (grises):
 
-{{ :selection_029.png?300 |}}
+[[images/selection_029.png]]
 
 En esta página vamos a describir una estrategia para lograr el registro entre estas imágenes. Es importante hacer una aclaración: Es prácticamente imposible hacer un registro perfecto entre  imágenes T1 y EPI (algo que es casi garantizado, por ejemplo, entre T1 y T2). Esto es solo una estrategia que ha funcionado moderadamente bien, pero tiene mucho qué mejorar aún. 
 
@@ -68,8 +68,7 @@ applywarp -v
 
 Ahora, si vemos cómo se ve la imagen T1 (rojos) registrada no-linealmente con el mapa de ADC como referencia (gris), vemos que el cuerpo calloso encaja mucho mejor:
 
-{{ :selection_030.png?300 |}}
-
+[[images/selection_030.png]]
 
 Dado que esta es una operación que se realiza frecuentemente, existe un escript en el laboratorio para automatizar la tarea:
 
