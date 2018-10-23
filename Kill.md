@@ -57,16 +57,16 @@ opciones de terminar el procesos, la que aparece por default es suficiente.
 Presionamos enter y el proceso termina. En cuaquier caso para salir de una
 selección se presiona __ESC__. Y para salir del programa se usa la tecla __q__.
 
-![[htop.gif]]
+[[images/htop.gif]]
 
 ### Interfaz gráfica
 
 Si se quiere hacer graficamente, se abre la aplicación __system monitor__ o
 desde la consola `gnome-system-monitor` ahí en la pestaña de procesos se ubica
 el programa y al presionar el segundo botón sobre el proceso aparece la opción
-__kill process__. Un ejemplo:
+__kill process__. Un ejemplo:  
 
-![htop](./data/pages/killgrafico.gif)
+[[images/killgrafico.gif]]  
 
 ## Matar todo lo que puede morir (de tu sesión)
 
