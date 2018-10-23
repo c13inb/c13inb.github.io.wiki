@@ -10,7 +10,7 @@ La imagen original está en tif. La que se anexa aquí está en png por requisit
 Lo primero que hice fue convertirlo a escala de grises desde la línea de comandos utilizando imagemagick
 
 ```
- convert n_opt.png -colorspace gray n_opt_grayscale.png
+ convert [[images/n_opt.png]] -colorspace gray [[images/n_opt_grayscale.png]]
 ```
 [[images/n_opt_grayscale.png]]
 
