@@ -2,27 +2,37 @@
 
 **3D Slicer**
 
-Es un programa gratuito para el análisis de imágenes y visualización científica\\\ [[http://www.slicer.org/|{{3dslicer.png}}]]
+Es un programa gratuito para el análisis de imágenes y visualización científica
+
+[[images/3dslicer.png]]
  
 
 **ITKsnap**
  
-Es un programa para visualización y segmentación de imagenes 3D\\ [[http://www.itksnap.org/pmwiki/pmwiki.php|{{itksnap.png}}]]
+Es un programa para visualización y segmentación de imagenes 3D
+
+ [[images/itksnap.png]]
 
 
 **Volbrain**
 
-Es un sistema de volumetria de imágenes de resonancia magnética en linea\\ [[http://volbrain.upv.es/|{{image10.png}}]]
+Es un sistema de volumetria de imágenes de resonancia magnética en linea 
+
+[[images/image10.png]]
 
 
 **DSI Studio**
  
-Es un programa para análisis, corregistro y visualización de imágenes de difusión\\ [[http://dsi-studio.labsolver.org/|{{dsistudio.png}}]]
+Es un programa para análisis, corregistro y visualización de imágenes de difusión
+
+[[images/dsistudio.png]]
 
 
 **Camino**
 
-Es un programa para procesamiento de imágenes de difusión\\ [[http://cmic.cs.ucl.ac.uk/camino//index.php|{{camino.png}}]]
+Es un programa para procesamiento de imágenes de difusión
+
+ [[images/camino.png]]
 
  
 
@@ -30,7 +40,7 @@ Es un programa para procesamiento de imágenes de difusión\\ [[http://cmic.cs.u
 
 Neurite Orientation Dispersion and Density Imaging (NODDI) is a new diffusion MRI technique for imaging brain tissue microstructure
 
- [[http://www.nitrc.org/projects/noddi_toolbox/|{{noodi.png}}]]
+ [[images/noodi.png]]
 
 
 **Mrtrix3**
