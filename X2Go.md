@@ -37,7 +37,7 @@ En el caso de **Ubuntu** la instalación requiere:
 
 El acceso a los equipos del cluster depende de la red en la que nos encontramos trabajando. 
 
-![cluster](./data/media/x2go/cluster.png)
+[[images/x2go_cluster.png]]
 
 Como se muestra en la figura, dependiendo de la conexión sera la ip que usaremo. Si nos encontramos en ethernet o mediante la red **RII** la conexión a la maquina se hace mediante una ip del tipo `172.24.80.70` *( Ejemplo: Jasper)*. Mientras que de la **RIU** o de **Internet** la conexión se hace a traves `132.248.142.55` *PENFIELD exterior*. Afortunadamente, ya está homologado el nombre de penfield en cualquiera de las dos redes, así que lo recomendable es usar el nombre completo: **`penfield.inb.unam.mx`**.
 
