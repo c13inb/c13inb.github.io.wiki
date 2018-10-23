@@ -57,7 +57,7 @@ opciones de terminar el procesos, la que aparece por default es suficiente.
 Presionamos enter y el proceso termina. En cuaquier caso para salir de una
 selección se presiona __ESC__. Y para salir del programa se usa la tecla __q__.
 
-![htop](./data/pages/htop.gif)
+![[htop.gif]]
 
 ### Interfaz gráfica
 
