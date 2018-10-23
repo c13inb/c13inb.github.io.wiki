@@ -2,8 +2,7 @@ Algo que se requiere muy frecuentemente es extraer el valor de algunos voxeles d
 
 Me interesa sacar el valor de FA en una región del cuerpo calloso. Lo primero es hacer una máscara, y en este caso lo voy a hacer con fslview, aunque se puede hacer con mrview, con freeview, itksnap, matlab, o cualquier cosa que me sepa grabar un archivo nifti con las mismísimas dimensiones que el mapa que quiero consultar. Esta es mi máscara (o región de interes, ROI), y se llama miROI.nii.gz:
 
-{{ :roi_fa.png?300 |}}
-
+[[images/roi_fa.png]]
 
 Ahora quiero sacar el valor promedio de FA de los voxeles dentro del ROI, así como su desviación estándar y el número de voxeles y volumen correspondiente del ROI:
 
