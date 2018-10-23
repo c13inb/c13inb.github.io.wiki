@@ -7,7 +7,7 @@ Este truco te ayudara cuando el GUI de FEAT:
 
 Lo que tienes que hacer es buscar y abrir el archivo desing.fsf que se encuentra en la carpeta nombre.feat o nombre.gfeat (inciso a de la imagen). 
 
-{{:wikidesing.png?2000|}}
+[[images/wikidesing.png]] 
 
 Al abrirlo veras un archivo como el del inciso c de la imagen. Solo fata que realices los cambios especificos que quieras, algunos de estos cambios estan indicados con flechas rojas. Al final guarda los cambios. 
 
