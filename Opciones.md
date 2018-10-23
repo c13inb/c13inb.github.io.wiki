@@ -20,6 +20,6 @@ Los análisis de alto nivel se dividen en dos tipos: segundo y tercer nivel. Los
 En la opción de **Full model setup** tendremos una EV , si tenemos un solo grupo esa columna nos generará la media de todos los inputs que hayamos incluido (se incluyen poniendo un 1 en cada casilla); si tenemos alguna otra variable (ej. edad, respuestas correctas) que nos interese ingresar al modelo se pueden agregar más EVs y en cada input se van colocando sus valores. Si tenemos dos o más grupos, lo indicamos en la columna de **Group** numerando los inputs según el grupo (ej. 1,1,1,1,1,2,2,2,2,2,), además añadimos una EV por cada grupo (separarlos como variables explicativas nos permite hacer contrastes entre ellas, separar las medias, sacar medias considerando la influencia de cada una, etc.). Abajo de los rótulos de EV1, EV2.... hay una casilla para indicar su nombre. 
 En la pestaña de **Contrasts & F-tests**  podemos especificar de qué EV queremos una promedio, ejemplo:   EV1 música , EV2  habla.
 
-[[full_model_setup_3level.png]]
+[[images/full_model_setup_3level.png]]
 
 3. En **Post-stat**s se siguen las mismas indicaciones que para el segundo nivel.
