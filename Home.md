@@ -8,7 +8,7 @@ Repositorio para wiki  y herramientas de los usuarios del MRIlab
 Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  [aquí](https://github.com/rcruces/C-13_wiki_demo/wiki).
 
 ## MRILab Wiki
-**Gollum wiki** https://github.com/gollum/gollum/wiki
+**Gollum wiki** https://github.com/gollum/gollum/wiki  
 Aquí se puede encontrar la información básica para ser usuario de **MRILAB**. 
 
 ### Atención
