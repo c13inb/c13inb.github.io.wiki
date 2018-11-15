@@ -45,7 +45,7 @@ Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fs
 ### [Imágenes Pesadas a Difusión](https://github.com/c13inb/c13inb.github.io/wiki/Difusion)
 Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractografía.
 
-### [Grosor Cortical](?id=grosorcortical)
+### [Grosor Cortical](https://github.com/c13inb/c13inb.github.io/wiki/Grosor-cortical)
 Información acerca del procesamiento de imágenes para la obtención del grosor cortical y otras bondades de **//FreeSurfer//**
 
 ### [[FAQ, Trucos y Alertas]]
