@@ -53,7 +53,7 @@ Preguntas frecuentes
 Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios. 
 
 
-### [Enlaces Interesantes](?id=enlaces) ###
+### [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) ###
 Links externos con diversas herramientas.
 
 ### [[Histología]] ###
