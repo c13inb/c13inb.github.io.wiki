@@ -31,14 +31,14 @@ En esta sección se describe lo que es [home](?id=home). Además hay que conocer
 En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
 
 
-### [Cluster](https://github.com/rcruces/C-13_wiki_demo/wiki/Cluster) ### 
+### [[Cluster]] ### 
 Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
 
-### [Acceso por X2Go](https://github.com/rcruces/C-13_wiki_demo/wiki/X2Go) ###
+### [[Acceso por X2Go]] ###
 
 Uso del programa [X2Go](http://wiki.x2go.org/doku.php) para el acceso remoto al cluster. Tanto dentro como fuera de la red del **INB**.
 
-### [fMRI](https://github.com/rcruces/C-13_wiki_demo/wiki/FMRI)
+### [[fMRI]]
 Aprende a hacer análisis de resonancia funcional y algunas herramientas de [fsl](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/).
 
 
