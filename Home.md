@@ -24,7 +24,7 @@ desmontar__ los equipos que se encuentre en el clúster. De igual forma, siempre
 
 ### [¿Cómo empiezo? ¿Quién es Bash?](https://github.com/c13inb/c13inb.github.io/wiki/Bash) ###
 Bienvenido al **Laboratorio de Imágenes de Resonancia Magnética**. 
-En esta sección se describe lo que es [[home]]. Además hay que conocer a **Bash**, que es un programa informático cuya función es interpretar ordenes; [Basicos](https://github.com/rcruces/C-13_wiki_demo/wiki/Basicos) se encuentra la sintaxis más frecuente que él utiliza. Información para el grupo [BIOINFO](https://github.com/rcruces/C-13_wiki_demo/wiki/Bioinfo).
+En esta sección se describe lo que es [[home]]. Además hay que conocer a **Bash**, que es un programa informático cuya función es interpretar ordenes; [[Basicos]] se encuentra la sintaxis más frecuente que él utiliza. Información para el grupo [[BIOINFO]].
 
 
 ### [Información Básica sobre el Pre-procesamiento de Imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) ###
