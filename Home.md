@@ -34,7 +34,7 @@ En esta sección se encuentran descritos los pasos para manipular los archivos d
 ### [[Cluster]] ### 
 Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
 
-### [[Acceso por X2Go]] ###
+### [Acceso por X2Go ###
 
 Uso del programa [X2Go](http://wiki.x2go.org/doku.php) para el acceso remoto al cluster. Tanto dentro como fuera de la red del **INB**.
 
