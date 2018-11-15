@@ -48,7 +48,7 @@ Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractogr
 ### [Grosor Cortical](?id=grosorcortical)
 Información acerca del procesamiento de imágenes para la obtención del grosor cortical y otras bondades de **//FreeSurfer//**
 
-### [FAQ,  Alertas y Trucos](https://github.com/rcruces/C-13_wiki_demo/wiki/FAQ,-Trucos-y-Alertas)
+### [[FAQ, Trucos y Alertas]]
 Preguntas frecuentes
 Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios. 
 
