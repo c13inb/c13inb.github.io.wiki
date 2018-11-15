@@ -39,10 +39,10 @@ Aquí se explica cómo está organizado el cluster, como se utiliza y los errore
 Uso del programa [[X2Go]] para el acceso remoto al cluster. Tanto dentro como fuera de la red del **INB**.
 
 ### [[fMRI]]
-Aprende a hacer análisis de resonancia funcional y algunas herramientas de [fsl](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/).
+Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
 
 
-### [Imágenes Pesadas a Difusión](?id=difusion)
+### [Imágenes Pesadas a Difusión](https://github.com/c13inb/c13inb.github.io/wiki/Difusion)
 Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractografía.
 
 ### [Grosor Cortical](?id=grosorcortical)
