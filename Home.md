@@ -27,7 +27,7 @@ Bienvenido al **Laboratorio de Imágenes de Resonancia Magnética**.
 En esta sección se describe lo que es [[home]]. Además hay que conocer a **Bash**, que es un programa informático cuya función es interpretar ordenes; [Basicos](https://github.com/rcruces/C-13_wiki_demo/wiki/Basicos) se encuentra la sintaxis más frecuente que él utiliza. Información para el grupo [BIOINFO](https://github.com/rcruces/C-13_wiki_demo/wiki/Bioinfo).
 
 
-### [Información Básica sobre el Pre-procesamiento de Imágenes](?id=image) ###
+### [Información Básica sobre el Pre-procesamiento de Imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) ###
 En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
 
 
