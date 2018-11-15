@@ -1,5 +1,4 @@
-# Welcome to the C-13_wiki_demo wiki!
-![intro](https://farm5.staticflickr.com/4674/24783541397_0aaf0dcf80_z.jpg)  
+# Welcome to Brain Connectivity Laboratory Wiki!
 
 Repositorio para wiki  y herramientas de los usuarios del MRIlab   
 
