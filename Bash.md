@@ -14,7 +14,7 @@ Los [[permisos]] de lectura y escritura se deben de asignar tanto a carpetas com
 
 ## bash - Comandos Básicos ##
 [[basicos]] que permiten la interacción con el sistema.
-El 95% de todos los comandos, trucos y piruetas que **se recomienda que todo integrante del laboratorio sepa están agradablemente compilados en un TUTORIAL de la gente que hace el fsl**, el cual puede consultarse [[http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/scripting/s_0005.htm|aquí]]. **NOTA**, que en ese tutorial utilizan el lenguaje de shell llamado ''sh'', que está localizado en ''/bin/sh'', mientras que en el laboratorio habitualmente utilizamos ''bash'', que está en ''/bin/bash''. Los dos lenguajes hacen prácticamente lo mismo y tienen una sintaxis casi idéntica, con ligeras diferencias que pueden consultarse [[http://superuser.com/questions/125728/what-is-the-difference-between-bash-and-sh|aquí]].
+El 95% de todos los comandos, trucos y piruetas que **se recomienda que todo integrante del laboratorio sepa están agradablemente compilados en un TUTORIAL de la gente que hace el fsl**, el cual puede consultarse [aquí](http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/scripting/). **NOTA**, que en ese tutorial utilizan el lenguaje de shell llamado ''sh'', que está localizado en ''/bin/sh'', mientras que en el laboratorio habitualmente utilizamos ''bash'', que está en ''/bin/bash''. Los dos lenguajes hacen prácticamente lo mismo y tienen una sintaxis casi idéntica, con ligeras diferencias que pueden consultarse [[http://superuser.com/questions/125728/what-is-the-difference-between-bash-and-sh|aquí]].
 
 
 ## bash - Otros comandos ##
