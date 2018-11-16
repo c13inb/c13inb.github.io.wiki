@@ -4,7 +4,7 @@ en general.
 
 
 ## /misc: donde se deben guardar mis imágenes ##
-Si bien /home guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  aquí: [[datos cluster]].
+Mientras que `home` guarda las configuraciones individuales de cada usuario, el almacenamiento de los datos (como las imágenes) debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  aquí: [[datos cluster]].
 
 
 ## Permisos ##
