@@ -1,5 +1,5 @@
 ## /home: ¿Qué es y cómo se usa? ##
-En esta sección se mencionan las mejores prácticas para el uso de [[home]] en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]]
+En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]]
 en general.
 
 
