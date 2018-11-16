@@ -26,4 +26,4 @@ El protocolo ssh permite realizar [[ssh]] con una interacción a nivel de consol
 
 
 ## GIT ##
-[[servido]] es una herramienta que permite el control de versiones de [código fuente](https://en.wikipedia.org/wiki/Source_code).
+[[git]] es una herramienta que permite el control de versiones de [código fuente](https://en.wikipedia.org/wiki/Source_code).
