@@ -11,9 +11,6 @@ Si bien /home guarda las configuraciones individuales de cada usuario el respald
 Los [[permisos]] de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
 
 
-## Grupo de BioInformática (BIOINFO) ## 
-El [[bioinfo]] cuenta con un grupo particular de aplicaciones y variables de entorno específicas que se detallan en este apartado.
-
 
 ## bash - Comandos Básicos ##
 [[basicos]] que permiten la interacción con el sistema.
