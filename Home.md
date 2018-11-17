@@ -1,25 +1,59 @@
 # Welcome to Brain Connectivity Laboratory Wiki!
 
-Repositorio para wiki  y herramientas de los usuarios del MRIlab   
+Repositorio para wiki  y herramientas de los usuarios del MRI-lab   
 
-## Contenido  
-## `/home` ¿Qué es y cómo se usa?
-Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  [aquí](https://github.com/rcruces/C-13_wiki_demo/wiki).
+# Contenido en esta página  
+1. [MRILab Wiki](#mrilab-wiki)  
+1. [Advertencias](#advertencias)  
+1. [Kit de supervivencia](#kit-de-supervivencia)  
+1. [Tutoriales Avanzados](#tutoriales-avanzados)  
 
-## MRILab Wiki
-**Gollum wiki** https://github.com/gollum/gollum/wiki  
-Aquí se puede encontrar la información básica para ser usuario de **MRILAB**. 
+## MRILab Wiki  
+Cualquier persona puede consultar la wiki desde una computadora con acceso a internet. Sin embargo para editarla es necesario tener una cuenta de github y ser collaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx).  
+La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown [revisa aquí](https://guides.github.com/features/mastering-markdown/).  
+  
+> Una aportación muy util en este momento sería agregar una barra lateral multinivel para organizar nuestra wiki como esta [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar)
 
-### Atención
-
->Recuerda que el clúster es un sistema que depende de que los equipos que lo
+## Advertencias  
+> Recuerda que el clúster es un sistema que depende de que los equipos que lo
 forman estén activos y en condiciones adecuadas. 
 
->Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman.
-Sin embargo si se presenta algún problema que no esté contemplado en este wiki
-por favor repórtalo al administrador del sistema. Evita __reiniciar, apagar o
-desmontar__ los equipos que se encuentre en el clúster. De igual forma, siempre es buena práctica hacer **Cerrar Sesión** al terminar el día. A veces no funciona bien el cambio de usuario y podrías perder datos! Acostúmbrate a grabar tu progreso con alta frecuencia para evitar tristes pérdidas.
+> Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman.  
+  
+> Sin embargo si se presenta algún problema que no esté contemplado en este wiki por favor repórtalo al administrador del sistema.  
 
+> Evita **reiniciar**, **apagar** o **desmontar** los equipos que se encuentre en el clúster.  
+
+> De igual forma, siempre es buena práctica hacer **Cerrar Sesión** al terminar el día.  
+
+> A veces no funciona bien el cambio de usuario y podrías perder datos! Acostúmbrate a grabar tu progreso con alta frecuencia para evitar tristes pérdidas.  
+
+> Borra continuamente la papelera de reciclaje  
+
+
+## Kit de supervivencia  
+1. *Aprende a buscar información*
+1. cluster  
+1. login  
+1. /misc  
+1. /home  
+1. bash  
+1. x2go  
+1. Tutoriales básicos de manipulación y procesamiento de imágenes 
+
+
+## Tutoriales Avanzados  
+1. [Grosor Cortical](https://github.com/rcruces/MRI_analytic_tools/tree/master/Freesurfer_preprocessing), por rcruces.  
+1. [Procesamiento DWI](https://github.com/rcruces/MRI_analytic_tools/tree/master/DWI_preprocessing), por rcruces.
+
+## Enlaces externos  
+[Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
+  
+  
+# ----------------------------------------------------------------------------------------
+
+## `/home` ¿Qué es y cómo se usa?
+Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  [aquí](https://github.com/rcruces/C-13_wiki_demo/wiki).
 
 ### [¿Cómo empiezo? ¿Quién es Bash?](https://github.com/c13inb/c13inb.github.io/wiki/Bash) ###
 Bienvenido al **Laboratorio de Imágenes de Resonancia Magnética**. 
@@ -52,18 +86,7 @@ Preguntas frecuentes
 Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios. 
 
 
-### [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) ###
-Links externos con diversas herramientas.
 
 ### [[Histología]] ###
 Links externos con diversas herramientas.
-
-
-# Tutoriales para anexar despues
-## Grosor Cortical  
-[freesurfer](https://github.com/rcruces/MRI_analytic_tools/tree/master/Freesurfer_preprocessing)
-  
-## Procesamiento DWI  
-[DWI_preprocessing](https://github.com/rcruces/MRI_analytic_tools/tree/master/DWI_preprocessing)
-
 
