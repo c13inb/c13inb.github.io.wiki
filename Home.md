@@ -10,25 +10,25 @@ Repositorio para wiki  y herramientas de los usuarios del MRI-lab
 
 ## MRILab Wiki  
 Cualquier persona puede consultar la wiki desde una computadora con acceso a internet. Sin embargo para editarla es necesario tener una cuenta de github y ser collaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx).  
-La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown [revisa aquí](https://guides.github.com/features/mastering-markdown/).  
+La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre [como dominar Markdown revisa aquí](https://guides.github.com/features/mastering-markdown/).  
   
 > Una aportación muy util en este momento sería agregar una barra lateral multinivel para organizar nuestra wiki como esta [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar)
 
 ## Advertencias  
-> Recuerda que el clúster es un sistema que depende de que los equipos que lo
+>  :warning: Recuerda que el clúster es un sistema que depende de que los equipos que lo
 forman estén activos y en condiciones adecuadas. 
 
-> Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman.  
+>  :warning: Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman.  
   
-> Sin embargo si se presenta algún problema que no esté contemplado en este wiki por favor repórtalo al administrador del sistema.  
+>  :warning: Sin embargo si se presenta algún problema que no esté contemplado en este wiki por favor **repórtalo al administrador** del sistema.  
 
-> Evita **reiniciar**, **apagar** o **desmontar** los equipos que se encuentre en el clúster.  
+>  :warning:Evita **reiniciar**, **apagar** o **desmontar** los equipos que se encuentre en el clúster.  
 
-> De igual forma, siempre es buena práctica hacer **Cerrar Sesión** al terminar el día.  
+>  :warning:De igual forma, siempre es buena práctica hacer **Cerrar Sesión** al terminar el día.  
 
-> A veces no funciona bien el cambio de usuario y podrías perder datos! Acostúmbrate a grabar tu progreso con alta frecuencia para evitar tristes pérdidas.  
+>  :warning: A veces no funciona bien el cambio de usuario y podrías perder datos! Acostúmbrate a **grabar tu progreso** con alta frecuencia para evitar tristes pérdidas.  
 
-> Borra continuamente la papelera de reciclaje  
+>  :warning: **Borra** continuamente la papelera de reciclaje  
 
 
 ## Kit de supervivencia  
