@@ -50,7 +50,7 @@ forman estén activos y en condiciones adecuadas.
 [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
   
   
-# ----------------------------------------------------------------------------------------
+# -------------------------------------------------
 
 ## `/home` ¿Qué es y cómo se usa?
 Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  [aquí](https://github.com/rcruces/C-13_wiki_demo/wiki).
