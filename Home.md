@@ -12,7 +12,7 @@ Repositorio para wiki  y herramientas de los usuarios del MRI-lab
 Cualquier persona puede consultar la wiki desde una computadora con acceso a internet. Sin embargo para editarla es necesario tener una cuenta de github y ser collaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx).  
 La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre [como dominar Markdown revisa aquí](https://guides.github.com/features/mastering-markdown/).  
   
-> Una aportación muy util en este momento sería agregar una barra lateral multinivel para organizar nuestra wiki como esta [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar)
+> Una aportación muy util en este momento sería agregar una barra lateral multi-nivel para organizar nuestra wiki como esta [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar)
 
 ## Advertencias  
 >  :warning: Recuerda que el clúster es un sistema que depende de que los equipos que lo
