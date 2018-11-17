@@ -1,4 +1,4 @@
-# Welcome to Brain Connectivity Laboratory Wiki!
+# Bienvenidos a la MRI-lab Wiki!
 
 Repositorio para wiki  y herramientas de los usuarios del MRI-lab   
 
