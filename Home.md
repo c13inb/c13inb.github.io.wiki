@@ -33,7 +33,7 @@ forman estén activos y en condiciones adecuadas.
 
 ## Kit de supervivencia  
 1. *Aprende a buscar información*
-1. cluster  
+1. [[Cluster]]  
 1. login  
 1. /misc  
 1. /home  
