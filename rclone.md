@@ -27,6 +27,8 @@ dropbox_mount=/misc/mansfield/lconcha/nobackup/mnt_dropbox
 mkdir $dropbox_mount
 ```
 >  :warning: La carpeta está adentro de una carpeta llamada **`nobackup`**. Ya sabes por qué, verdad? Si no sabes, consulta la entrada de [[Datos]]
+>  :warning: Si alguna vez lconcha se encuentra una carpeta montada en algún lugar _respaldable_ habrá [consecuencias graves](https://media.giphy.com/media/R9mjMprUWLGRq/giphy.gif).
+
 
 2. Monto Dropbox en `dropbox_mount`:
 ```
