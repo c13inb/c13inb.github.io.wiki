@@ -42,7 +42,8 @@ forman estén activos y en condiciones adecuadas.
 1. /home  
 1. bash  
 1. x2go  
-1. Tutoriales básicos de manipulación y procesamiento de imágenes 
+1. Tutoriales básicos de manipulación y procesamiento de imágenes
+1. Montar dropbox y similares con [[rclone]] 
 
 
 ## Tutoriales Avanzados  
