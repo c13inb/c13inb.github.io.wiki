@@ -8,7 +8,7 @@ El respaldo de los datos se realiza de manera continua. En general los datos
 que se tienen en `home` (/home/inb/usuarios) y los que se encuentran
 en `misc` de todas las maquinas, son el objetivo principal
 del sistema de respaldo. Y como ya se ha mencionado lo mejor para los
-directorios de la carpeta [home](?id=home) es no utilizarlo para archivos de
+directorios de la carpeta [/home](https://computernewage.com/2015/06/14/el-arbol-de-directorios-de-linux-al-detalle-que-contiene-cada-carpeta/#home) es no utilizarlo para archivos de
 grandes dimensiones. Por el contrario en la carpeta
 `/misc/equipo` se pueden colocar los datos que se esten
 usando en los análisis. 
