@@ -6,11 +6,11 @@
 
 El respaldo de los datos se realiza de manera continua. En general los datos
 que se tienen en [home](?id=home) (/home/inb/usuarios) y los que se encuentran
-en [datos](?id=datoscluster) de todas las maquinas, son el objetivo principal
+en [misc](?id=datoscluster) de todas las maquinas, son el objetivo principal
 del sistema de respaldo. Y como ya se ha mencionado lo mejor para los
 directorios de la carpeta [home](?id=home) es no utilizarlo para archivos de
 grandes dimensiones. Por el contrario en la carpeta
-[/datos/equipo](?id=datoscluster) se pueden colocar los datos que se esten
+[/misc/equipo](?id=datoscluster) se pueden colocar los datos que se esten
 usando en los análisis. 
 
 ### DICOM'S
