@@ -4,6 +4,8 @@ Todas las máquinas del cluster ya tienen instalado rclone. Para verificarlo, es
 
 En la [página de rclone](https://rclone.org/overview/) encontrarás instrucciones sobre cómo montar una gran variedad de servicios. Todos son similares, así que aquí pondremos el ejemplo de cómo configurar Dropbox y cómo montarlo. Asumimos, por supuesto, que ya tienes cuenta en dropbox.
 
+
+# Configuración de rclone
 1. Configuramos rclone
 `rclone config`
 2. Seleccionamos `New remote`. Lo bautizaremos como `dropbox` (ojo, sensible a mayúsculas/minúsculas, yo decidí en minúsculas).
@@ -12,8 +14,28 @@ En la [página de rclone](https://rclone.org/overview/) encontrarás instruccion
 5. Cuando pregunta si queremos `auto config` le decimos que `y`. 
 
 6. Se abrirá nuestro navegador de internet de manera mágica, con una pantalla como:
-![](https://github.com/c13inb/c13inb.github.io/blob/master/images/rclone_dropbox_config.png)
+![snapshot](https://github.com/c13inb/c13inb.github.io/blob/master/images/rclone_dropbox_config.png)
 
 7. Finalmente le decimos que `y` a cuando nos pregunte si todo está bien.
 8. Salimos de la configuración con `q`.
 
+
+# Montar Dropbox mediante rclone
+1. Designamos un lugar dónde montarlo y creamos el directorio, en caso necesario. En mi caso, montaré en `/misc/mansfield/lconcha/nobackup/mnt_dropbox`. Para facilitarme la vida, corro estos comandos:
+```
+dropbox_mount=/misc/mansfield/lconcha/nobackup/mnt_dropbox
+mkdir $dropbox_mount
+```
+>  :warning: La carpeta está adentro de una carpeta llamada **`nobackup`**. Ya sabes por qué, verdad? Si no sabes, consulta la entrada de [[Datos]]
+
+2. Monto Dropbox en `dropbox_mount`:
+```
+rclone mount dropbox: $dropbox_mount
+```
+ 
+Se tarda unos segundos, pero ahora ya podemos ver los archivos adentro de esa carpeta, utilizando la terminal o cualquier gestor de archivos. Nota que el comando se queda _colgado_, eso quiere decir que está montado dropbox. Si cancelas ese comando, se desmonta dropbox.
+
+3. Desmontar es fácil. Simplemente tecleamos `Ctrl+c` en la terminal. Si alguna vez te da algún problema, la manera manual de desmontar es:
+```
+fusermount -u $dropbox_mount
+```
