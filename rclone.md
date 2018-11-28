@@ -1,0 +1,19 @@
+[rclone](https://rclone.org/) te permite montar tu dropbox, google drive, amazon S3 y servicios similares como una carpeta local en linux!
+
+Todas las máquinas del cluster ya tienen instalado rclone. Para verificarlo, escribe `rclone` en la terminal y debería mostrar las instrucciones y opciones. Si no lo hace, entonces avisa.
+
+En la [página de rclone](https://rclone.org/overview/) encontrarás instrucciones sobre cómo montar una gran variedad de servicios. Todos son similares, así que aquí pondremos el ejemplo de cómo configurar Dropbox y cómo montarlo. Asumimos, por supuesto, que ya tienes cuenta en dropbox.
+
+# Configuramos rclone
+`rclone config`
+Seleccionamos `New remote`
+Lo bautizaremos como `dropbox` (ojo, sensible a mayúsculas/minúsculas, yo decidí en minúsculas).
+Aparecerá la lista de servicios que rclone conoce. Selecciono el número que corresponde a dropbox.
+Luego nos pregunta por `client_id`, y lo dejamos en blanco (presionamos Enter), y lo mismo para `client_secret`. Cuando nos pregunte si queremos entrar a advanced config le decimos que `n` (o sea _nel_, en español). Y cuando pregunta si queremos `auto config` le decimos que `y`. 
+
+Se abrirá nuestro navegador de internet de manera mágica, con una pantalla como:
+![](images/rclone_dropbox_config.png)
+
+Finalmente le decimos que `y` a cuando nos pregunte si todo está bien.
+Salimos de la configuración con `q`.
+
