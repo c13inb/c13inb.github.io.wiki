@@ -9,7 +9,7 @@ Repositorio para wiki  y herramientas de los usuarios del MRI-lab
 1. [Tutoriales Avanzados](#tutoriales-avanzados)  
 
 ## MRILab Wiki  
-Cualquier persona puede consultar la wiki desde una computadora con acceso a internet. Sin embargo para editarla es necesario tener una cuenta de github y ser collaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx).  
+Cualquier persona puede consultar la wiki desde una computadora con acceso a internet. Sin embargo para editarla es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx).  
 La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre [como dominar Markdown revisa aquí](https://guides.github.com/features/mastering-markdown/).  
 1. Si ya esta en la wiki  
 1. Si aprendes algo nuevo wiki  
