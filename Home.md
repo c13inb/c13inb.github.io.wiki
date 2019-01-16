@@ -1,6 +1,6 @@
 # Bienvenidos a la MRI-lab Wiki!
 
-Repositorio para wiki  y herramientas de los usuarios del MRI-lab   
+Bienvenido a la wiki del **Laboratorio de Imágenes de Resonancia Magnética**. Esta página contiene repositorio para la wiki  y herramientas de los usuarios del MRI-lab.   
 
 # Contenido en esta página  
 1. [MRILab Wiki](#mrilab-wiki)  
@@ -13,16 +13,14 @@ Cualquier persona puede consultar la wiki desde una computadora con acceso a int
 La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre [como dominar Markdown revisa aquí](https://guides.github.com/features/mastering-markdown/).  
 1. Si ya esta en la wiki  
 1. Si aprendes algo nuevo wiki  
-   
-  
-> Una aportación muy util en este momento sería agregar una barra lateral multi-nivel para organizar nuestra wiki como esta [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar)
+
 
 ## Advertencias  
 >  :warning: Recuerda que el clúster es un sistema que depende de que los equipos que lo
-forman estén activos y en condiciones adecuadas. 
+forman estén activos y en condiciones adecuadas.
 
 >  :warning: Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman.  
-  
+
 >  :warning: Sin embargo si se presenta algún problema que no esté contemplado en este wiki por favor **repórtalo al administrador** del sistema.  
 
 >  :warning:Evita **reiniciar**, **apagar** o **desmontar** los equipos que se encuentre en el clúster.  
@@ -38,12 +36,12 @@ forman estén activos y en condiciones adecuadas.
 1. *Aprende a buscar información*
 1. [[Cluster]]  
 1. login  
-1. /misc  
-1. /home  
-1. bash  
-1. x2go  
+1. [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster)
+1. [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki)
+1. [[Bash]]  
+1. [[X2Go]]
 1. Tutoriales básicos de manipulación y procesamiento de imágenes
-1. Montar dropbox y similares con [[rclone]] 
+1. Montar dropbox y similares con [[rclone]]
 
 
 ## Tutoriales Avanzados  
@@ -52,23 +50,22 @@ forman estén activos y en condiciones adecuadas.
 
 ## Enlaces externos  
 [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
-  
-  
+
+
 # -------------------------------------------------
 
 ## `/home` ¿Qué es y cómo se usa?
-Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster. Información  [aquí](https://github.com/rcruces/C-13_wiki_demo/wiki).
+En esta sección se describe lo que es [`/home`](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki). Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster.
 
 ### [¿Cómo empiezo? ¿Quién es Bash?](https://github.com/c13inb/c13inb.github.io/wiki/Bash) ###
-Bienvenido al **Laboratorio de Imágenes de Resonancia Magnética**. 
-En esta sección se describe lo que es [[home]]. Además hay que conocer a **Bash**, que es un programa informático cuya función es interpretar ordenes; [[Basicos]] se encuentra la sintaxis más frecuente que él utiliza. Información para el grupo [[BIOINFO]].
+**Bash** que es un programa informático cuya función es interpretar ordenes. En la sección [[Basicos]] se encuentra la sintaxis más frecuente que es utilizada. Información para el grupo [[BIOINFO]].
 
 
 ### [Información Básica sobre el Pre-procesamiento de Imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) ###
 En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
 
 
-### [[Cluster]] ### 
+### [[Cluster]] ###
 Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
 
 ### [Acceso por X2Go](https://github.com/c13inb/c13inb.github.io/wiki/X2Go) ###
@@ -87,10 +84,9 @@ Información acerca del procesamiento de imágenes para la obtención del grosor
 
 ### [[FAQ, Trucos y Alertas]]
 Preguntas frecuentes
-Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios. 
+Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios.
 
 
 
 ### [[Histología]] ###
 Links externos con diversas herramientas.
-
