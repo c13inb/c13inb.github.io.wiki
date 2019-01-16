@@ -33,15 +33,22 @@ forman estén activos y en condiciones adecuadas.
 
 
 ## Kit de supervivencia  
-1. *Aprende a buscar información*
-1. [[Cluster]]  
-1. login  
-1. [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster)
-1. [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki)
-1. [[Bash]]  
-1. [[X2Go]]
-1. Tutoriales básicos de manipulación y procesamiento de imágenes
-1. Montar dropbox y similares con [[rclone]]
++ *Aprende a buscar información*
++ [[Cluster]]. Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
++ login  
++ [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki). En esta sección se describe lo que es la carpeta `/home`.
++ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster). Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
++ [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes. En la sección [[Basicos]] se encuentra la sintaxis más frecuente utilizada.
++ [[X2Go]]. Uso del programa **X2Go** para el acceso remoto al cluster. Tanto desde adentro como afuera de la red del **INB**.
++ [Tutoriales básicos de manipulación y procesamiento de imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
++ [fMRI](https://github.com/c13inb/c13inb.github.io/wiki/FMRI). Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
++ [Imágenes Pesadas a Difusión](https://github.com/c13inb/c13inb.github.io/wiki/Difusion)
+Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractografía.
++ [Grosor Cortical](https://github.com/c13inb/c13inb.github.io/wiki/Grosor-cortical) Información acerca del procesamiento de imágenes para la obtención del grosor cortical y otras bondades de **//FreeSurfer//**
++ Montar dropbox y similares con [[rclone]]
++ [[FAQ, Trucos y Alertas]] Preguntas frecuentes. Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios.
+
++ Información adicional para el grupo [[BIOINFO]].
 
 
 ## Tutoriales Avanzados  
@@ -49,44 +56,5 @@ forman estén activos y en condiciones adecuadas.
 1. [Procesamiento DWI](https://github.com/rcruces/MRI_analytic_tools/tree/master/DWI_preprocessing), por rcruces.
 
 ## Enlaces externos  
-[Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
-
-
-# -------------------------------------------------
-
-## `/home` ¿Qué es y cómo se usa?
-En esta sección se describe lo que es [`/home`](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki). Si bien `/home` guarda las configuraciones individuales de cada usuario el respaldo de los datos, como las imágenes debe realizarse en un directorio diferente, con el fin de mejorar el uso del cluster.
-
-### [¿Cómo empiezo? ¿Quién es Bash?](https://github.com/c13inb/c13inb.github.io/wiki/Bash) ###
-**Bash** que es un programa informático cuya función es interpretar ordenes. En la sección [[Basicos]] se encuentra la sintaxis más frecuente que es utilizada. Información para el grupo [[BIOINFO]].
-
-
-### [Información Básica sobre el Pre-procesamiento de Imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) ###
-En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
-
-
-### [[Cluster]] ###
-Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
-
-### [Acceso por X2Go](https://github.com/c13inb/c13inb.github.io/wiki/X2Go) ###
-
-Uso del programa [[X2Go]] para el acceso remoto al cluster. Tanto dentro como fuera de la red del **INB**.
-
-### [[fMRI]]
-Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
-
-
-### [Imágenes Pesadas a Difusión](https://github.com/c13inb/c13inb.github.io/wiki/Difusion)
-Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractografía.
-
-### [Grosor Cortical](https://github.com/c13inb/c13inb.github.io/wiki/Grosor-cortical)
-Información acerca del procesamiento de imágenes para la obtención del grosor cortical y otras bondades de **//FreeSurfer//**
-
-### [[FAQ, Trucos y Alertas]]
-Preguntas frecuentes
-Apuntes sobre algunas tareas que a los usuarios les han costado trabajo y no quiere que se les olviden, y para que potencialmente les sean útiles a otros usuarios.
-
-
-
-### [[Histología]] ###
-Links externos con diversas herramientas.
++ [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
++ [[Histología]] Links externos con diversas herramientas.
