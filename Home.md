@@ -15,7 +15,7 @@ Te invitamos a apoyar el desarrollo de esta wiki con:
 1. Si deseas complementar o corregir alguna entrada que ya está en la wiki.  
 1. Si aprendes algo nuevo y lo quieres incluir en esta wiki para que los demás podamos aprenderlo también.
 
-Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx). La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre [como dominar Markdown revisa aquí](https://guides.github.com/features/mastering-markdown/).  
+Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx). La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown revisa este [tutorial](https://guides.github.com/features/mastering-markdown/).  
 
 
 ## Advertencias  
@@ -36,9 +36,10 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 + *Aprende a buscar información*
 + [[Cluster]]. Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
 + login  
-+ [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki). En esta sección se describe lo que es la carpeta `/home`.
-+ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster). Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
++ [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
++ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster): *Donde guardar mis datos*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
 + [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes. En la sección [[Basicos]] se encuentra la sintaxis más frecuente utilizada.
++ [[permisos]]. Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
 + [[X2Go]]. Uso del programa **X2Go** para el acceso remoto al cluster, tanto desde adentro como afuera de la red del **INB**.
 + [Tutoriales básicos de manipulación y procesamiento de imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
 + [fMRI](https://github.com/c13inb/c13inb.github.io/wiki/FMRI). Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
