@@ -23,7 +23,7 @@ Este comando se puede modificar en el caso de que se quiera usar la interfaz gr�
 >  __Nota:__   
  Este comando permite el uso de programas en modo gráfico. Sin embargo la velocidad de conexión entre los equipos debe ser rapida. De lo contrario la interfaz es muy lenta. Incluso puede ejecutarse fuera de la red interna pero nuevamente sera muy lenta la interacción si la conexión es de baja velocidad.
 
-Si se desea crear un tunnel se usa el comando 
+Si se desea crear un tunnel se usa el comando
 
     ssh -D ##### usuario@equipo
 
@@ -82,8 +82,9 @@ Para hacer las transferencias a traves de ssh:
 ## Para copiar la carpeta completa del equipo remoto a la carpeta local
 
     rsync -e 'ssh' usuario@equipo:/carpetaorigen /carpetadestino/
-  
 
 
-## [ssh-keygen](https://github.com/rcruces/C-13_wiki_demo/wiki/Keygen)
+
+# ssh-keygen
 Es un utilidad que permite generar, administrar y convertir llaveros de autentificación para el protocolo ssh.
+Por el momento habrá que revisar este link [generating ssh key gen]()
