@@ -22,9 +22,9 @@ Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser c
 Recuerda que el clúster es un sistema que depende de que los equipos que lo forman estén activos y en condiciones adecuadas.
 >  :warning:Evita **reiniciar**, **apagar** o **desmontar** los equipos que se encuentre en el clúster.  
 
->  :warning:De igual forma, siempre es buena práctica hacer **Cerrar Sesión** al terminar el día.  
+>  :warning:Siempre es buena práctica hacer **Cerrar Sesión** al terminar el día.  
 
->  :warning: A veces no funciona bien el cambio de usuario y podrías perder datos! Acostúmbrate a **grabar tu progreso** con alta frecuencia para evitar tristes pérdidas.  
+>  :warning: A veces no funciona bien el cambio de usuario y podrías perder datos. Acostúmbrate a **grabar tu progreso** con alta frecuencia para evitar tristes pérdidas.  
 
 >  :warning: **Borra** continuamente la papelera de reciclaje  
 
@@ -38,7 +38,7 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 + login  
 + [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
 + [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster): *Donde guardar mis datos*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
-+ [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes. En la sección [[Basicos]] se encuentra la sintaxis más frecuente utilizada.
++ [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes.
 + [[permisos]]. Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
 + [[X2Go]]. Uso del programa **X2Go** para el acceso remoto al cluster, tanto desde adentro como afuera de la red del **INB**.
 + [Tutoriales básicos de manipulación y procesamiento de imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
