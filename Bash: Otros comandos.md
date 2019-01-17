@@ -25,4 +25,4 @@ El siguiente ejemplo te permite encontrar una palabra (**string**) dentro de un 
 ``` bash
 grep -nr Mi_Palabra* ./
 ```
-[comprimir][[Bash:Comprimir]]
+[comprimir][Bash:Comprimir]
