@@ -3,7 +3,7 @@ Los [[permisos]] de archivos determinan los usuarios que pueden interactuar con
 éstos. Quién puede modificar, borrar o mover los mismos.
 
 ## Comprimir ##
-[Comprimir](Bash:Comprimir.md): sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
+[Comprimir](../Bash:Comprimir): sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
 
 ## Matar procesos ##
 Bash tiene diversas formas de hacer [[kill]] para terminar comandos y procesos en ejecución.
