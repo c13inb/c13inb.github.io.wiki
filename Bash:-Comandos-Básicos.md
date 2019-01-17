@@ -1,31 +1,10 @@
-#Comandos Básicos de Bash
-
-Bash es un interprete de comandos que viene por defecto en los sistemas **Linux
-y Mac**.  Como su nombre lo indica este programa interpreta ordenes que el
-sistema operativo llevará a cabo. Permite un control de las tareas comunes del
-sistema y es de gran utilidad para la automatización de tareas.  Sin embargo
-dado que el **shell bash** requiere el manejo fluido comandos, la curva de
-aprendizaje suele ser lenta. Con la intención de facilitar su uso aquí se
-listan los comandos mas comunes para las tareas cotidianas y que son la base
-para el trabajo con **bash**.</markdown> Si te interesa, [[http://es.wikipedia.org/wiki/Comandos_Bash|aquí]] hay una lista más amplia. <markdown> 
-
-## Consideraciones generales
-
-* Bash diferencia entre minúsculas y mayúsculas. 
-
-* Cuando un comando incluye argumentos suele separarlos con un espacio del comando y van precedidos por un guión. Esta organización es extensiva a casi todos los
-comandos en bash. Aunque en ocasiones los comandos pueden no llevar guión.
-
-* Los comandos aquí mencionados dependen de los [[permisos]] de archivo y
- directorios que se ejecuten, ejecutandose unicamente en los directorios y archivos donde tengamos permiso.
-
 ## man 
 
-Uno de los comandos mas importantes es **man**. 
+Uno de los comandos mas importantes es **man**.
 
 Ya que este comando cuando se usa antes de casi cualquier otro comando presenta una
 resumen de las funciones del comando, así como los argumentos disponibles para
-el comando e incluso ejemplos. 
+el comando e incluso ejemplos.
 
      man ls
 
@@ -69,7 +48,7 @@ en especial durante el envío de trabajos al clúster la
 
 
 ## mkdir = make directory
- 
+
 Para crear un directorio se usa el comando **mkdir** seguido del nombre que
 recibe el directorio, si se usan espacios en el nombre estos deben de llevar un
 símbolo de escape (\\), de lo contrario se crearan tantos directorios como
@@ -91,7 +70,7 @@ Creará un directorio con el nombre **"mi directorio"**.
 
 **rm** es un comando importante y poderoso que se debe usar con cuidado. Puede
 usar comodines como __*__ y __?__ lo que permite borrar archivos que coincidan con un
-patrón. 
+patrón.
 
 ##### Esta línea borrara el archivo miarchivo.txt
 
@@ -147,14 +126,14 @@ Permite borrar directorios, sin embargo no puede hacerlo cuando el directorio
 no esta vacío.  Su uso:
 
       rmdir mydirectorio
-  
-## & 
+
+## &
 
 El & (ampersand) es una indicación que se escribe al final de un comando para poder continuar escribiendo dentro de la terminal. Por ejemplo:
 
-display 
+display
 
-[[images/imagen.png]] 
+[[images/imagen.png]]
 
 &
 
@@ -175,5 +154,4 @@ Para navergar o listar los archivos puedes utilizar un punto o dos puntos:
       ../.. dos directorios arriba
       ../../.. etc etc.
 
-Tratar de no usar espacios para los nombres de tus archivos y hay que tener cuidado con las diagonales // 
-
+Tratar de no usar espacios para los nombres de tus archivos y hay que tener cuidado con las diagonales //

@@ -24,3 +24,7 @@ GrepFind es una herramienta muy poderosas para busqueda y otros procesos en linu
 El siguiente ejemplo te permite encontrar una palabra (**string**) dentro de un directorio seleccionado:
 ``` bash
 grep -nr Mi_Palabra* ./
+```
+
+## ssh - Security Shell ##
+El protocolo **ssh** permite realizar acceso remoto con una interacción a nivel de consola o mediante interfaces gráficas. Puede ver una guia básica en esta wiki en [[ssh]].
