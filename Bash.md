@@ -1,3 +1,4 @@
+Bash (Bourne-again shell) es un programa informático, cuya función consiste en interpretar órdenes, y un lenguaje de consola (Más info en [Wikipedia](https://es.wikipedia.org/wiki/Bash)).
 
 ## bash - Comandos Básicos ##
 En la sección [[basicos]] se encuntran una serie de comandos básicos frequentemente utilizados en bash que permiten la interacción con el sistema.
