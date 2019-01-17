@@ -1,11 +1,12 @@
-# Gestion de procesos y del sistema
+
 ## top
 Muestra los procesos que se están ejecutando y permite matarlos
-htop
-Un programa que permite observar los procesos activos, 
 
-##htop
-El comando `htop` inicia esta interfaz en la cual nos desplazamos con las flechas arriba y abajo. El comando tiene mas opciones de control. Sin embargo nos pueden interesar dos, F6 que permite seleccionar el orden en el que se presentan los procesos, son de especial interes el arreglo por __USER__, __CPU%__ y __MEM%__.
+## htop
+**htop** una versión mas avanzadad de  **top** que permite observar los procesos activos,
+
+El comando `htop` inicia esta interfaz en la cual nos desplazamos con las flechas arriba y abajo. El comando tiene mas opciones de control. Sin embargo nos pueden interesar dos: F6 que permite seleccionar el orden en el que se presentan los procesos, y F9 para terminar los procesos.
+Son de especial interes el arreglo por __USER__, __CPU%__ y __MEM%__.
 
 ##ps
 Muestra la lista de procesos del usuario.
@@ -13,7 +14,7 @@ Este comando es util en varias cuestiones por ejemplo nos puede mostrar los proc
 Parametros:
 
      -a Muestra todos los procesos con un control, este comando no solo muestra datos del usario actual.
-     -r Muestra procesos que solo estan en ejecucion 
+     -r Muestra procesos que solo estan en ejecucion
      -x Muestra procesos los cuales la termina no tiene control.
      -u Muestra los procesos del propio usuario (owner process)
      -l Muestra los datos en formato de una lista larga
@@ -31,5 +32,3 @@ Muestra el espacio libre de los discos/dispositivos. Legible a humanos (-h)
 Indica si hay respuesta por parte del servidor
 
       ping mansfield
-
-### El monitoreo del sistema es una actividad adjunta al uso del [cluster](?id=start)
