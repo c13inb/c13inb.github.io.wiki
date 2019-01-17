@@ -1,22 +1,18 @@
-## man 
+## man
 
 Uno de los comandos mas importantes es **man**.
 
-Ya que este comando cuando se usa antes de casi cualquier otro comando presenta una
-resumen de las funciones del comando, así como los argumentos disponibles para
-el comando e incluso ejemplos.
+Ya que este comando cuando se usa antes de casi cualquier otro comando presenta una resumen de las funciones del comando, así como los argumentos disponibles para el comando e incluso ejemplos.
 
      man ls
 
 ## ls = list
 
-Enlista los archivos y directorios que se encuentran en el directorio actual,
-una forma de uso es la siguiente:
+Enlista los archivos y directorios que se encuentran en el directorio actual, una forma de uso es la siguiente:
 
      ls -alh
 
-El comando puede usar argumentos que en general llevan un espacio con respecto
-al comando y van precedidos por un guión . En este caso los argumentos son :
+El comando puede usar argumentos que en general llevan un espacio con respecto al comando y van precedidos por un guión . En este caso los argumentos son :
 
 -a
 :     argumento que lista todos los archivos, incluso los archivos ocultos
@@ -42,17 +38,13 @@ Este comando  permite el cambio de directorio, acepta rutas relativas y rutas ab
     cd ~/    # Cambia al directorio home
     cd ../   # Cambiar al directorio superior
 
-Para navegar con el comando cd, es necesario conocer la estructura del sistema,
-en especial durante el envío de trabajos al clúster la
+Para navegar con el comando cd, es necesario conocer la estructura del sistema, en especial durante el envío de trabajos al clúster la
 [disponibilidad](?id=datos) de los datos es muy importante.
 
 
 ## mkdir = make directory
 
-Para crear un directorio se usa el comando **mkdir** seguido del nombre que
-recibe el directorio, si se usan espacios en el nombre estos deben de llevar un
-símbolo de escape (\\), de lo contrario se crearan tantos directorios como
-palabras separadas le sigan al comando **mkdir**
+Para crear un directorio se usa el comando **mkdir** seguido del nombre que recibe el directorio, si se usan espacios en el nombre estos deben de llevar un símbolo de escape (\\), de lo contrario se crearan tantos directorios como palabras separadas le sigan al comando **mkdir**
 
     mkdir midirectorio
 
@@ -68,9 +60,7 @@ Creará un directorio con el nombre **"mi directorio"**.
 
 ## rm = remove
 
-**rm** es un comando importante y poderoso que se debe usar con cuidado. Puede
-usar comodines como __*__ y __?__ lo que permite borrar archivos que coincidan con un
-patrón.
+**rm** es un comando importante y poderoso que se debe usar con cuidado. Puede usar comodines como __*__ y __?__ lo que permite borrar archivos que coincidan con un patrón.
 
 ##### Esta línea borrara el archivo miarchivo.txt
 
@@ -82,18 +72,11 @@ patrón.
 
 
 > **PRECAUCIÓN**   
->  Este comando no permite el borrado de directorios por si mismo
-(ver [rmdir](#rmdir)), a menos que se use el argumento **-r**, que permite
-borrar recursivamente los archivos al interior del directorio y el directorio.
-Además si se usa la opción **-f** se fuerza el borrado de todos los archivos y
-evita la participación del usuario.  Además el borrado con este comando es casi
-permanente, a diferencia del borrado en la interfaz gráfica donde los archivos
-se mueven al directorio **Trash**.
+>  Este comando no permite el borrado de directorios por si mismo (ver [rmdir](#rmdir)), a menos que se use el argumento **-r**, que permite borrar recursivamente los archivos al interior del directorio y el directorio. Además si se usa la opción **-f** se fuerza el borrado de todos los archivos y evita la participación del usuario.  Además el borrado con este comando es casi permanente, a diferencia del borrado en la interfaz gráfica donde los archivos se mueven al directorio **Trash**.
 
 ## mv = move
 
-Este comando permite mover archivos de locación y se puede usar para renombrar
-archivos (suele usarse mas que el comando rename).
+Este comando permite mover archivos de locación y se puede usar para renombrar archivos (suele usarse mas que el comando rename).
 
 ##### Mueve miarchivo.txt al directorio Documentos
 
@@ -105,8 +88,7 @@ archivos (suele usarse mas que el comando rename).
 
 ## cp copy
 
-Para copiar archivos se usa el comando **cp**, este comando también acepta
-comodines, rutas relativas y rutas absolutas.
+Para copiar archivos se usa el comando **cp**, este comando también acepta comodines, rutas relativas y rutas absolutas.
 
 ##### Copiar un archivo a Documentos
 
@@ -122,8 +104,7 @@ comodines, rutas relativas y rutas absolutas.
 
 ## rmdir = remove directory
 
-Permite borrar directorios, sin embargo no puede hacerlo cuando el directorio
-no esta vacío.  Su uso:
+Permite borrar directorios, sin embargo no puede hacerlo cuando el directorio no esta vacío.  Su uso:
 
       rmdir mydirectorio
 
