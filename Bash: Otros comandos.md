@@ -3,7 +3,7 @@ Los [[permisos]] de archivos determinan los usuarios que pueden interactuar con
 éstos. Quién puede modificar, borrar o mover los mismos.
 
 ## Comprimir ##
-[Comprimir][comprimir]: sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
+[Comprimir](Bash:Comprimir.md): sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
 
 ## Matar procesos ##
 Bash tiene diversas formas de hacer [[kill]] para terminar comandos y procesos en ejecución.
@@ -24,5 +24,3 @@ GrepFind es una herramienta muy poderosas para busqueda y otros procesos en linu
 El siguiente ejemplo te permite encontrar una palabra (**string**) dentro de un directorio seleccionado:
 ``` bash
 grep -nr Mi_Palabra* ./
-```
-[comprimir][Bash:Comprimir]
