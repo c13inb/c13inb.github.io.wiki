@@ -20,4 +20,4 @@ En la entrada [Respaldo de datos](./Cluster:-Respaldo-de-datos) podemos encontra
 En la entrada [Uso del cluster](./Cluster:-Uso-del-cluster) podemos encontrar ejemplos para hacer ejecuciones en el cluster.
 
 ## Errores del cluster
-Aquí se encuentran los principales [Errores del cluster](./Cluster:Errores-del-cluster) cuando los jobs no corren.
+Aquí se encuentran los principales [Errores del cluster](./Cluster:-Errores-del-cluster) cuando los jobs no corren.
