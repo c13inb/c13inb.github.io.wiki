@@ -4,12 +4,7 @@
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
-      + [permisos](./Bash:-Permisos)
-      + [Comprimir](./Bash:-Comprimir)
-      + [Kill](./Bash:-kill)
-      + [For](./Bash:-for)
-      + [Gestión de procesos](./Bash:-Gestión-de-procesos)
-      + [AWK](./Bash:-AWK)
+
 
   + Cluster
   + Procesamianto de Imágenes
