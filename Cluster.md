@@ -1,7 +1,7 @@
 El término clúster (del inglés cluster, "grupo" o "racimo") se aplica a los conjuntos o conglomerados de computadoras construidos mediante la utilización de hardwares comunes y que se comportan como si fuesen una única computadora.
 
 ## Organización de datos en el cluster
-La mas importante a conocer sobre como guardar tus datos con tu usario en el cluster:
+La mas importante a conocer sobre como guardar tus datos con tu usuario en el cluster:
 + Folder del usuario [./home](./Cluster:-Folder-usuario-(home))
 + Folder de almacenamiento [./misc](./Cluster:-Folder-almacenamiento-(misc))
 + Folder temporal [tmp](./Cluster:-Folder-temporal-(tmp))
