@@ -13,11 +13,11 @@ En la entrada  [Gestión de procesos](./Bash:-Gestión-de-procesos) encontramos 
 
 
 ## Respaldo de datos
-En la entrada [Respaldo de datos](Cluster:-Respaldo-de-datos) podemos encontrar en que consiste el respaldo de datos que se realizan al clúster, dónde se guardan y cómo pongo mis datos para que se respalden.
+En la entrada [Respaldo de datos](./Cluster:-Respaldo-de-datos) podemos encontrar en que consiste el respaldo de datos que se realizan al clúster, dónde se guardan y cómo pongo mis datos para que se respalden.
 
 
 ## Uso del clúster
-En la entrada [Uso del cluster](Cluster:-Uso-del-cluster) podemos encontrar ejemplos para hacer ejecuciones en el cluster.
+En la entrada [Uso del cluster](./Cluster:-Uso-del-cluster) podemos encontrar ejemplos para hacer ejecuciones en el cluster.
 
 ## Errores del cluster
-Aquí se encuentran los principales [Errores del cluster](./Errores-del-cluster) cuando los jobs no corren.
+Aquí se encuentran los principales [Errores del cluster](./Cluster:Errores-del-cluster) cuando los jobs no corren.
