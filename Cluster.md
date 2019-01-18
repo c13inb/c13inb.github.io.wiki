@@ -4,21 +4,20 @@ El término clúster (del inglés cluster, "grupo" o "racimo") se aplica a los c
 La mas importante a conocer sobre como guardar tus datos con tu usario en el cluster:
 + Folder del usuario [./home](./Cluster:-Folder-usuario-(home))
 + Folder de almacenamiento [./misc](./Cluster:-Folder-almacenamiento-(misc))
-+ folder temporal [tmp](./Cluster:-Folder-temporal-(tmp))
++ Folder temporal [tmp](./Cluster:-Folder-temporal-(tmp))
 
 
 
 ## Comandos básicos del cluster
-Principales comandos para monitorear los trabajos, eliminar trabajos con error,
-revisar la carga del [Cluster](https://github.com/rcruces/C-13_wiki_demo/wiki/Cluster).
+En la entrada  [Gestión de procesos](./Bash:-Gestión-de-procesos) encontramos los principales comandos para monitorear los trabajos, eliminar trabajos con error y para revisar la carga del Cluster.
 
 
 ## Respaldo de datos
-En qué consisten los [[datos]] que se realizan al clúster, dónde se guardan y cómo pongo mis datos para que se respalden.
-
-
-## Errores del cluster
-Aquí se encuentran los principales [Errores del cluster](https://github.com/rcruces/C-13_wiki_demo/wiki/Errores-del-cluster) cuando los jobs no corren.
+En la entrada [Respaldo de datos](Cluster:-Respaldo-de-datos) podemos encontrar en que consiste el respaldo de datos que se realizan al clúster, dónde se guardan y cómo pongo mis datos para que se respalden.
 
 
 ## Uso del clúster
+En la entrada [Uso del cluster](Cluster:-Uso-del-cluster) podemos encontrar ejemplos para hacer ejecuciones en el cluster.
+
+## Errores del cluster
+Aquí se encuentran los principales [Errores del cluster](./Errores-del-cluster) cuando los jobs no corren.
