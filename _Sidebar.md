@@ -4,7 +4,12 @@
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
-  + Cluster
+  + [[Cluster]]
+    + [Organización de datos](./Cluster)
+    + [Respaldo de datos](./Cluster:-Respaldo-de-datos)
+    + [Gestión de procesos](./Bash:-Gestión-de-procesos)
+    + [Uso del cluster](./Cluster:-Uso-del-cluster)
+    + [Errores del cluster](./Cluster:-Errores-del-cluster)
   + Procesamianto de Imágenes
   + fMRI
   + DW-MRI
