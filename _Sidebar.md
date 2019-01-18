@@ -4,8 +4,6 @@
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
-
-
   + Cluster
   + Procesamianto de Imágenes
   + fMRI
