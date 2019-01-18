@@ -4,9 +4,6 @@ Los [permisos](./Bash:-Permisos) de archivos determinan los usuarios que pueden 
 ## Comprimir ##
 [Comprimir](./Bash:-Comprimir): sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
 
-## Matar procesos ##
-Bash tiene diversas formas para terminar comandos y procesos en ejecución, revise la entrada de de hacer [Kill](./Bash:-kill).
-
 ## Bucle "for" o iteración de comandos ##
 El comando [For](./Bash:-for) permite repetir un comando sobre una serie de palabras de una cadena.
 

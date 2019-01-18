@@ -8,6 +8,9 @@ Muestra los procesos que se están ejecutando y permite matarlos
 El comando `htop` inicia esta interfaz en la cual nos desplazamos con las flechas arriba y abajo. El comando tiene mas opciones de control. Sin embargo nos pueden interesar dos: F6 que permite seleccionar el orden en el que se presentan los procesos, y F9 para terminar los procesos.
 Son de especial interes el arreglo por __USER__, __CPU%__ y __MEM%__.
 
+## Matar procesos ##
+Bash tiene diversas formas para terminar comandos y procesos en ejecución, revise la entrada para [terminar un proceso](./Bash:-kill).
+
 ##ps
 Muestra la lista de procesos del usuario.
 Este comando es util en varias cuestiones por ejemplo nos puede mostrar los procesos en nuestro systema, el estado del mismo, datos sobre el tamano de algun proceso, usuarios a los que pertenecen algunos procesos, tiempo del CPU, tiempo del reloj y muchos mas.
