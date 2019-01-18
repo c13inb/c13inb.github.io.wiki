@@ -4,12 +4,12 @@
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
-      + [permisos](./Bash:-Permisos)
-      + [Comprimir](./Bash:-Comprimir)
-      + [Kill](./Bash:-kill)
-      + [For](./Bash:-for)
-      + [Gestión de proc](./Bash:-Gestión-de-procesos)
-      + [AWK](./Bash:-AWK)
+[//]: #      + [Permisos](./Bash:-Permisos)
+[//]: #      + [Comprimir](./Bash:-Comprimir)
+[//]: #      + [Kill](./Bash:-kill)
+[//]: #      + [For](./Bash:-for)
+[//]: #      + [Gestión de proc](./Bash:-Gestión-de-procesos)
+[//]: #      + [AWK](./Bash:-AWK)
   + Cluster
   + Procesamianto de Imágenes
   + fMRI
