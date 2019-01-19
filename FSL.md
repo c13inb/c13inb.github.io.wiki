@@ -1,5 +1,21 @@
 * [FSL]:  FMRIB Software Library*
 
+### [Registro y normalización](?id=registration)
+Cómo registrar imágenes de un mismo sujeto, y entre sujetos.
+**NOTA** Esto es de FEAT maybe
+
+### [Región de Interés: fslroi](?id=fslroi)
+Extrae una región de interés (ROI region of interest) de una imagen.
+
+## Extraer valores de un mapa cuantitativo 
+Vamos a ver cómo se usa [fslstats|fslstats]().
+
+### [Reorientar imágenes](https://github.com/rcruces/C-13_wiki_demo/wiki/Reorientar-imágenes) 
+Para visualizar las imágenes de forma habitual. 
+
+
+
+
 ### Cambio de versión de FSL
 
 Para cambiar la versión de FSL se pueden usar alias dentro de una terminal en nuestra sesión. 
