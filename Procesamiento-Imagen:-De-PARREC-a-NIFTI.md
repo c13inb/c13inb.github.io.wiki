@@ -26,3 +26,8 @@ Ejemplo:
 ```
 fslreorient2std 'archivoareorientar.nii.gz' nombrefinaldelarchivo.nii.gz
 ```
+
+En caso de las imágenes **pseudoflair** hay que utilizar el siguiente comando en lugar de PARconv_v1.12.sh. sin la extensión .PAR o .REC, solo el nombre: ej. ID_pseudoFLAIR.PAR
+```{bash}
+ dcm2nii -o . -v N ID_pseuFLAIR
+```
