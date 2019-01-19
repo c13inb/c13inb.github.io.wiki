@@ -12,7 +12,7 @@
     + [Errores del cluster](./Cluster:-Errores-del-cluster)
   + [Procesamiento de Imágenes](./Procesamiento-Imagen)
     + [Herramientas](./Procesamiento-Imagen)
-    + [Transformación de datos](./Procesamiento-Imagen?id=-Transformación-de-Datos)
+    + [Transformación de datos](./Procesamiento-Imagen?id=Transformación de Datos)
   + fMRI
   + DW-MRI
   + Herramientas Software
