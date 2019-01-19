@@ -12,7 +12,7 @@ Aquí encontrarás varias herramientas con la cual puedes realizar procesamiento
 + [Brain Extraction Tool (BET)](./Brain-extraction-tool-bet): Elimina de las imágenes aquellas estructuras que rodean al cerebro (cráneo y meninges).
 + [ImageJ](./ImageJ)
 
-## Transformación-de-Datos
+## Transformación de Datos
 
 + [Compresión/Descomprensión de imágenes](./Procesamiento-imagen:-Compresion)
 + [Traslado de imágenes](./Procesamiento-imagen:-Traslado)
