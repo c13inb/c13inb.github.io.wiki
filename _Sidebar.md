@@ -10,7 +10,9 @@
     + [Gestión de procesos](./Bash:-Gestión-de-procesos)
     + [Uso del cluster](./Cluster:-Uso-del-cluster)
     + [Errores del cluster](./Cluster:-Errores-del-cluster)
-  + Procesamianto de Imágenes
+  + [Procesamiento de Imágenes](./Procesamiento-Imagen)
+    + [Herramientas](./Procesamiento-Imagen)
+    + [Transformación de datos](./Procesamiento-Imagen)
   + fMRI
   + DW-MRI
   + Herramientas Software
