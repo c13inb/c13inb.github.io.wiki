@@ -9,13 +9,13 @@ Bienvenido a la wiki del **Laboratorio de Imágenes de Resonancia Magnética**. 
 1. [Tutoriales Avanzados](#tutoriales-avanzados)  
 
 ## MRILab Wiki  
-Este wiki intenta facilitar el uso del clúster y las maquinas que lo forman. Cualquier persona puede consultar la wiki desde una computadora con acceso a internet.
+Este wiki intenta facilitar el uso del clúster y las máquinas que lo forman. Cualquier persona puede consultar la wiki desde una computadora con acceso a internet.
 
-Te invitamos a apoyar el desarrollo de esta wiki con:
+Te invitamos a apoyar el desarrollo de esta wiki de las siguientes formas:
 1. Si deseas complementar o corregir alguna entrada que ya está en la wiki.  
 1. Si aprendes algo nuevo y lo quieres incluir en esta wiki para que los demás podamos aprenderlo también.
 
-Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx). La wiki esta en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown revisa este [tutorial](https://guides.github.com/features/mastering-markdown/).  
+Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx). La wiki está en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown revisa este [tutorial](https://guides.github.com/features/mastering-markdown/).  
 
 
 ## Advertencias  
@@ -34,10 +34,10 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 
 ## Kit de supervivencia  
 + *Aprende a buscar información*
-+ [[Cluster]]. Aquí se explica cómo está organizado el cluster, como se utiliza y los errores más frecuentes que se presentan durante su uso.
++ [[Cluster]]. Aquí se explica cómo está organizado el cluster, cómo se utiliza y los errores más frecuentes durante su uso.
 + login  
 + [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
-+ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster): *Donde guardar mis datos*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
++ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster): *¿Dónde guardar mis datos?*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
 + [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes.
 + [[permisos]]. Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
 + [[X2Go]]. Uso del programa **X2Go** para el acceso remoto al cluster, tanto desde adentro como afuera de la red del **INB**.
