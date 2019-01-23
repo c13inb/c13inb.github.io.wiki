@@ -3,13 +3,13 @@ El término clúster (del inglés cluster, "grupo" o "racimo") se aplica a los c
 ## Organización de datos en el clúster
 
 La más importante a conocer acerca de como guardar tus datos usando tu usuario en el clúster:
-+ Folder del usuario [./home](./Cluster:-Folder-usuario-(home))
-+ Folder de almacenamiento [./misc](./Cluster:-Folder-almacenamiento-(misc))
-+ Folder temporal [tmp](./Cluster:-Folder-temporal-(tmp))
++ Folder del usuario [./home](./Clúster:-Folder-usuario-(home))
++ Folder de almacenamiento [./misc](./Clúster:-Folder-almacenamiento-(misc))
++ Folder temporal [tmp](./Clúster:-Folder-temporal-(tmp))
 
 ## Respaldo de datos
 
-En la entrada [Respaldo de datos](./Cluster:-Respaldo-de-datos) podemos encontrar en qué consiste el respaldo de datos que se realizan al clúster, dónde se guardan y cómo nombrar a mis datos para que se respalden.
+En la entrada [Respaldo de datos](./Clúster:-Respaldo-de-datos) podemos encontrar en qué consiste el respaldo de datos que se realizan al clúster, dónde se guardan y cómo nombrar a mis datos para que se respalden.
 
 ## Comandos básicos del clúster
 
@@ -17,8 +17,8 @@ En la entrada  [Gestión de procesos](./Bash:-Gestión-de-procesos) encontramos 
 
 ## Uso del clúster
 
-En la entrada [Uso del cluster](./Cluster:-Uso-del-cluster) podemos encontrar ejemplos para hacer ejecuciones en el clúster.
+En la entrada [Uso del clúster](./Clúster:-Uso-del-clúster) podemos encontrar ejemplos para hacer ejecuciones en el clúster.
 
 ## Errores del clúster
 
-Aquí se encuentran los principales [Errores del cluster](./Cluster:-Errores-del-cluster) cuando los jobs no corren.
+Aquí se encuentran los principales [Errores del clúster](./Clúster:-Errores-del-clúster) cuando los jobs no corren.
