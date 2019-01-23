@@ -1,10 +1,10 @@
 
-**TODO** Hacer una introducción de sobre que es el procesamiento de imágenes.
+**ToDo** Hacer una introducción de sobre que es el procesamiento de imágenes.
 
 ## Herramientas para el procesamiento de imágenes.
 
 Aquí encontrarás varias herramientas con la cual puedes realizar procesamiento de imagen según lo que estes trabajando.
-**TODO** Falta una breve introducción de que hace cada herramienta.
+**ToDo** Falta una breve introducción de que hace cada herramienta.
 
 + [FSL](./FSL)
 + [FEAT](./FEAT)
