@@ -1,4 +1,4 @@
-## Como matar un proceso
+## ¿Cómo matar un proceso?
 
 En ocasiones ocurre que por alguna razón, los procesos en los que trabajamos,
 necesitan ser terminados.
