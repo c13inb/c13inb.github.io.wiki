@@ -33,18 +33,19 @@ Cuando lo utilizamos, nos muestra una salida como esta :
     3622 tty2     00:00:00 bash
     5411 pts/7    00:00:00 ps
 
-Donde lo importante es el número __PID__, pues este número es el que
+Dónde lo importante es el número __PID__, pues este número es el que
 utilizaremos en el comando _kill_.
 
     kill 5411
 
 Si se necesita  que el proceso acabe inmediatamente, se puede usar  una
-prioridad  __9__ que  lo vuelve mandatorio.
+prioridad  __9__ que  lo vuelve obligatorio.
 
     kill -9 5411
 
 
 ### htop
+
 Htop es muy cómodo para terminar un proceso. Basta seleccionar el proceso y presionar __F9__, que nos da varias
 opciones de terminar el procesos, la que aparece por default es suficiente.
 Al presionar enter y el proceso termina.
