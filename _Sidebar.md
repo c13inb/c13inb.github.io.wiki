@@ -15,7 +15,11 @@
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
-  + DW-MRI
+  + [DW-MRI](./DWMRI)
+    + [Preprocesamiento de la imagen.](./DWMRI:-Preprocesamiento-de-datos)
+    + [MRtrix3](./MRtrix3)
+    + [Tractografía](./MRtrix3:-Tractografía)
+    + [Registro](./DWMRI:-Registro)
   + Herramientas Software
     + FSL
     + FEAT

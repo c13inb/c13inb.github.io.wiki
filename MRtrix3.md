@@ -1,19 +1,4 @@
-Por lo menos hasta septiembre 2014, mrtrix3 está todavía en *beta* y en continua evolución. Su documentación está [[https://github.com/jdtournier/mrtrix3/wiki|aquí]].
-
-OJO: El default es mrtrix versión 2, para usar las herramientas de la versión 3 debemos ejecutar en cada nueva terminal:
-
-``` mrtrix3 ```
-
-... y es recomendable que entonces también usemos la versión 5 de ``` fsl ```
-, del cual el default es la versión 4. Igualmente, en cada terminal nueva:
-
-``` fsl5 ```
-
-En el laboratorio tenemos algunos scripts para facilitar algunos pasos. Se describe a continuación el flujo a seguir para realizar ACT y SIFT. Asumimos que partimos de imágenes que se les hizo ya BET y eddy_correct.
-
-
-Se sugiere consultar la [[https://github.com/jdtournier/mrtrix3/wiki/MRtrix-0.2-equivalent-commands|tabla de equivalencias de comandos entre versiones 2 y 3 de mrtrix]].
-
+**ToDo** Escribir una intro de MRtrix y donde encontrar herramientas
 
 ## Pre-procesamiento ##
 Para garantizar que la amplitud de las FOD no esté modulada por inhomogeneidades de B1, y para estandarizar las unidades con la que se miden (en lugar de arbitrarias, que sean un porcentaje de las imágenes b=0), tenemos el script ```
