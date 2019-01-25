@@ -34,16 +34,16 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 
 ## Kit de supervivencia  
 + *Aprende a buscar información*
-+ [[Cluster]]. Aquí se explica cómo está organizado el cluster, cómo se utiliza y los errores más frecuentes durante su uso.
++ [[Clúster]]. Aquí se explica cómo está organizado el cluster, cómo se utiliza y los errores más frecuentes durante su uso.
 + login  
-+ [/home](https://github.com/c13inb/c13inb.github.io/wiki/HomeWiki): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
-+ [/misc](https://github.com/c13inb/c13inb.github.io/wiki/Datos-Cluster): *¿Dónde guardar mis datos?*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
++ [/home](./Clúster:-Folder-usuario-(home)): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
++ [/misc](./Clúster:-Folder-almacenamiento-(misc)): *¿Dónde guardar mis datos?*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
 + [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes.
-+ [[permisos]]. Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
++ [Permisos](./Bash:-Permisos). Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
 + [[X2Go]]. Uso del programa **X2Go** para el acceso remoto al cluster, tanto desde adentro como afuera de la red del **INB**.
-+ [Tutoriales básicos de manipulación y procesamiento de imágenes](https://github.com/c13inb/c13inb.github.io/wiki/Image) En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
-+ [fMRI](https://github.com/c13inb/c13inb.github.io/wiki/FMRI). Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
-+ [Imágenes Pesadas a Difusión](https://github.com/c13inb/c13inb.github.io/wiki/Difusion)
++ [Tutoriales básicos de manipulación y procesamiento de imágenes](./Procesamiento-Imagen) En esta sección se encuentran descritos los pasos para manipular los archivos de imagen (dicoms o niifti u otros). Aquí se describe como registrar, normalizar, transformar, reorientar, extraer, sumar, acoplar imágenes y más. Además de algunos enlaces a páginas interesantes.
++ [fMRI](./fMRI). Aprende a hacer análisis de resonancia funcional y algunas herramientas de [[fsl]].
++ [Imágenes Pesadas a Difusión](./DWMEI)
 Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractografía.
 + [Grosor Cortical](https://github.com/c13inb/c13inb.github.io/wiki/Grosor-cortical) Información acerca del procesamiento de imágenes para la obtención del grosor cortical y otras bondades de **FreeSurfer**
 + Montar dropbox y similares con [[rclone]]
