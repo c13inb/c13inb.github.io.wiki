@@ -36,7 +36,7 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 + *Aprende a buscar información*
 + [[Clúster]]. Aquí se explica cómo está organizado el cluster, cómo se utiliza y los errores más frecuentes durante su uso.
 + login  
-+ [/home](./Clúster:-Folder-usuario-(home)): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [[temporal]], cómo se realiza el [[respaldo home]] y el respaldo de los [[datos]] en general.
++ [/home](./Clúster:-Folder-usuario-(home)): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [temporal](./Clúster:-Folder-temporal-(tmp)), cómo se realiza el [respaldo home](./Clúster:-Respaldo-de-datos) y el respaldo de los [datos](./Clúster:-Folder-almacenamiento-(misc)) en general.
 + [/misc](./Clúster:-Folder-almacenamiento-(misc)): *¿Dónde guardar mis datos?*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
 + [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes.
 + [Permisos](./Bash:-Permisos). Los permisos de lectura y escritura se deben de asignar tanto a carpetas como a archivos, ya que si los permisos no están debidamente asignados,  puede derivar en un fallo en el procesamiento de la tarea por parte del cluster o en la falta de respaldo de los archivos.
