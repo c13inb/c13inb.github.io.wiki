@@ -1,6 +1,6 @@
 **ToDo** Falta una buena intro sobre fMRI
 
-## Herramientas para FMRI
+## Herramientas para fMRI
 
 + [FSL](./FSL)
 + [FEAT](./FEAT)

@@ -13,9 +13,12 @@
   + [Procesamiento de Imágenes](./Procesamiento-Imagen)
     + [Herramientas](./Procesamiento-Imagen)
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
-  + fMRI
+  + [fMRI](./fMRI)
+    + [FEAT](./FEAT)
   + DW-MRI
   + Herramientas Software
+    + FSL
+    + FEAT
     + Mrtrix
     + rclone
     + X2go
