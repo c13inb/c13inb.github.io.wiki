@@ -1,12 +1,4 @@
-## GIT
-
-Permite a varios usuarios interactuar con el mismo codigo actualizando las
-modificaciónes que introduzcan y combinandolas, evitando posibles conflictos.
-Además facilita la recuperación de diferentes commit's (versiones). Y la
-generación de ramas alternas a la principal permitiendo un cambio rápido entre
-la rama original y las ramas alternas.
-
-## Instalación y configuración de GIT ##
+### Instalación y configuración de GIT
 
 Se necesita instalar __git__ y __git-core__ para que funcione como __servidor__, si solo se requiere clonar un repositorio solo instalamos git:
 
@@ -244,34 +236,21 @@ la opción -a, sin embargo en ocasiones si necesitamos más control es mejor
 hacerlo paso a paso.
 
 
+### Buenas prácticas
+Cada desarrollador o equipo de desarrollo puede hacer uso de Git de la forma que le parezca conveniente: Sin embargo una buena práctica es la siguiente
 
+Se deben utilizar 4 tipos de ramas Master, Development, Features, y Hotfix:
 
+**Master**
+Es la rama principal: Contiene el repositorio que se encuentra publicado en producción, por lo que debe estar siempre estable:
 
+**Development**
+Es una rama sacada de master: Es la rama de integración, todas las nuevas funcionalidades se deben integrar en esta rama: Luego que se realice la integración y se corrijan los errores (en caso de haber alguno), es decir que la rama se encuentre estable, se puede hacer un merge de development sobre la rama master.
 
+**Features**
+Cada nueva funcionalidad se debe realizar en una rama nueva, específica para esa funcionalidad: Estas se deben sacar de development: Una vez que la funcionalidad esté pronta, se hace un merge de la rama sobre development, donde se integrará con las demás funcionalidades. 
 
+**Hotfix**
+Son bugs que surgen en producción, por lo que se deben arreglar y publicar de forma urgente: Es por ello, que son ramas sacadas de master: Una vez corregido el error, se debe hacer un merge de la rama sobre master. 
+Al final, para que no quede desactualizada, se debe realizar el merge de master sobre development.
 
-
-
-____________
-
-
-
-
-## Alias útiles para GIT
-
-
-    [color]
-        ui = true
-    [alias]
-        lol = log --oneline --graph --decorate
-        ls = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate
-        ll = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --numstat
-        lds = log --pretty=format:"%C(yellow)%h\\ %ad%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --date=short
-        ld = log --pretty=format:"%C(yellow)%h\\ %ad%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --date=relative
-        le = log --oneline --decorate
-        filelog = log -u
-        fl = log -u
-    [core]
-        editor = vi
-    [merge]
-        tool = vimdiff

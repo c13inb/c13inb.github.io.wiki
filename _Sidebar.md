@@ -28,4 +28,4 @@
     + [X2Go](./X2Go)
     + [SSH](./SSh)
     + [FreeSurfer](./Grosor-cortical)
-    + Git    
+    + [Git](./git)
