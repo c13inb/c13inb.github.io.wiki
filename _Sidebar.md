@@ -1,4 +1,4 @@
-**Tabla de contenidos (En construcción)**
+**Tabla de contenidos**
 
   + [[Home]]
   + [[Bash]]
