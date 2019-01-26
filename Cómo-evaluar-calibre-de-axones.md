@@ -41,6 +41,13 @@ El resultado son los perfiles del lúmen de los axones, y una tabla donde se res
 
 
 
+**NOTA** Para especificar las dimensiones físicas de una imagen cargada en ImageJ:
 
+Cargar la imagen.
+
+Image-Properties.
+
+Unit of length = um
+Pixel width&height=0.0645 (ejemplo, no es siempre así, útil para probar magnificación 100X).
 
 
