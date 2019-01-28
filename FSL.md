@@ -1,13 +1,10 @@
 * [FSL]:  FMRIB Software Library*
 
-**ToDo** Falta mayor descripción sobre FSL, (qué hace y qué para que usa?)
-
-
+**ToDo** Falta mayor descripción sobre FSL, (qué hace y para qué se usa)
 
 ## Manejo de versión de FSL
 
-Primero que nada, define la versión que vas a utilizar.
-La versión por default es 4, pero tenemos la posibilidad de utilizar la versión 5. Decide por una, y siempre realiza todos tus análisis en una de ellas!.
+Primero debes definir la versión de FSL que utilizarás. La versión por default es la 4, pero tenemos la posibilidad de utilizar la versión 5. Decide por una y siempre realiza todos tus análisis en ella.
 
 ### Cambio de versión de FSL
 
@@ -17,7 +14,7 @@ La combinación de teclas para el acceso directo a la terminal es:
 
     Ctrl+Alt+t
 
-Esto abre una ventana en nuestra sesión gráfica actual. En ella esta definido por default FSL 4. Para cambiar a FSL 5 el alias a usar es:
+Esto abre una ventana en nuestra sesión gráfica actual. En ella está definido por default FSL 4. Para cambiar a FSL 5 el alias a usar es:
 
     fsl5
 
@@ -40,7 +37,7 @@ Así cada vez que iniciemos sesión el FSL predeterminado será el __FSL 5__.
 
 ## Correr trabajo localmente
 
-En el caso que se necesite correr un trabajo fuera del cluster, es necesario quitar la variable __FSLPARALLEL__ esto funciona en la terminal donde se deshabilita y es ahí donde el comando __fsl__ se debe utilizar.
+En el caso que se necesite correr un trabajo fuera del clúster, es necesario quitar la variable __FSLPARALLEL__ esto funciona en la terminal dónde se deshabilita y es ahí dónde el comando __fsl__ se debe utilizar.
 
      unset FSLPARALLEL
 
@@ -57,15 +54,3 @@ En el caso que se necesite correr un trabajo fuera del cluster, es necesario qui
 + [Reorientar imágenes](./FSL:-Reorientar-imágenes): Para visualizar las imágenes de forma habitual.
 + [Quitar volúmenes de un archivo niffti](./FSL:-Quitar-volumen-NIFFTI)
 + [Transformar una máscara](./FSL:-Transformar-máscara) (espacio estándar-atlas) al espacio del sujeto (fMRI).
-
-
-
-
-
-
-
-
-
-
-
-
