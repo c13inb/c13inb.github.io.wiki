@@ -1,24 +1,28 @@
 **ToDo** Falta una descrición de que es FEAT.
 
-
 ## Para iniciar el uso de FEAT 
+
 1.- Archivos necesarios
-+ T1, que es la imagen anatómica
-+ Funcional, que es la imagen funcional
-+ Archivo .times proveniente de la conversión de eprime
+
++ T1, que es la imágen anatómica
++ Funcional, que es la imágen funcional
++ Archivo .times proveniente de la conversión de eprime u otro programa que ejecute el paradigma.
 
 2.- Convertir archivos al formato adecuado 
+
 Los archivos T1 y Funcional pueden estar en formato DICOM o en formato PARREC y ambos deben ser convertidos a formato NIFTI.
+
 Para realizar dichas conversiones revise las siguientes ligas:
 + [De DICOM a NIFTI](./Procesamiento-Imagen:-De-DICOM-a-NIFTI)
 + [De PARREC a NIFTI](./Procesamiento-Imagen:-De-PARREC-a-NIFTI)
 
 3.-  Utilizar BET (Brain extraction tool) 
-Para poder utilizar la imagen estructural en FEAT, esta no debe tener tejido ajeno al encéfalo como lo son las meninges o el cráneo. Para quitar estas estructuras de la imagen se usa en la terminal el comando [BET](./FSL_-Brain-extraction-tool-BET).
+
+Para poder utilizar la imagen estructural en FEAT, esta no debe tener tejido ajeno al encéfalo como lo las meninges o el cráneo. Para quitar estas estructuras de la imagen se usa en la terminal el comando [BET](./FSL_-Brain-extraction-tool-BET).
 
 4.- Abriendo FEAT 
-Para abrir la herramienta, escribir en la terminal:**Feat** (¡No olvidar la mayúscula!)
 
+Para abrir la herramienta, escribir en la terminal:**Feat** (¡No olvidar la mayúscula!)
 
 ## Tips para uso de FEAT
 + ¿Qué datos ingresar en [cada pestaña]?(./FEAT-Datos-en-pestañas)
@@ -28,7 +32,7 @@ Para abrir la herramienta, escribir en la terminal:**Feat** (¡No olvidar la may
 + [Intersección](./FEAT_-Intersección): Este análisis te permite encontrar las **regiones en común** entre dos categorías o contrastes de interés (ej.  A > B  +  C > B = intersección AC > B).
 + Dual Regression: Este análisis es utilizado para identificar de manera individual en los sujetos los mapas espaciales y cursos temporales asociados (componenetes), que fueron generados con un análisis ICA para multiples sujetos.
 
-+ [Ejemplo sin GUI](./FEAT:-Modificar-sin-GUI) Aqui aprenderas a **engañar a FEAT** para modificar el modelo sin la GUI.
++ [Ejemplo sin GUI](./FEAT:-Modificar-sin-GUI) Aquí aprenderás a **engañar a FEAT** para modificar el modelo sin la GUI.
 
-## ¿Que hay dentro de la carpeta FEAT?
+## ¿Qué hay dentro de la carpeta FEAT?
 Descripción breve de los archivos dentro de una [carpeta FEAT](./FEAT_-Archivos-carpeta-FEAT).
