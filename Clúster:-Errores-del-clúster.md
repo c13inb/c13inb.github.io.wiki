@@ -45,9 +45,14 @@ Aquí lo crucial es `error reason 1`, y `can chdir to /datos/tournoux…`. Esto 
 
 La primer razón es causada por el usuario, al tratar de escribir en una carpeta no existente o en la que no tiene permisos de escritura. Esto sucede, por ejemplo, si el usuario `usuarioA`, en una terminal, está colocado en la carpeta `/home/inb/__usuarioX__`, en la cual, por defecto, no tiene permisos de escritura, y ahí ejecuta algún `fsl_sub`. Los logs que genera `fsl_sub` no podrán ser escritos en la carpeta actual. La solución es cambiar de carpeta.
 `
-La segunda razón es culpa del sistema de archivos NFS, que es el que permite que las computadoras compartan sus discos duros en la red de nuestro cluster. Para diagnosticar este problema, ejecutamos el siguiente escript:
+La segunda razón es culpa del sistema de archivos NFS, que es el que permite que las computadoras compartan sus discos duros en la red de nuestro cluster.
+
+
+Para diagnosticar este problema, ejecutamos el siguiente escript:
 
   inb_cluster_NFS_status_simple.sh
+
+OJO: Este script no funciona ahorita. Este letrero desaparecerá cuando lo arregle (lconcha)
 
 Un output de este escript es como:
 
