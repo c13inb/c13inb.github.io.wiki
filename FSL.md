@@ -22,6 +22,14 @@ A su vez para regresar a que FSL 4 se usa:
 
     fsl4
 
+Para versiones específicas existen los siguientes alias:
+```
+fsl506
+fsl509
+fsl511
+```
+
+
 ### Cambiar a FSL 5 por default
 
 Si lo que deseamos es mantener FSL 5 como la versión determinada, necesitamos modificar el archivo __.bashrc__ este es el archivo que maneja nuestras configuraciones. Podemos modificarlo con
