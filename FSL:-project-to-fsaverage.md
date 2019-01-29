@@ -12,9 +12,8 @@ Para esta acción se utilizarán las herramientas del grupo de Yeo, disponibles 
 
 
 ## Ejemplo
-* Mi carpeta `feat` de nivel de grupo es `/misc/mansfield/lconcha/arafat/scirep/groupResults/cope1.feat`
-* Mi carpeta para los outputs será `/misc`
-
+* Mi carpeta `feat` de nivel de grupo es `/misc/mansfield/lconcha/arafat/scirep/groupResults/cope1.feat`, y me interesa `zstat5`
+* Mi carpeta para los outputs será `misc/mansfield/lconcha/TMP/proj2surf`
 * El comando principal es `CBIG_RF_projectMNI2fsaverage.sh`, y recibirá de argumentos `-s` el archivo nifti con los resultados que queremos ver en la superficie, `-o` la carpeta donde se grabarán los outputs, y `-m` para la ruta de Matlab. En el fmrilab, la ruta de matlab es `/home/inb/soporte/fmrilab_software/MatlabR2018a/bin`. Por lo tanto, nuestro comando queda:
 ```
  CBIG_RF_projectMNI2fsaverage.sh \
