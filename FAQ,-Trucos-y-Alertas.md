@@ -6,7 +6,7 @@
 
 
 ¿Cuando cambio de usuario la máquina no responde, la pantalla se pone negra?
-:     Esto se debe a que hubo algún error en la carga del sistema de gráficos en el equipo. Puede deberse a un fallo de la tarjeta de video, que puede agravarse por programas que quedan abiertos por alguno de los usuarios. Es recomendable cerrar los programas en ejecución y de ser posible salir de la sesión. Si este problema se presenta lo mejor es llamar al administrador del sistema para que restablezca el sistema. 
+:     Esto se debe a que hubo algún error en la carga del sistema de gráficos en el equipo. Puede deberse a un fallo de la tarjeta de video, que puede agravarse por programas que quedan abiertos por alguno de los usuarios. Es recomendable cerrar los programas en ejecución y de ser posible salir de la sesión. Si este problema se presenta lo mejor es llamar al administrador del sistema para que restablezca el sistema.
 
 
 
@@ -15,10 +15,10 @@
 :     Es dificil de saber la causa de esto, en ocaciones puede ser por errores en el cluster mientras se copiaban los datos, lo cuales pueden llegar incompletos. Hay que volver a pasarlos desde la base de datos del Resonador.
 NO hay que borrar los datos de la base de datos de philips hasta que se este seguro que se tienen las imagenes integras.
 
-# Alertas 
+# Alertas
 
 ¿Cómo lograr que médicos clínicos vean la IRM?
-:     Para compartir las imágenes de IRM con médicos clínicos los datos tienen que extraerse directamente de la máquina de donde se hayan exportado en una memoria externa, ya que la mayoria de los programas médicos usados en clínica no lo pueden leer el disco que se puede quemar en el VIRTUAL. Y se pueden mandar comprimidos (.zip) para mayor velocidad y eficiencia. 
+:     Para compartir las imágenes de IRM con médicos clínicos los datos tienen que extraerse directamente de la máquina de donde se hayan exportado en una memoria externa, ya que la mayoria de los programas médicos usados en clínica no lo pueden leer el disco que se puede quemar en el VIRTUAL. Y se pueden mandar comprimidos (.zip) para mayor velocidad y eficiencia.
 
 
 # Trucos de Luis Concha ##
@@ -45,7 +45,8 @@ En caso de tener organizados a los sujetos cada uno con una carpeta, y con ident
 for sujeto in 3??; do recon-all -all -subjid $sujeto;done
 ```
 
+
 ## Poner resultados FEAT en Freesurfer ##
-Por ejemplo, para visualizar unos resultados funcionales sobre superficies. 
-Funciona a nivel sujeto y a nivel grupo.
-Ir a esta [[FEAT2FS]].
+Una manera muy fácil se explica [aquí](./FSL:-project-to-fsaverage).
+
+Una alternativa más viejita y complicada está [acá](./FEAT2FS).
