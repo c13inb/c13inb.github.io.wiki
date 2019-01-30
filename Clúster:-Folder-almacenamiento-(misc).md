@@ -10,7 +10,9 @@ Es muy importante que los usuarios graben sus datos a procesar y sus resultados 
 
 dónde __host__ es el nombre de la máquina que físicamente tiene el disco duro. Se recomienda que sea la que normalmente se usa físicamente. Ejemplos son: tournoux, fourier, tanner, etc. Nombrando la carpeta __usuario__ facilitamos la tarea de saber cuántos datos tiene cada persona en el cluster.
 
-> Por favor, solo se puede utilizar la carpeta __/misc__ en el equipo que se te ha asignado. Si por alguna razón el disco esta lleno. Es posible usar temporalmente otro equipo, mientras que se reporta el problema al administrador del sistema.
+> Por favor, solo se puede utilizar la carpeta `/misc` en el equipo que se te ha asignado. Si por alguna razón el disco esta lleno. Es posible usar temporalmente otro equipo, mientras que se reporta el problema al administrador del sistema.
+
+
 
 ## Crear una carpeta
 
@@ -26,8 +28,31 @@ Si existen archivos muy grandes que no requieran de respaldo, es recomedable cre
 
 Ya que el trabajo en el clúster requiere que los datos se encuentre accesibles para cualquier equipo que pueda llevar a cabo la tarea en cuestión. Los datos deben ser colocados en carpetas que se monten en todos los equipos.  
 
-Para saber cuánto espacio libre hay en todos los equipos, basta con abrir una terminal y escribir:
+Para saber cuánto espacio libre hay en  los discos, basta con abrir una terminal y escribir:
 
-     df -h
+```
+df -h
+```
 
-Otra carpeta que permite el acceso a todos los equipos del clúster y por lo tanto es posible mandar trabajos al cluster, es la carpeta __/misc/pruebas/__ creada para usarse, como su nombre lo indica, en pruebas que se manden al clúster.
+Un ememplo de output:
+
+```
+Filesystem      Size  Used Avail Use% Mounted on
+udev             12G     0   12G   0% /dev
+tmpfs           2.4G  2.2M  2.4G   1% /run
+/dev/sda2        46G   39G  4.7G  90% /
+tmpfs            12G   92M   12G   1% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs            12G     0   12G   0% /sys/fs/cgroup
+/dev/loop0       18M   18M     0 100% /snap/chromium-ffmpeg/9
+/dev/loop2       15M   15M     0 100% /snap/gnome-logs/43
+/dev/sda1        48M  6.1M   42M  13% /boot/efi
+/dev/sda3        71G   54M   68G   1% /tmp
+/dev/sdb2       1.8T  1.4T  351G  80% /datos/disco2
+/dev/sdc5       3.6T  2.5T 1013G  71% /misc/mansfield
+tmpfs           2.4G   16K  2.4G   1% /run/user/121
+tmpfs           2.4G  236K  2.4G   1% /run/user/1000
+/dev/sdd1       917G  777G   95G  90% /media/lconcha/CONCHA_WD
+/dev/sdh1        30G   17G   12G  58% /media/lconcha/myswap
+```
+Vemos que en `/misc/mansfield` Me quedan 1016G (GB).
