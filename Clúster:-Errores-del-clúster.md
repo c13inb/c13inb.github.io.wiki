@@ -52,30 +52,45 @@ Para diagnosticar este problema, ejecutamos el siguiente escript:
 
   inb_cluster_NFS_status_simple.sh
 
-OJO: Este script no funciona ahorita. Este letrero desaparecerá cuando lo arregle (lconcha)
 
 Un output de este escript es como:
 
 ```{bash}
-arwen   ............OK
-fourier 	...........OK
-penfield 	............OK
-stejskal 	.............OK
-tanner 	............OK
-tournoux 	............OK
-mendel 	............OK
-rhesus 	ERROR: rhesus.inb.unam.mx is DOWN!
-lauterbur 	lconcha@lauterbur.inb.unam.mx's password:
-Could not chdir to home directory /home/inb/lconcha: No such file or directory
-bash: /home/inb/lconcha/fmrilab_software/tools/fmrilab_check_NFS.sh: No such file or directory
-bloch 	............OK
-mansfield 	............OK
-hahn 	............OK
-purcell 	............OK
-neurona 	.............OK
+--> arwen 	.. W ................. W ... W ..........OK
+--> austin 	.. W ............... W ... W ... W .......OK
+--> bloch 	.. W ............... W ... W ... W .......OK
+--> cannabis 	... W ............... W ... W ..........OK
+--> carr 	... W .............. W ... W ... W .......OK
+--> charcot 	... W ................ W ... W ..........OK
+--> claustrum 	... W ................ W ... W ..........OK
+--> copula2 	... W .............. W ... W ... W .......OK
+--> copula 	... W ............. W ... W ... W .......OK
+--> ernst 	... W .............. W ... W ... W .......OK
+--> evarts 	... W ................ W ... W ..........OK
+--> fourier 	... W .............. W ... W ..........OK
+--> giora 	... W .............. W ... W ... W .......OK
+--> hahn 	... W .............. W ... W ... W .......OK
+--> jasper 	... W ................ W ... W ..........OK
+--> mansfield 	... W ............... W .. W ... W .......OK
+--> mountcastle 	... W ................. W .. W ..........OK
+--> penfield 	... W ................. W .. W ..........OK
+--> purcell 	... W ............... W ... W .. W .......OK
+--> rabi 	... W ................. W ... W .........OK
+--> rhesus 	... W ............... W ... W .. W .......OK
+--> sherrington 	... W ............... W ... W ... W .....OK
+--> tanner 	... W ............... W ... W ... W .....OK
+--> torrey 	... W ................ W ... W ... W .......OK
+--> tournoux 	... W ................. W ... W ........OK
+
+  Note: [W] means a whitelisted or disabled mount point (not an error).
+
+    Whitelisted node(s)/mount(s): lauterbur sesamo drobo bruker pruebas
+
+  whitelist file is /home/inb/lconcha/fmrilab_software/tools/inb_cluster_whiteList.txt
+
 
 ```
 
-Vemos cómo el script pasa por todas las computadoras y revisa que cada uno de los sistemas de archivos estén bien montados en /datos. Si todo está bien, la computadora marca `OK`. Todo lo demás indica errores. En este caso, `lauterbur` no tiene montados los `homes`, así que ningún script va a correr en lauterbur. En otros casos este script nos dirá que algún directorio `/datos` está mal montado.  Vemos también que `Rhesus` no está prendida. Afortunadamente, el cluster deshabilita a las computadoras caídas para que no les lleguen jobs, así que esto no debe ser un problema mayor.
+Vemos cómo el script pasa por todas las computadoras y revisa que cada uno de los sistemas de archivos estén bien montados en /datos. Si todo está bien, la computadora marca `OK`. Todo lo demás indica errores. En este caso, `lauterbur` no tiene montados los `homes`, así que ningún script va a correr en lauterbur. En otros casos este script nos dirá que algún directorio `/misc` está mal montado.  Vemos también que `Rhesus` no está prendida. Afortunadamente, el cluster deshabilita a las computadoras caídas para que no les lleguen jobs, así que esto no debe ser un problema mayor. Si aparece `W` en vez de `.` significa que ese nodo está deshabilitado a propósito por alguna razón, y por lo tanto se puso en la _lista blanca_ (whitelist), y el no encontrarlo no es un error.
 
 En caso de que este script marque errores, *el usuario no puede corregir el problema* así que se recomienda comunicarse con el administrador del sistema (Luis, o Leopoldo, por ahora).
