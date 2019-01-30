@@ -88,11 +88,11 @@ Borra todos los trabajos del usuario.
 
 
 
-### Si los trabajos no corren
+## Si los trabajos no corren
 Por favor revisa la [página donde se explican los posibles errores](?id=errorescluster)
 
 
-### Cómo no usar el clúster
+## Cómo no usar el clúster
 
 Por defecto, algunas herramientas como `Feat` o `probtrack` utilizan el cluster. A veces no lo quieres usar.
 
