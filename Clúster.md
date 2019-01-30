@@ -3,9 +3,9 @@ El término clúster (del inglés cluster, "grupo" o "racimo") se aplica a los c
 ## Organización de datos en el clúster
 
 La más importante a conocer acerca de como guardar tus datos usando tu usuario en el clúster:
-+ Folder del usuario [./home](./Clúster:-Folder-usuario-(home))
-+ Folder de almacenamiento [./misc](./Clúster:-Folder-almacenamiento-(misc))
-+ Folder temporal [tmp](./Clúster:-Folder-temporal-(tmp))
++ Folder del usuario [/home](./Clúster:-Folder-usuario-(home))
++ Folder de almacenamiento [/misc](./Clúster:-Folder-almacenamiento-(misc))
++ Folder temporal [/tmp](./Clúster:-Folder-temporal-(tmp))
 
 ## Respaldo de datos
 
