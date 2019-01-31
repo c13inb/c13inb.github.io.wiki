@@ -1,8 +1,10 @@
 ## FEATs DE ALTO NIVEL
+
 Los análisis de alto nivel se dividen en dos tipos: segundo y tercer nivel. Los análisis de segundo nivel incluyen, por ejemplo, contrastes en un mismo sujeto (utilizando sus diferentes COPES), mientras que los análisis de tercer nivel constituyen el promedio de un grupo de sujetos en una condición o contraste particular (directorios FEAT).
 
 ## Segundo nivel 
-1. En la pestaña de Data se selecciona la opción: **inputs are 3D images from FEAT directories**, en input se seleccionan los COPES a utilizar (pertenecientes a un mismo sujeto). En el recuadro de **Output** directory se indica la ruta a la carpeta donde se quiere guardar el archivo (si no se indica la ruta el default es la carpeta de donde está obteniendo los archivos FEAT ) y el nombre del análisis.
+
+1. En la pestaña de Data se selecciona la opción: **inputs are 3D images from FEAT directories**, en input se seleccionan los COPES a utilizar (pertenecientes a un mismo sujeto). En el recuadro de **Output directory** se indica la ruta a la carpeta dónde se quiere guardar el archivo (si no se indica la ruta el default es la carpeta de dónde se están obteniendo los archivos FEAT ) y el nombre del análisis.
 
 `Ejemplo: /datos/maquina/usuario/carpeta/subcarpeta/NOMBRE_DEL_ANALISIS` 
 
@@ -14,6 +16,7 @@ Los análisis de alto nivel se dividen en dos tipos: segundo y tercer nivel. Los
 *Se puede elegir que aparezcan en nuestros resultados las gráficas con el curso temporal de la señal  (**time series plots**). 
 
 ## Tercer nivel
+
 1. **Data** aquí se selecciona la opción: **inputs are lower-level FEAT directories**. En el recuadro de **number of inputs** se indica el número de FEATs que vamos a incluir, después se seleccionan sus directorios: COPES en particular ''(/datos/maquina/usuario/carpeta/subcarpeta/ejemplo.gfeat/cope1.feat)'',  o bien,  seleccionar todo el directorio ''(/datos/maquina/usuario/carpeta/subcarpeta/ejemplo.gfeat)'' y se corren todos los COPES simultáneamente. El recuadro de **output** es igual que en el segundo nivel.
 
 2. En la pestaña de **Stats** se presentan varias opciones de **mixed effects** para modelar los datos, el comunmente usado porque es rápido y preciso es **FLAME 1** (para más información sostener el cursor sobre el recuadro o visitar http://fsl.fmrib.ox.ac.uk/fsl/fsl4.0/feat5/detail.html). Las opciones de ajuste del modelo son iguales a las de segundo nivel. 
