@@ -16,7 +16,7 @@ Es un programa para visualización y segmentación de imagenes 3D
 
 **Volbrain**
 
-Es un sistema de volumetria de imágenes de resonancia magnética en linea 
+Es un sistema de volumetría de imágenes de resonancia magnética en línea 
 
 [[images/image10.png]]
 
@@ -38,13 +38,11 @@ Es un programa para procesamiento de imágenes de difusión
 
 **Noodi**
 
-Neurite Orientation Dispersion and Density Imaging (NODDI) is a new diffusion MRI technique for imaging brain tissue microstructure
+Neurite Orientation Dispersion and Density Imaging (NODDI) es una nueva técnica de difusión en MRI para imágenesde microestructura del tejido del cerebro.
 
  [[images/noodi.png]]
 
 
 **Mrtrix3**
 
-[[https://github.com/jdtournier/mrtrix3|MRtrix3]] provides a set of tools to perform various advanced diffusion MRI analyses, including constrained spherical deconvolution (CSD), probabilistic tractography, track-density imaging, and apparent fibre density
-
-
+[[https://github.com/jdtournier/mrtrix3|MRtrix3]] provee un set de herramientas para realizar varios análisis avanzados de difusión en MRI, incluyendo: constrained spherical deconvolution (CSD), tractografía probabilística, track-density imaging y apparent fibre density
