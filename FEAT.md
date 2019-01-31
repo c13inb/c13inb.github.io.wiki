@@ -6,7 +6,7 @@
 
 + T1, que es la imágen anatómica
 + Funcional, que es la imágen funcional
-+ Archivo ".times" proveniente de la conversión de eprime u otro programa que ejecute el paradigma.
++ Archivo **.times** proveniente de la conversión de eprime u otro programa que ejecute el paradigma.
 
 2.- Convertir archivos al formato adecuado 
 
