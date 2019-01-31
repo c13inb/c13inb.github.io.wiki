@@ -2,7 +2,7 @@
 
 ## Para iniciar el uso de FEAT 
 
-1.- Archivos necesarios
+1.- Archivos necesarios:
 
 + T1, que es la imágen anatómica
 + Funcional, que es la imágen funcional
