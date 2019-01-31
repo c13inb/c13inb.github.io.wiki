@@ -7,7 +7,7 @@ Debe escribirse en el siguiente orden:
 * Espacio
 * Archivo a convertir (debe escribirse toda la ruta, o bien puede arrastrarse el archivo)
 * Espacio
-* Nombre final del archivo y agregar: ".nii.gz"
+* Nombre final del archivo y agregar: **.nii.gz**
 
 Ejemplo:
 ```
