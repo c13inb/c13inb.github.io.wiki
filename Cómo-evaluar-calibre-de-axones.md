@@ -1,4 +1,4 @@
-Cómo evaluar el calibre de axones.
+Cómo evaluar el calibre de axones
 
 Esto se logra a partir de histología. En este ejemplo, trabajaremos con una imagen con tinción de azul de toluidina, con un grosor de 1 micra, y con un aumento de 100X. Esta imagen es cortesía del Dr. Larriva, y se trata de un nervio óptico de rata, cortado de manera perpendicular al eje longitudinal de los axones.
 
