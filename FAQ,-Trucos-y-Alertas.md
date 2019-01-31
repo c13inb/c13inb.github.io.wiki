@@ -1,12 +1,10 @@
 # Preguntas Frecuentes
-¿Porque no abre firefox?
-:     Si bien puede haber  algun problema con la aplicación. en la mayoría de los casos el problema se debe a que una sesión de firefox quedo abierta en alguna otra maquina. Firefox no permite dos sesiónes de usuario al mismo tiempo por el mismo usuario en diferentes maquinas. Esto se puede solucionar abriendo la maquina donde esta la sesión de firefox y cerrar firefox. Sin embargo si la maquina en cuestion esta ocupada. Es posible hacer una sesión [ssh](./SSh) a la maquina en cuestion y ya ahí [matar el proceso](./Bash:-Kill), de preferencia a travez de la terminal
 
+¿Por qué no abre Firefox?
+:     Si bien puede haber  algún problema con la aplicación, en la mayoría de los casos el problema se debe a que una sesión de Firefox quedó abierta en alguna otra máquina. Firefox no permite dos sesiónes de usuario al mismo tiempo por el mismo usuario en diferentes máquinas. Esto se puede solucionar abriendo la máquina dónde está la sesión de Firefox y cerrarlo. Sin embargo si la máquina en cuestión está ocupada, es posible hacer una sesión [ssh](./SSh) a la máquina en cuestion y ya ahí [matar el proceso](./Bash:-Kill), de preferencia a través de la terminal.
 
-
-
-¿Cuando cambio de usuario la máquina no responde, la pantalla se pone negra?
-:     Esto se debe a que hubo algún error en la carga del sistema de gráficos en el equipo. Puede deberse a un fallo de la tarjeta de video, que puede agravarse por programas que quedan abiertos por alguno de los usuarios. Es recomendable cerrar los programas en ejecución y de ser posible salir de la sesión. Si este problema se presenta lo mejor es llamar al administrador del sistema para que restablezca el sistema.
+Cuándo cambio de usuario la máquina no responde y la pantalla se pone negra
+:     Esto se debe a que hubo algún error en la carga del sistema de gráficos en el equipo. Puede deberse a un fallo de la tarjeta de video, que puede agravarse por programas que quedan abiertos por alguno de los usuarios. Es recomendable cerrar los programas en ejecución y de ser posible salir de la sesión. Si este problema se presenta, lo mejor es llamar al administrador del sistema para que restablezca el sistema.
 
 
 
