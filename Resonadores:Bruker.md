@@ -16,7 +16,7 @@ La consola del resonador tiene tres discos duros. Uno es del sistema operativo, 
 # Cómo transfiero mis datos?
 Depende. Cómo los quieres?
 ## Los quiero en formato Dicom.
-Bien. En el resonador selecciona los datasets que requieres, da clic derecho y elige `convert to Dicom`. Al finalizar te dará la ruta donde se guardaron, que es por default dentro del data set. Ahora tienes dos opciones: Los sacas directamente del resonador usando una USB, o ves el paso siguiente.
+Bien. En el resonador selecciona los datasets que requieres, da clic derecho y elige `convert to Dicom`. Al finalizar te dará la ruta donde se guardaron, que es por default dentro del data set. Ahora tienes dos opciones: Los sacas directamente del resonador usando una USB, o los sacas usando `/misc` (ver adelante).
 ## Los quiero en Nifti.
 Conviértelos a Dicom (paso anterior), y conviértelos en tu máquina usando [mrconvert](https://mrtrix.readthedocs.io/en/latest/reference/commands/mrconvert.html) de mrtrix, o [dcm2niix](https://github.com/rordenlab/dcm2niix).
 ## Los quiero crudos
