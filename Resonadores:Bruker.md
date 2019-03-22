@@ -9,6 +9,10 @@ Porque aunque el magneto es de un [Pharmascan](https://www.bruker.com/products/m
 # Qué necesito hacer para usarlo?
 Certificarte. Contacta a Juan Ortiz.
 
+# Dónde se guardan los datos?
+La consola del resonador tiene tres discos duros. Uno es del sistema operativo, y los otros dos son donde se guardan los datos. Estos son `/mnt/pvDatasets2`, y `/mnt/pvDatasets3`. Adentro de cada uno de ellos, existen carpetas para cada usuario (ejemplo `nmrsu`, `grvite`). Las carpetas están nombradas de acuerdo a la siguiente nomenclatura:
+`YYYYMMDD_HHMMSS_StudyName`
+
 # Cómo transfiero mis datos?
 Depende. Cómo los quieres?
 ## Los quiero en formato Dicom.
