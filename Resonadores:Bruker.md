@@ -23,3 +23,9 @@ Conviértelos a Dicom (paso anterior), y conviértelos en tu máquina usando [mr
 Bien por tí, no necesitas hacer nada.
 ## Y cómo los saco si no quiero usar USB?
 En las computadoras del clúster, puedes accederlos en las rutas `/misc/bruker_pvDatasets2` y `/misc/bruker_pvDatasets3`, que corresponden a `/mnt/pvDatasets2` y `/mnt/pvDatasets3`, respectivamente.
+
+## Y si quiero convertir a .mif o a .nii.gz sin pasar por dicom?
+Hay dos maneras:
+1. El excelente convertidor [bruker2nifti](https://github.com/SebastianoF/bruker2nifti)
+2. El cómodo `convert_bruker`, que es parte de mrtrix. No es muy flexible para adquisiciones en sagital y axial, pero es muy bueno para extraer los gradientes de difusión.
+3. El script `inb_bruker_recursive_convert_mih.sh`, que encapsula a `convert_bruker`, pero te permite convertir a `.mih` todo un estudio en unos segundos. Ves lo que hay, decides qué necesitas, y usas `mrconvert` para convertir a .mif o .nii.gz.
