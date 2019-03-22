@@ -3,8 +3,8 @@
   + [[Home]]
   + [[Resonadores]]
     + [Bruker](./Resonadores:Bruker)
-    + [GE]
-    + [Philips]
+    + [GE](./Resonadores:GE)
+    + [Philips](./Resonadores:Philips)
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
