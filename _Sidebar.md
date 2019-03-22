@@ -1,6 +1,10 @@
 **Tabla de contenidos**
 
   + [[Home]]
+  + [[Resonadores]]
+    + [Bruker](./Resonadores:Bruker)
+    + [GE]
+    + [Philips]
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
     + [Otros comandos](./Bash:-Otros-comandos)
