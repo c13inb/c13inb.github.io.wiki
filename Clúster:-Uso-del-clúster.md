@@ -97,9 +97,10 @@ Por favor revisa la [página donde se explican los posibles errores](?id=errores
 Por defecto, algunas herramientas como `Feat` o `probtrack` utilizan el cluster. A veces no lo quieres usar.
 
 Para correr trabajos de fsl en la máquina de manera local sin entrar al clúster
-se puede usar el comando:
+se puede usar los comandos:
 
 ```
 unset FSLPARALLEL
+unset SGE_ROOT
 ```
 A partir de que se escribe esto en la terminal, el uso de programas se hará de forma local sin mandarlos al clúster. Sin embargo el equipo seguira formando parte del clúster. Cuando abras una nueva terminal se quitará este efecto mágico, y regresarás al *default de sí usar el cluster*.
