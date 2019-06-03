@@ -1,4 +1,7 @@
-**ToDo** Falta una buena intro sobre fMRI
+
+Un excelente **tutorial** que se sugiere siga todo usuario de fMRI es [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/index.html). Es buenísimo para iniciarse en este mundo, y también está lleno de joyas para los más expertos.
+
+Ese tutorial se complementa muy bien con [este otro](http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/scripting/) para aprender a hacer scripts para organizar los datos y procesarlos en paralelo.
 
 ## Herramientas para fMRI
 
