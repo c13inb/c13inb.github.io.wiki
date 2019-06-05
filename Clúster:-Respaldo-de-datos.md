@@ -11,7 +11,7 @@ En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, lo
 Es importante que periódicamente revises que tus respaldos sí se estén haciendo. Localiza algún archivo que hayas generado la semana pasada, por ejemplo, y búscalo en los respaldos.
 
 ### Dónde están los respaldos
-Las computadoras del C13 pueden ver los respaldos, que están en `/misc/sesamo/datos`. Las otras computadoras no pueden.
+Las computadoras del C13 pueden ver los respaldos, que están en `/misc/sesamo/datos` (para los datos) y en `/misc/sesamo/inb` (para los homes). Las otras computadoras no pueden.
 
 ### DICOM'S
 
