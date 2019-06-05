@@ -5,6 +5,14 @@ En general los datos que se tienen en `home` (/home/inb/usuarios) y los que se e
 
 En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, los archivos en la carpeta `Virtual Box` y los archivos contenidos en carpeta con nombre `nobackup`, `TMP`, `tmp`, o `temporal`. Tampoco se respalda `Dropbox`.
 
+**Es crucial que la carpeta a respaldar tenga los permisos adecuados**, que deben ser `o=rX`, esto es, todo el mundo (`o`) debe poder leer los archivos (`r`), y poder ejecutar (entrar a) las subcarpetas (`X`, [en mayúscula es para carpetas, en minúscula es para archivos. No se requiere que los archivos sean ejecutables, pero sí las carpetas]). Si la carpeta no tiene los permisos adecuados, no se va a respaldar! Insisto: la causa número uno de que un respaldo no se haga es porque no tiene los permisos adecuados. Como el sistema de respaldos no es el más profesional del mundo, **no recibirás ninguna notificación en caso de un respaldo fallido**. Es tu responsabilidad revisar los respaldos.
+
+### Revisa tus respaldos!
+Es importante que periódicamente revises que tus respaldos sí se estén haciendo. Localiza algún archivo que hayas generado la semana pasada, por ejemplo, y búscalo en los respaldos.
+
+### Dónde están los respaldos
+Las computadoras del C13 pueden ver los respaldos, que están en `/misc/sesamo/datos`. Las otras computadoras no pueden.
+
 ### DICOM'S
 
 En el caso de los archivos [__DICOM__](http://es.wikipedia.org/wiki/DICOM) se habilitará una carpeta en `/misc/sesamo` para colocar estos archivos en formato [TAR](./Bash:-Comprimir) comprimido.  Además es una buena práctica que estos datos se guarden en DVD's manteniéndolos en un formato externo. Los archivos crudos del resonador son los archivos más valiosos del fmrilab. Cuídalos!
