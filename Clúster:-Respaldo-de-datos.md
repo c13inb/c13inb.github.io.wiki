@@ -10,6 +10,17 @@ En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, lo
 ### Revisa tus respaldos!
 Es importante que periódicamente revises que tus respaldos sí se estén haciendo. Localiza algún archivo que hayas generado la semana pasada, por ejemplo, y búscalo en los respaldos.
 
+## Cómo revisar fácilmente tus respaldos:
+Utilliza el script `inb_find_my_files_not_backed_up.sh`.
+Por ejemplo, para buscar si tengo archivos en mi HOME que no se están respaldando por cuestión de permisos:
+```
+inb_find_my_files_not_backed_up.sh homes
+```
+Y si quiero revisar en `/misc/mansfield`, entonces el comando es:
+```
+inb_find_my_files_not_backed_up.sh mansfield
+```
+
 ### Dónde están los respaldos
 Las computadoras del C13 pueden ver los respaldos, que están en `/misc/sesamo/datos` (para los datos) y en `/misc/sesamo/inb` (para los homes). Las otras computadoras no pueden.
 
