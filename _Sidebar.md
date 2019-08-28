@@ -19,7 +19,7 @@
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
-   +[fMRI en roedores](./fMRI-roedores)
+    + [fMRI en roedores](./fMRI-roedores)
   + [DW-MRI](./DWMRI)
     + [Preprocesamiento de la imagen.](./DWMRI:-Preprocesamiento-de-datos)
     + [MRtrix3](./MRtrix3)
