@@ -63,7 +63,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
     
     ```
 
-![](/misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/analisis/rat_t2_fmri.png)
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/rat_t2_fmri.png)
 
 - **Paso 6.** Crear una carpeta para el analisis y moverse a ella y también mover las imagenes a esta carpeta
 
@@ -111,7 +111,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 ### **IMPRESIONANTI!!!**
 
-![](/misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/analisis/T2_rbet.png)
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/T2_rbet.png)
 
 
 
@@ -149,7 +149,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
   ### **MARAVILLOSA JUGADA!!!**
 
-  ![](/misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/fmri_bet.png)
+  ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/fmri_bet.png)
 
   
 
