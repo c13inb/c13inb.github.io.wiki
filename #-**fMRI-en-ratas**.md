@@ -6,7 +6,7 @@ Este caso analizaremos un tarea con diseño por bloques después de haber lesion
 
 Estos son los pasos que debes realizar previo a poder correr un GLM de primer nivel con FEAT. considera que se requiere de algunos comando de FSL y mrtrix. 
 
-### <u>Preparar imágenes para el analísis</u>****
+### <u>Preparar imágenes para el analísis</u>
 
 
 
