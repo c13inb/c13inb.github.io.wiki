@@ -1,4 +1,4 @@
-# **fMRI en ratas**
+## fMRI task
 
 Si vas a trabajar con resonancia funcional en ratas hay varias consideraciones que se deben tener. Ten en cuenta que dependiendo del análisis que vayas a hacer necesitas elegir el preprocesamiento adecuado para tus imágenes. En el caso de secuencias de resting state considera siempre revisar la literatura científica, ya que el preprocesamiento de estas imágenes requiere varios pasos adicionales  que son impresidibles con respecto a los paradigmas de tarea en fMRI.  
 
@@ -151,6 +151,6 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
   ![](/misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/fmri_bet.png)
 
-  
+ 
 
-## **Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
+ **Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
