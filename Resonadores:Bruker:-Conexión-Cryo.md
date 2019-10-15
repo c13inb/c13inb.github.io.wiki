@@ -31,3 +31,6 @@ Desconexión de la antena de superficie 2x2 y conexión de la antena cryo.
 13.- En este paso, se requiere salir del cuarto del resonador y buscar a un costado del monitor del resonador unas llaves con un marco morado que abren la habitación de máquinas del resonador. En esta habitación se encuentran 3 gabinetes.  En el segundo gabinete de adentro hacia afuera, se desconecta el cable que dice HP, es semirígido y tiene un ajuste con rosca. En su lugar, se requiere conectar el cable que dice CR y enroscarlo, hasta lograr un buen cierre.
 
 14.- Si todos los pasos anteriores fueron llevados a cabo de forma correcta, al momento de crear un archivo nuevo, la ventana en la sección de antena activas mostrará RF CP P2300.
+
+
+Tutorial realizado por Luis Cuauhtémoc Marquez Bravo.

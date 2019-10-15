@@ -25,6 +25,12 @@ Si requieres convertir a .mif o .nii.gz sin pasar por DICOM tienes las siguiente
 2. El cómodo `convert_bruker`, que es parte de mrtrix. No es muy flexible para adquisiciones en sagital y axial, pero es muy bueno para extraer los gradientes de difusión.
 3. El script `inb_bruker_recursive_convert_mih.sh`, que encapsula a `convert_bruker`, pero te permite convertir a `.mih` todo un estudio en unos segundos. Ves lo que hay, decides qué necesitas, y usas `mrconvert` para convertir a .mif o .nii.gz.
 
+# Tutoriales para el uso del resonador
+Las siguientes páginas de la wiki incluyen algunos tutoriales para el uso básico del resonador.
+* [Desconexión de la antena de superficie 2x2 y conexión de la antena cryo.](./Resonadores:Bruker:-Conexión-Cryo)
+* [Operación del programa Paravision para la adquisición de imágenes ex-vivo.](./Resonadores:Bruker:-Paravision-EXvivo)
+* [Sintonización de la antena de volumen, para escaneos con antena de superficie 2x2.](./Resonadores:Bruker:-Wobble-Superficie)
+
 # Checklists para uso del resonador
 Las siguientes ligas contienen algunos google docs con checklist útiles para el cambio de antenas y uso del resonador.
 * [Preparación antena Cryo](https://docs.google.com/document/d/1S850dGVnyL1k5UMD0Cf-ebfKXblKklNMRuPto7Vl66M/edit?usp=sharing)
