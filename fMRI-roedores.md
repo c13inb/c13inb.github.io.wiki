@@ -2,9 +2,9 @@
 
 Si vas a trabajar con resonancia funcional en ratas hay varias consideraciones que se deben tener. Ten en cuenta que dependiendo del análisis que vayas a hacer necesitas elegir el preprocesamiento adecuado para tus imágenes. En el caso de secuencias de resting state considera siempre revisar la literatura científica, ya que el preprocesamiento de estas imágenes requiere varios pasos adicionales  que son impresidibles con respecto a los paradigmas de tarea en fMRI.  
 
-Este caso analizaremos un tarea con diseño por bloques después de haber lesionado el nervio óptico derecho de la rata. En este experimento las ratas fueron escaneadas después de la lesión y se realizó la tarea por bloques de 20s de estimulación lumínica en el ojo derecho, 20 s sin estimulación y 20 s de estimulación lumínica del lado izquierdo. 
+Este caso analizaremos un tarea con diseño por bloques después de haber lesionado el nervio óptico derecho de la rata. En este experimento las ratas fueron escaneadas después de la lesión y se realizó la tarea por bloques de 20s de estimulación lumínica en el ojo derecho, 20 s sin estimulación y 20 s de estimulación lumínica del lado izquierdo.
 
-Estos son los pasos que debes realizar previo a poder correr un GLM de primer nivel con FEAT. considera que se requiere de algunos comando de FSL y mrtrix. 
+Estos son los pasos que debes realizar previo a poder correr un GLM de primer nivel con FEAT. considera que se requiere de algunos comando de FSL y mrtrix.
 
 ### <u>Preparar imágenes para el analísis</u>
 
@@ -14,10 +14,10 @@ Estos son los pasos que debes realizar previo a poder correr un GLM de primer ni
 
   ```bash
   cp -r /misc/bruker_pvDatasets3/nmrsu/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/ $PWD
-  
+
   ```
 
-  - **Paso 2**. En entrar en la carpeta del primer sujeto y buscar la secuencia funcional y la estructural. En este caso la carpetas 5 y 6 corresponden las secuencias de interés. 
+  - **Paso 2**. En entrar en la carpeta del primer sujeto y buscar la secuencia funcional y la estructural. En este caso la carpetas 5 y 6 corresponden las secuencias de interés.
 
 ```bash
 /misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/5/pdata/1
@@ -44,32 +44,32 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
   ```R
   mrconvert 6_006_T2star_FID_EPI_rsfMRI_20s_uniE6_E6.mih fmri.nii.gz
-  
+
   ```
 
-  Es normal que aparezca esta advertencia: 
+  Es normal que aparezca esta advertencia:
 
   ```bash
   mrconvert: [WARNING] transform matrix contains invalid entries - resetting to sane defaults
   mrconvert: [100%] copying from "5_005_T2_TurboRARE_E5.mih" to "T2.nii.gz"
   mrconvert: [100%] compressing image "T2.nii.gz"
-  
+
   ```
 
   - **Paso 5** abrir las imagenes con el visor de tu elección y revisar que hayan sido correctamente transformadas
 
     ```bash
-    fsleyes fmri.nii.gz T2.nii.gz 
-    
+    fsleyes fmri.nii.gz T2.nii.gz
+
     ```
 
 ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/rat_t2_fmri.png)
 
 - **Paso 6.** Crear una carpeta para el analisis y moverse a ella y también mover las imagenes a esta carpeta
 
-- **Paso 7.** Para poder aplicar `BET` es necesario cambiar las dimensiones del header del archivo a unas que el programa pueda leer. esto implica cambiar de micras a milímetros y es necesario hacerlo para ambas imágenes. las nuevas dimenciones 1x1x12mm para la T2 y 4.5x4.5x12mm.  este procedimiento quitará las etiquetas lo cual nos resulta conveniente. 
+- **Paso 7.** Para poder aplicar `BET` es necesario cambiar las dimensiones del header del archivo a unas que el programa pueda leer. esto implica cambiar de micras a milímetros y es necesario hacerlo para ambas imágenes. las nuevas dimenciones 1x1x12mm para la T2 y 4.5x4.5x12mm.  este procedimiento quitará las etiquetas lo cual nos resulta conveniente.
 
-  ***Nota imporante**: para que transforme todos los volúmenes de la fMRI tiene que agregarse un 1 adicional en el comando*
+  ***Nota imporante***: para que transforme todos los volúmenes de la fMRI tiene que agregarse un 1 adicional en el comando*
 
   ```bash
   ## convetir la T2
@@ -93,8 +93,8 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
       ```bash
       # T2
-      bet T2_oriented.nii.gz  T2_oriented_bet.nii.gz  -f 0.68 -g 0 -m 
-      
+      bet T2_oriented.nii.gz  T2_oriented_bet.nii.gz  -f 0.68 -g 0 -m
+
       ```
 
       Posteriormente tendrás que hacer correcciones manuales
@@ -105,8 +105,8 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
       ```bash
       ## T2
-      rbet T2_oriented.nii.gz T2_oriented_rbet.nii.gz -r 65 -c 126 150 11 -m 
-      
+      rbet T2_oriented.nii.gz T2_oriented_rbet.nii.gz -r 65 -c 126 150 11 -m
+
       ```
 
 ### **IMPRESIONANTI!!!**
@@ -115,7 +115,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 
 
-- **Paso 10.**  Hacer la corrección de movimiento de la imagen funcional. 
+- **Paso 10.**  Hacer la corrección de movimiento de la imagen funcional.
 
   ```bash
   ## para ver más opciones teclear mcflirt sin argumentos
@@ -127,14 +127,14 @@ inb_bruker_recursive_convert_mih.sh 5 5;
     Con `bet`
 
   - ```bash
-    bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m 
+    bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m
     ```
 
     Con `rbet`
 
     ```bash
-    rbet  fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet -r 65 -c 32 38 11 -m 
-    
+    rbet  fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet -r 65 -c 32 38 11 -m
+
     ```
 
 **Nota:** *en el caso de la funcional solo trasformara un volumen, por lo cual después debes multiplicar la mascara por tu imagen funcional ya corrigida por el movimiento
@@ -151,7 +151,6 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
   ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/fmri_bet.png)
 
-  
+
 
 ## **Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
-
