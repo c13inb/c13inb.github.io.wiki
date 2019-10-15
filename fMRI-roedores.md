@@ -122,11 +122,11 @@ inb_bruker_recursive_convert_mih.sh 5 5;
   mcflirt -in fmri_oriented.nii.gz -out mri_oriented_mocorr.nii.gz -mats -plots -report
   ```
 
-**Paso 11**. hacer el Bet para la imagen funcional
+**Paso 11**. Hacer el Bet para la imagen funcional
 
     Con `bet`
 
-- ```bash
+    ```bash
     bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m
     ```
 
@@ -152,4 +152,4 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 
 
-**Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
+**Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo importando el archivo con estos parámetros**
