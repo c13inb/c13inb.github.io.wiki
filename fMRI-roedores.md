@@ -17,7 +17,7 @@ Estos son los pasos que debes realizar previo a poder correr un GLM de primer ni
 
   ```
 
-  - **Paso 2**. En entrar en la carpeta del primer sujeto y buscar la secuencia funcional y la estructural. En este caso la carpetas 5 y 6 corresponden las secuencias de interés.
+- **Paso 2**. En entrar en la carpeta del primer sujeto y buscar la secuencia funcional y la estructural. En este caso la carpetas 5 y 6 corresponden las secuencias de interés.
 
 ```bash
 /misc/purcell/alfonso/prueba_frmri_rata/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/5/pdata/1
@@ -56,7 +56,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
   ```
 
-  - **Paso 5** abrir las imagenes con el visor de tu elección y revisar que hayan sido correctamente transformadas
+- **Paso 5** abrir las imagenes con el visor de tu elección y revisar que hayan sido correctamente transformadas
 
     ```bash
     fsleyes fmri.nii.gz T2.nii.gz
@@ -78,7 +78,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
   fslchpixdim fmri.nii.gz 4.5 4.5 12 1
   ```
 
-  - **Paso 8.**  Voltear el eje  x ambas imagenes con el comando `fslswapdim`
+- **Paso 8.**  Voltear el eje  x ambas imagenes con el comando `fslswapdim`
 
     ```bash
     # T2
@@ -87,7 +87,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
     T2.nii.gz -x y z T2_oriented.nii.gz
     ```
 
-    - **Paso 9.** Correr  `BET` para quitar cráneo y meninges de la T2. puede hacerse con `bet` o con `rbet` si tienes la fortuna de lograr instalarlo.
+- **Paso 9.** Correr  `BET` para quitar cráneo y meninges de la T2. puede hacerse con `bet` o con `rbet` si tienes la fortuna de lograr instalarlo.
 
       con  `bet`:
 
@@ -122,11 +122,11 @@ inb_bruker_recursive_convert_mih.sh 5 5;
   mcflirt -in fmri_oriented.nii.gz -out mri_oriented_mocorr.nii.gz -mats -plots -report
   ```
 
-  - **Paso 11**. hacer el Bet para la imagen funcional
+- **Paso 11**. hacer el Bet para la imagen funcional
 
     Con `bet`
 
-  - ```bash
+- ```bash
     bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m
     ```
 
@@ -137,8 +137,7 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
     ```
 
-**Nota:** *en el caso de la funcional solo trasformara un volumen, por lo cual después debes multiplicar la mascara por tu imagen funcional ya corrigida por el movimiento
-
+**Nota:** en el caso de la funcional solo trasformara un volumen, por lo cual después debes multiplicar la mascara por tu imagen funcional ya corrigida por el movimiento
 
 
 - **Paso 12.** multiplicar la imagen funcional por la mascara generada en el bet y sobreescribir la ya existente
@@ -153,4 +152,4 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 
 
-## **Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
+**Todo está listo para correr primer nivel en FEAT. No olvides desactivar el BET y la corrección de movimiento. SI deseas incluir como regresores los parámetros de movimiento puedes hacerlo inportando el archivo con estos parámetros**
