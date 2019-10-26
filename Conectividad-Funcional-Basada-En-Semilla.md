@@ -20,7 +20,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
   
   ## OPCIÓN 1: USANDO FSL Y AFNI  DESDE LA TERMINAL
 
-  para mayores facilidades puedes descargar el script **[rmap_afni.sh](/home/alfonso/scripts/rmap_afni.sh)**. Una vez que le hayas dado permisos de ejecución al archivo simplemente necesitas correrlo de la siguiente manera:
+  para mayores facilidades puedes descargar el script **[rmap_afni.sh](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/rmap_afni.sh)**. Una vez que le hayas dado permisos de ejecución al archivo simplemente necesitas correrlo de la siguiente manera:
 
 ```rmap_afni.sh <archivo NIFTI preprocesado> < ROI binario> <nombre del output> ```
   
@@ -32,12 +32,11 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
   
   1.  Extraer la serie de tiempo promedio de tu funcional usando el ROI:
   
-     ```fslmeants -i sub-001_bandassed_denoised_warp_FWHM4.nii.gz -m pcc_mask.nii.gz -o pcc.ts```
+```fslmeants -i sub-001_bandassed_denoised_warp_FWHM4.nii.gz -m pcc_mask.nii.gz -o pcc.ts```
+
+Si realizaste bien este paso, al intrducir en la terminal el comando `head pcc.ts`  deberías ver lo siguiente:
   
-     Si realizaste bien este paso, al intrducir en la terminal el comando `head pcc.ts`  deberías ver lo siguiente:
-  
-     ``` 
-   -3.744489014 
+ ``` -3.744489014 
     1.972393204 
     10.74178089 
     14.54784234 
@@ -47,24 +46,21 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
    -25.47799781 
    -21.67057823 
    -11.75656644
-``` 
-     
-     2. Obtener el mapa de correlación con AFNI
-  
-        ```bash
-        3dTcorr1D -prefix sub-001_pcc_corrmap.nii.gz sub-001_bandassed_denoised_warp_FWHM4.nii.gz pcc.ts
-        ```
+```
+2. Obtener el mapa de correlación con AFNI
 
-
+```3dTcorr1D -prefix sub-001_pcc_corrmap.nii.gz sub-001_bandassed_denoised_warp_FWHM4.nii.gz pcc.ts```
 
 Puedes visualizar el mapa de correlación con el visor de tu preferencia. para visualizarlo con fsleyes escribe:
 
-```bash
-fsleyes -std sub-001_pcc_corrmap.nii.gz -dr 0.3 0.8   -cm red-yellow
-```
+```fsleyes -std sub-001_pcc_corrmap.nii.gz -dr 0.3 0.8   -cm red-yellow```
+
 
 **Si hiciste todo bien deberías ver algo como en la siguiente imagen:**
 
-![](/home/alfonso/Desktop/sub-001_pcc_corrmap.png)
+![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/sub-001_pcc_corrmap.png)
 
 ### Como podrás observar hemos obtenido un patrón muy conocido en la literatura. ¡¡Así es!! ¡¡Se trata de la ***Default Mode Network***!! 
+
+   
+     
