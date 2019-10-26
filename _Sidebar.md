@@ -20,6 +20,7 @@
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
     + [fMRI en roedores](./fMRI-roedores)
+    + [Conectividad Funcional](./SCA)
   + [DW-MRI](./DWMRI)
     + [Preprocesamiento de la imagen.](./DWMRI:-Preprocesamiento-de-datos)
     + [MRtrix3](./MRtrix3)
