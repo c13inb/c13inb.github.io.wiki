@@ -20,7 +20,7 @@
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
     + [fMRI en roedores](./fMRI-roedores)
-    + [Conectividad Funcional](https://github.com/c13inb/c13inb.github.io/wiki/Conectividad-Funcional-Basada-En-Semilla)
+    + [Conectividad Funcional Basada en Semilla](https://github.com/c13inb/c13inb.github.io/wiki/Conectividad-Funcional-Basada-En-Semilla)
   + [DW-MRI](./DWMRI)
     + [Preprocesamiento de la imagen.](./DWMRI:-Preprocesamiento-de-datos)
     + [MRtrix3](./MRtrix3)
