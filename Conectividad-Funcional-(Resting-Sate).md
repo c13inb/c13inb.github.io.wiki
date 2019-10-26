@@ -7,7 +7,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
 - **[NIFTI  4D preprocesado](https://drive.google.com/file/d/14Mx4MbFO2GjrMWvq4-CHX3HHbiN_A3jh/view?usp=sharing)** (pronto existirá una sección sobre preprocesamiento de datos de  resting state)
 ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/func.gif)
 
-- **[ NIFTI ROI binario](/home/alfonso/Desktop/pcc_mask.nii.gz)** (Consula como hacer un ROI binario [aquí](https://www.youtube.com/watch?v=fIu4tUjRfUE&t=145s)
+- **[ NIFTI ROI binario](/home/alfonso/Desktop/pcc_mask.nii.gz)** (Consula como hacer un ROI binario [aquí](https://www.youtube.com/watch?v=fIu4tUjRfUE&t=145s))
 
   ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/pcc_mask.png)
 
