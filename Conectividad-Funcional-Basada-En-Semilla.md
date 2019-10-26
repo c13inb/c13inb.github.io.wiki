@@ -18,7 +18,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
 
   
   
-  ## OPCIÓN 1: USANDO FSL Y AFNI  DESDE LA TERMINAL
+## OPCIÓN 1: USANDO FSL Y AFNI  DESDE LA TERMINAL
 
   para mayores facilidades puedes descargar el script **[rmap_afni.sh](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/rmap_afni.sh)**. Una vez que le hayas dado permisos de ejecución al archivo simplemente necesitas correrlo de la siguiente manera:
 
@@ -30,7 +30,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
 
   **A continuación explicaremos en detalle que es lo que hace este script:**
   
-  1.  Extraer la serie de tiempo promedio de tu funcional usando el ROI:
+  **1.  Extraer la serie de tiempo promedio de tu funcional usando el ROI:**
   
 ```fslmeants -i sub-001_bandassed_denoised_warp_FWHM4.nii.gz -m pcc_mask.nii.gz -o pcc.ts```
 
@@ -47,7 +47,7 @@ Si realizaste bien este paso, al intrducir en la terminal el comando `head pcc.t
    -21.67057823 
    -11.75656644
 ```
-2. Obtener el mapa de correlación con AFNI
+**2. Obtener el mapa de correlación con AFNI**
 
 ```3dTcorr1D -prefix sub-001_pcc_corrmap.nii.gz sub-001_bandassed_denoised_warp_FWHM4.nii.gz pcc.ts```
 
@@ -62,5 +62,30 @@ Puedes visualizar el mapa de correlación con el visor de tu preferencia. para v
 
 ### Como podrás observar hemos obtenido un patrón muy conocido en la literatura. ¡¡Así es!! ¡¡Se trata de la ***Default Mode Network***!! 
 
-   
+***
+## OPCIÓN 2: USANDO R
+
+antes de correr el script  asegúrate de tener instalados los paquetes en R:
+- oro.nifti
+- neurobase
+- RNifti
+Si no los tienes instalados  simplemente abre una terminal de R y escribe:
+
+`install.packages(c("oro.nifti","neurobase","RNifti"))`
+
+Para mayores facilidades puedes descargar el script **[gen_corrmap.R](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/gen_corrmap.R)**. Este script corre desde la terminal de bash pero llama a R para poder funcionar. En explicaremos como funcionaría si lo corrieras dentro de R. 
+para correrlo simplemente teclea desde bash:
+
+`./gen_corrmap.R < NIFTI 4D > < ROI 3D > < nombre del output > `
+
+
+
+Si quieres aprender como funciona el proceso dentro de R puedes abir Rstudio para interactuar con el script. Todo lo siguiente son comandos de R:
+
+**1. Cargar los paquetes necesarios para trabajar**
+  ```
+library(magrittr)
+library(oro.nifti)
+```
+
      
