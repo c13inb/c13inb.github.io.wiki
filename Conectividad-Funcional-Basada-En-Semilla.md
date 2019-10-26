@@ -74,19 +74,19 @@ Si no los tienes instalados  simplemente abre una terminal de R y escribe:
 
 `install.packages(c("oro.nifti","neurobase","RNifti"))`
 
-Para mayores facilidades puedes descargar el script **[gen_corrmap.R](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/gen_corrmap.R)**. Este script corre desde la terminal de bash pero llama a R para poder funcionar. En explicaremos como funcionaría si lo corrieras dentro de R. 
-para correrlo simplemente teclea desde bash:
+Para mayores facilidades puedes descargar el script **[gen_corrmap.R](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/gen_corrmap.R)**. Este script corre desde la terminal de bash pero llama a R para poder funcionar. En breve explicaremos cómo funciona. Para correrlo simplemente teclea desde bash:
 
 `./gen_corrmap.R < NIFTI 4D > < ROI 3D > < nombre del output > `
 
 
 
-Si quieres aprender como funciona el proceso dentro de R puedes abir Rstudio para interactuar con el script. Todo lo siguiente son comandos de R:
+Si quieres aprender como funciona el proceso dentro de R puedes abrir Rstudio para interactuar con el script. Todo lo siguiente son comandos de R:
 
 **1. Cargar los paquetes necesarios para trabajar**
   ```
 library(magrittr)
 library(oro.nifti)
+library(neurobase)
 ```
 **2. Definir nombre del output:**
  
@@ -107,7 +107,7 @@ d <- dim(func)
 ```
 func_mask <- niftiarr(img= roi, arr = 0)
 func_mask@.Data <- func[,,,1]
-func_mask[mask !=0] <- 1
+func_mask[func_mask !=0] <- 1
 ```
 ![](https://github.com/alffajardo/mri_data/tree/master/tutorials/sca/func_mask.png)
 
@@ -126,4 +126,13 @@ rvalues <- matrix(func[func_mask !=0],ncol=d[4]) %>%
 
 **NOTA:** Quizás te preguntes por qué no hicimos directamente las correlaciones con un ciclo for iterando sobre las coordenadas  de cada uno de los voxeles de la  imagen funcional. la respuesta es que realizar literalmente miles de procesos iterativos en un ciclo for, haría que tu código fuera asquerosamente lento. Realmente no quieres eso.
 
-     
+**7. Utilizamos la máscara creada previamente para llenarla con los datos recién computados (coeficientes de pearson).**
+```
+rmap <- func_mask
+rmap[rmap !=0] <- rvalues
+```
+ **8. Escribir el output** 
+
+```
+write_nifti(rmap,output)
+```
