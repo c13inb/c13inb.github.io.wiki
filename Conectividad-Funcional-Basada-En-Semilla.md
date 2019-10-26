@@ -26,7 +26,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
   
   ejemplo: 
 
-  ```./rmap_afni.sh sub-001_bandassed_denoised_warp_FWHM4.nii.gz pcc_mask.nii.gz sub-001_pcc```
+  ```./rmap_afni.sh sub-001_bandassed_denoised_warp_FWHM4.nii.gz pcc_mask.nii.gz sub-001_pcc_corrmap```
 
   **A continuación explicaremos en detalle que es lo que hace este script:**
   
@@ -136,6 +136,6 @@ rmap[rmap !=0] <- rvalues
 ```
 write_nifti(rmap,output)
 ```
-### Si observas con atención notarás que los resultados de ambos scripts son identicos. Así que puedes usar la que te sea más fácil. Si deseas adquirir un nivel mayor de experiencia sobre lo que estás haciendo te recomendamos estudiar el código de R que se ha provisto.
+### Si observas con atención notarás que los resultados de ambos scripts son identicos. Así que puedes usar el que te sea más fácil. Si deseas adquirir un nivel mayor de experiencia sobre lo que estás haciendo te recomendamos estudiar el código de R que se ha provisto.
 
 ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/sub-001_pcc_corrmap_R.png)
