@@ -36,7 +36,8 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
 
 Si realizaste bien este paso, al intrducir en la terminal el comando `head pcc.ts`  deberías ver lo siguiente:
   
- ``` -3.744489014 
+ ``` 
+  -3.744489014 
     1.972393204 
     10.74178089 
     14.54784234 
@@ -87,5 +88,42 @@ Si quieres aprender como funciona el proceso dentro de R puedes abir Rstudio par
 library(magrittr)
 library(oro.nifti)
 ```
+**2. Definir nombre del output:**
+ 
+```output <- "sub-001_pcc_corrmap_R"```
+
+**3. Leer la imagen funcional y el ROI.** Se leen con paquetes diferentes
+```
+func <- RNifti::readNifti("sub-001_bandassed_denoised_warp_FWHM4.nii.gz")
+roi <- readNIfTI("pcc_mask.nii.gz",reorient = FALSE)
+```
+**4. Obtener las dimensiones de la imagen funcional**
+
+```
+d <- dim(func)
+```
+**4. Crear una máscara para hacer el analisis**
+
+```
+func_mask <- niftiarr(img= roi, arr = 0)
+func_mask@.Data <- func[,,,1]
+func_mask[mask !=0] <- 1
+```
+![](https://github.com/alffajardo/mri_data/tree/master/tutorials/sca/func_mask.png)
+
+### **5. Extraer la serie temporal del ROI**
+
+```
+ts <- matrix(func[roi!=0],ncol = d[4]) %>%
+  colMeans()
+```
+**6. Aqui se estan haciendo dos pasos. Primero se están extrayendo los datos de la imate funcional y transponiendolos a una matrix de dos dimensiones, y después cada una de las filas de la matrix se correlaciona con la serie de tiempo obtenida el paso anterior.**
+
+```
+rvalues <- matrix(func[func_mask !=0],ncol=d[4]) %>%
+  apply(.,1,cor,ts)
+```
+
+**NOTA:** Quizás te preguntes por qué no hicimos directamente las correlaciones con un ciclo for iterando sobre las coordenadas  de cada uno de los voxeles de la  imagen funcional. la respuesta es que realizar literalmente miles de procesos iterativos en un ciclo for, haría que tu código fuera asquerosamente lento. Realmente no quieres eso.
 
      
