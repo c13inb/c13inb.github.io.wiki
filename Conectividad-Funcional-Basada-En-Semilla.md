@@ -70,7 +70,7 @@ antes de correr el script  asegúrate de tener instalados los paquetes en R:
 - oro.nifti
 - neurobase
 - RNifti
-Si no los tienes instalados  simplemente abre una terminal de R y escribe:
+Si no los tienes instalados  simplemente abre una consola de R y escribe:
 
 `install.packages(c("oro.nifti","neurobase","RNifti"))`
 
@@ -109,7 +109,7 @@ func_mask <- niftiarr(img= roi, arr = 0)
 func_mask@.Data <- func[,,,1]
 func_mask[func_mask !=0] <- 1
 ```
-![](https://github.com/alffajardo/mri_data/tree/master/tutorials/sca/func_mask.png)
+![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/func_mask.png)
 
 ### **5. Extraer la serie temporal del ROI**
 
@@ -124,7 +124,7 @@ rvalues <- matrix(func[func_mask !=0],ncol=d[4]) %>%
   apply(.,1,cor,ts)
 ```
 
-**NOTA:** Quizás te preguntes por qué no hicimos directamente las correlaciones con un ciclo for iterando sobre las coordenadas  de cada uno de los voxeles de la  imagen funcional. la respuesta es que realizar literalmente miles de procesos iterativos en un ciclo for, haría que tu código fuera asquerosamente lento. Realmente no quieres eso.
+**NOTA:** Quizás te preguntes por qué no hicimos directamente las correlaciones con un ciclo for iterando sobre las coordenadas de cada uno de los voxeles de la  imagen funcional. la respuesta es que al realizar literalmente miles de procesos iterativos en un ciclo for, eso haría que tu código fuera asquerosamente lento. Realmente no quieres eso.
 
 **7. Utilizamos la máscara creada previamente para llenarla con los datos recién computados (coeficientes de pearson).**
 ```
@@ -136,3 +136,6 @@ rmap[rmap !=0] <- rvalues
 ```
 write_nifti(rmap,output)
 ```
+### Si observas con atención notarás que los resultados de ambos scripts son identicos. Así que puedes usar la que te sea más fácil. Si deseas adquirir un nivel mayor de experiencia sobre lo que estás haciendo te recomendamos estudiar el código de R que se ha provisto.
+
+![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/sub-001_pcc_corrmap_R.png)
