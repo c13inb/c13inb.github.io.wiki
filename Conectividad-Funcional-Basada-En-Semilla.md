@@ -70,6 +70,7 @@ antes de correr el script  asegúrate de tener instalados los paquetes en R:
 - oro.nifti
 - neurobase
 - RNifti
+
 Si no los tienes instalados  simplemente abre una consola de R y escribe:
 
 `install.packages(c("oro.nifti","neurobase","RNifti"))`
@@ -78,9 +79,9 @@ Para mayores facilidades puedes descargar el script **[gen_corrmap.R](https://gi
 
 `./gen_corrmap.R < NIFTI 4D > < ROI 3D > < nombre del output > `
 
+**Ejemplo:** `./gen_corrmap.R  sub-001_bandassed_denoised_warp_FWHM4.nii.gz  pcc_mask.nii.gz pcc_map_R`
 
-
-Si quieres aprender como funciona el proceso dentro de R puedes abrir Rstudio para interactuar con el script. Todo lo siguiente son comandos de R:
+A continuación se explica lo que hace el script. Nota que se incluye sólo como realizar el análisis en la consola de R y para fines prácticos se excluyeron aquellos comandos necesarios para correr el script desde bash.
 
 **1. Cargar los paquetes necesarios para trabajar**
   ```
@@ -102,13 +103,15 @@ roi <- readNIfTI("pcc_mask.nii.gz",reorient = FALSE)
 ```
 d <- dim(func)
 ```
-**4. Crear una máscara para hacer el analisis**
+**4. Crear una máscara para hacer el análisis**
 
 ```
 func_mask <- niftiarr(img= roi, arr = 0)
 func_mask@.Data <- func[,,,1]
 func_mask[func_mask !=0] <- 1
 ```
+Si lo deseas puedes visualizar  la máscara utilizando el comando `orthographic(func_mask,crosshairs=F)`
+
 ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/func_mask.png)
 
 ### **5. Extraer la serie temporal del ROI**
@@ -117,7 +120,7 @@ func_mask[func_mask !=0] <- 1
 ts <- matrix(func[roi!=0],ncol = d[4]) %>%
   colMeans()
 ```
-**6. Aqui se estan haciendo dos pasos. Primero se están extrayendo los datos de la imate funcional y transponiendolos a una matrix de dos dimensiones, y después cada una de las filas de la matrix se correlaciona con la serie de tiempo obtenida el paso anterior.**
+**6. Aqui se estan haciendo dos pasos. Primero se están extrayendo los datos de la imagen funcional que se encuentran dentro la máscara y transponiendolos a una matriz de dos dimensiones el cual el número de columnas será el número de puntos temporales de la imagen 4d. Una vez vectorizados los datos,cada una de las filas de la matrix (series temporales de cada vóxel en la máscara) se correlaciona con la serie de tiempo obtenida el paso anterior y se almacenan los coeficientes de pearson en un objeto llamado rvalues.**
 
 ```
 rvalues <- matrix(func[func_mask !=0],ncol=d[4]) %>%
@@ -136,6 +139,6 @@ rmap[rmap !=0] <- rvalues
 ```
 write_nifti(rmap,output)
 ```
-### Si observas con atención notarás que los resultados de ambos scripts son identicos. Así que puedes usar el que te sea más fácil. Si deseas adquirir un nivel mayor de experiencia sobre lo que estás haciendo te recomendamos estudiar el código de R que se ha provisto.
+### Si observas con atención notarás que los resultados de ambos scripts son identicos. Así que puedes usar el que te sea más fácil. Si deseas adquirir un nivel mayor de experiencia sobre lo que estás haciendo te recomendamos estudiar el código de R que se ha provisto.Recuerda que para hacer analisis de grupo aún necesitas aplicar la transformada de Fischer a los datos.
 
 ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/sub-001_pcc_corrmap_R.png)
