@@ -8,7 +8,7 @@ En este tutorial aprenderás dos formas de hacer un seed-based correlation analy
 
   ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/func.gif)
 
-- **[ NIFTI ROI binario](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/pcc_mask.nii.gz)** (Consulta como hacer un ROI binario [aquí](https://www.youtube.com/watch?v=fIu4tUjRfUE&t=9s))
+- **[ NIFTI ROI binario](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/pcc_mask.nii.gz)** (Consulta como hacer un ROI binario [aquí](https://www.youtube.com/watch?v=p70utwa-NkU&t=51s))
 
   ![](https://github.com/alffajardo/mri_data/blob/master/tutorials/sca/pcc_mask.png)
 
