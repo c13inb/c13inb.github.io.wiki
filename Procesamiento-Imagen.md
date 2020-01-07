@@ -10,6 +10,7 @@ Aquí encontrarás varias herramientas con la cual puedes realizar procesamiento
   + [FEAT](./FEAT)
   + [Brain Extraction Tool (BET)](./FSL:-Brain-extraction-tool-BET): Elimina de las imágenes aquellas estructuras que rodean al cerebro (cráneo y meninges).
   + [Melodic](./FSL:-Melodic)
+  + [BIDS](./BIDS)
 + [MRtrix3](./MRtrix3)
 + [ImageJ](./ImageJ)
 
