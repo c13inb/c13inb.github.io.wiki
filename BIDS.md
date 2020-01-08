@@ -11,4 +11,4 @@ Una vez que organices tus datos, revisa que hayas hecho un buen trabajo, validan
 
 Listo para correr un contenedor? Tenemos instalado [Singularity](http://singularity.lbl.gov/) en el cluster del laboratorio! De igual forma, está instalado en el LAVIS!
 
-Como ejemplo, veamos cómo correr [fmriprep](https://fmriprep.readthedocs.io/en/stable/).  [Sigue esta liga para un corto tutorial.](./fmriprep.md)
+Como ejemplo, veamos cómo correr [fmriprep](https://fmriprep.readthedocs.io/en/stable/).  [Sigue esta liga para un corto tutorial.](./fmriprep)
