@@ -1,3 +1,4 @@
+
 # fmriprep
 
 
@@ -5,12 +6,13 @@
 
 Una vez que los datos están organizados en formato [BIDS](./BIDS), podemos utilizar [Singularity](https://singularity.lbl.gov/) para correr fMRIPrep. Además, utilzando el cluster, que está administrado mediante [SGE](https://es.wikipedia.org/wiki/Sun_Grid_Engine), se pueden correr varios sujetos de manera paralela. Para facilitar la vida, el script `fsl_sub` encapsula los comandos necesarios para la utilización del cluster SGE.
 
-**OJO:** Si vas a correr muchos sujetos de forma simultánea, **existe el riesgo de que satures el cluster.**. Para evitarlo puedes hacer dos cosas:
+
+>  :warning:Si vas a correr muchos sujetos de forma simultánea, **existe el riesgo de que satures el cluster.**. Para evitarlo puedes hacer dos cosas:
 1. Envía tus sujetos de diez en diez.
 2. Solicita mucho RAM para cada uno de los trabajos utilizando el switch `-R` de `fsl_sub`.
 
 
-Aquí abajo hay un ejemplo de un script para enviar a analizar a un grupo de sujetos. En el ejemplo, la carpeta BIDS (asignada a la variable `bidsDir`) tiene a los sujetos con nomenclatura `sub-????`, donde cada `?` indica un dígito. Es decir, hay desde el sujeto `sub-0001` hasta potencialmente el `sub-9999`. Entonces, para enviar a los sujetos `sub-0001` al `sub-0009`, podemos poner que se procesen los sujetos `${bidsDir}/sub-000?` en la línea donde generamos la lista de sujetos a procesar.
+Aquí abajo hay un ejemplo de un script para enviar a analizar a un grupo de sujetos. En el ejemplo, la carpeta BIDS (asignada a la variable `bidsDir`) tiene a los sujetos con nomenclatura `sub-????`, donde cada `?` indica un dígito. Es decir, hay desde el sujeto `sub-0001` hasta potencialmente el `sub-9999`. Entonces, para enviar a los sujetos `sub-0001` al `sub-0009`, podemos poner que se procesen los sujetos `${bidsDir}/sub-000?` en la línea donde generamos la lista de sujetos a procesar. Como vemos en la línea que invoca a `fsl_sub`, estamos solicitando 8 GB de RAM para cada trabajo (`-R 8`).
 
 ```bash
 #!/bin/bash
