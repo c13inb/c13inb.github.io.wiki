@@ -43,7 +43,7 @@ scpresume lconcha@penfield.inb.unam.mx:/misc/mansfield/lconcha/misResultados /ho
 Este último ejemplo copiaría toda la carpeta misResultados dentro de Desktop en la laptop, y si algo fallara, lo puedo volver a correr, y continuará donde se quedó.
 
 
-## Me gustaría ver la carpeta remota como si fuera local
+# Me gustaría ver la carpeta remota como si fuera local
 Elegante! Es una manera muy cómoda para, por ejemplo, utilizar `mrview` en tu laptop para ver un archivo que está en el cluster, sin tener que copiarlo! (Considera que cada vez que lo vas a visualizar, el archivo viajará por internet, por lo que archivos demasiado grandes sí tardarán en abrir).
 
 Primero, en tu laptop debes instalar `sshfs` (ssh file system). En ubuntu es muy fácil:
