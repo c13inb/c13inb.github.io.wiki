@@ -12,7 +12,9 @@ Una vez que los datos están organizados en formato [BIDS](./BIDS), podemos util
 2. Solicita mucho RAM para cada uno de los trabajos utilizando el switch `-R` de `fsl_sub`.
 
 
-Aquí abajo hay un ejemplo de un script para enviar a analizar a un grupo de sujetos. En el ejemplo, la carpeta BIDS (asignada a la variable `bidsDir`) tiene a los sujetos con nomenclatura `sub-????`, donde cada `?` indica un dígito. Es decir, hay desde el sujeto `sub-0001` hasta potencialmente el `sub-9999`. Entonces, para enviar a los sujetos `sub-0001` al `sub-0009`, podemos poner que se procesen los sujetos `${bidsDir}/sub-000?` en la línea donde generamos la lista de sujetos a procesar. Como vemos en la línea que invoca a `fsl_sub`, estamos solicitando 8 GB de RAM para cada trabajo (`-R 8`).
+Aquí abajo hay un ejemplo de un script para enviar a analizar a un grupo de sujetos. En el ejemplo, la carpeta BIDS (asignada a la variable `bidsDir`) tiene a los sujetos con nomenclatura `sub-????`, donde cada `?` indica un dígito. Es decir, hay desde el sujeto `sub-0001` hasta potencialmente el `sub-9999`. Entonces, para enviar a los sujetos `sub-0001` al `sub-0009`, podemos poner que se procesen los sujetos `${bidsDir}/sub-000?` en la línea donde generamos la lista de sujetos a procesar.
+
+Como vemos en la línea que invoca a `fsl_sub`, estamos solicitando 8 GB de RAM para cada trabajo (`-R 8`), y en las opciones que pasamos a fmriprep, pedimos que el máximo de memoria sean 6000 MB (`--mem_mb 7000`). Como medida adicional, pedimos que cada trabajo no utilice más de un CPU con `--nthreads 1`. Estos detallitos harán que los usuarios de las computadoras no se enojen con nosotros porque estemos acabándonos los recursos de sus máquinas.
 
 ```bash
 #!/bin/bash
@@ -54,7 +56,10 @@ do
   --output-space template \
   -w $workDir \
   --resource-monitor \
-  --write-graph
+  --write-graph \
+  --fs-license $FS_LICENSE \
+  --nthreads 1 \
+  --mem_mb 7000
   echo ""
   sleep 1
 done
