@@ -4,6 +4,8 @@
 
 [fMRIPrep](https://fmriprep.readthedocs.io/en/stable/) es una herramienta desarrollada por el grupo de Russ Poldrack que tiene como objetivo el pre-procesamiento de datos de resonancia funcional (BOLD) para su posterior análisis mediante otras herramientas. El pre-procesamiento de los datos es crucial para cualquier análisis de BOLD, ya sea de tareas, o de resting-state. Existe mucha controversia de cómo deben pre-procesarse los datos (ver, [por ejemplo](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5489207/)), pues algunas elecciones pueden llevar a diferentes resultados. fMRIPrep facilita la tarea de pre-procesamiento y ofrece varias alternativas que pueden calcularse de forma simultánea, facilitando la tarea del proceso de múltiples versiones de análisis.
 
+> :star: No olvides visitar este otro [tutorial](https://github.com/lanirem/documentation/wiki/FMRIPREP-preprocessing) para correr fmriprep en el LAVIS.
+
 Una vez que los datos están organizados en formato [BIDS](./BIDS), podemos utilizar [Singularity](https://singularity.lbl.gov/) para correr fMRIPrep. Además, utilzando el cluster, que está administrado mediante [SGE](https://es.wikipedia.org/wiki/Sun_Grid_Engine), se pueden correr varios sujetos de manera paralela. Para facilitar la vida, el script `fsl_sub` encapsula los comandos necesarios para la utilización del cluster SGE.
 
 

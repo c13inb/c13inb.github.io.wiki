@@ -2,6 +2,10 @@
 
 Bienvenido a la wiki del **Laboratorio de Imágenes de Resonancia Magnética**. Esta página contiene el repositorio para la wiki  y herramientas de los usuarios del MRI-lab.
 
+
+
+> :star: No olvides también visitar la [wiki del Lanirem](https://github.com/lanirem/documentation/wiki/XCP-Preprocessing), donde puedes encontrar aún más información!
+
 # Contenido en esta página
 1. [MRILab Wiki](#mrilab-wiki)
 1. [Advertencias](#advertencias)
