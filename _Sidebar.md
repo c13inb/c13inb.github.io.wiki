@@ -35,3 +35,4 @@
     + [SSH](./SSh)
     + [FreeSurfer](./Grosor-cortical)
     + [Git](./git)
+    + [Anaconda](./Anaconda)

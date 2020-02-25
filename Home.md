@@ -56,6 +56,7 @@ Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractogr
 + [[git]]. **Git** es una herramienta que permite el control de versiones de [código fuente](https://en.wikipedia.org/wiki/Source_code).
 + Información adicional para el grupo [[BIOINFO]].
 + [[Amira]] Es un software para visualización científica.
++ [[Anaconda]] Gesto de ambientes y paquetes de Python.
 
 
 ## Tutoriales Avanzados
