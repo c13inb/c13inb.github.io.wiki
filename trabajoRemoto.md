@@ -5,6 +5,18 @@ A veces, estando en tu casa, en el café, o en cualquier parte del mundo, necesi
 
 >  :warning: Solo UNA computadora de todo el cluster es accesible desde fuera del INB, y es `penfield.inb.unam.mx`. Una vez que llegues a `penfield` podrás brincarte a cualquier otra computadora del cluster, y ver el contendido de tu `home` y de `/misc`.
 
+# Quiero un artículo que no puedo acceder en casa
+Lo mejor es hacer un túnel ssh al laboratorio, y usar tu navegador local para ir al artículo
+Primero hacemos el túnel:
+```
+ssh -ND 8080 USER@penfield.inb.unam.mx
+```
+Te pedirá tu password de las computadoras del laboratorio. Luego vamos a otra terminal y abrimos un navegador web:
+```
+chromium-browser --proxy-server="socks5://localhost:8080"
+```
+Esto se puede hacer igualito usando `google-chrome`. Y sé que se puede hacer con firefox, usando la extensión `foxyproxy`. Búscala y si aprendes a hacerlo, edita esta página.
+
 
 # Quiero acceder gráficamente, con un entorno de escritorio
 Excelente, es una experiencia muy agradable tener una "computadora dentro de una computadora". Por favor sigue el tutorial de [x2go](./X2Go).
