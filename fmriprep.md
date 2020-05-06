@@ -68,3 +68,15 @@ done
 ```
 
 Por supuesto, esto es solo un ejemplo, y la miríada de opciones de fMRIPrep pueden consultarse en el [respectivo manual](https://fmriprep.readthedocs.io/en/stable/).
+
+
+# Revisar el output
+`fmriprep` escribe muchos archivos, pero es muy fácil revisar el resultado a través de una página .html que crea por cada sujeto en la carpeta `$outDir`. Es tan sencillo como ir a la carpeta donde están los .html y dar clic en ellos para que se abran en un navegador.
+
+Yo soy muy flojo, por lo que abro de diez en diez como pestañas en el navegador. Por ejemplo, como `outDir=/misc/mansfield/lconcha/TMP/out/test`, entonces puedo escribir en la terminal:
+```
+chromium-browser ${outDir}/fmriprep/sub-001?.html
+```
+y voy a ver los reportes del sujeto `sub-0010` al `sub-0019`.
+
+:star:  Esto funciona incluso mediante `sshfs`!
