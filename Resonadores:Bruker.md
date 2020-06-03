@@ -20,10 +20,23 @@ La transferencia de los datos se puede realizar en varios formatos:
 
 En las computadoras del clúster, puedes acceder a tus datos en las rutas `/misc/bruker_pvDatasets2` y `/misc/bruker_pvDatasets3`, que corresponden a `/mnt/pvDatasets2` y `/mnt/pvDatasets3`, respectivamente.
 
+
+# Convertir datos del bruker
 Si requieres convertir a .mif o .nii.gz sin pasar por DICOM tienes las siguientes maneras de hacerlo:
-1. El excelente convertidor [bruker2nifti](https://github.com/SebastianoF/bruker2nifti)
-2. El cómodo `convert_bruker`, que es parte de mrtrix. No es muy flexible para adquisiciones en sagital y axial, pero es muy bueno para extraer los gradientes de difusión.
-3. El script `inb_bruker_recursive_convert_mih.sh`, que encapsula a `convert_bruker`, pero te permite convertir a `.mih` todo un estudio en unos segundos. Ves lo que hay, decides qué necesitas, y usas `mrconvert` para convertir a .mif o .nii.gz.
+## [`brkraw`](https://brkraw.github.io/)
+Este convertidor salió en mayo-junio de 2020, y parece ser bastante maravilloso. Está hecho en python, así que usaremos `anaconda` del cluster:
+```
+inb_anaconda_on
+conda activate brkraw
+brkraw gui -i /misc/pvDatasets3/.... (carpeta del estudio).
+```
+
+## bruker2nifti
+Este es un buen convertidor [bruker2nifti](https://github.com/SebastianoF/bruker2nifti)
+## `convert_bruker`
+Cómodo convertidor, parte de mrtrix. No es muy flexible para adquisiciones en sagital y axial, pero es muy bueno para extraer los gradientes de difusión.
+
+El script `inb_bruker_recursive_convert_mih.sh`, que encapsula a `convert_bruker`, pero te permite convertir a `.mih` todo un estudio en unos segundos. Ves lo que hay, decides qué necesitas, y usas `mrconvert` para convertir a .mif o .nii.gz.
 
 # Tutoriales para el uso del resonador
 Las siguientes páginas de la wiki incluyen algunos tutoriales para el uso básico del resonador.
