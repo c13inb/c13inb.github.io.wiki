@@ -5,5 +5,5 @@ No tiene caso escribir un tutorial aquí. Googlea "markdown tutorial" y algo enc
 
 
 # Conversiones desde markdown
-Algo interesante de markdown es que puede usarse el mismo archivo para generar una página web, un pdf, un ebook, y hasta [presentaciones](./markdown_presentations.md) (web y power point!).
+Algo interesante de markdown es que puede usarse el mismo archivo para generar una página web, un pdf, un ebook, y hasta [presentaciones](./markdown_presentations) (web y power point!).
 Una herramienta sumamente útil para convertir de/desde markdown es [pandoc](https://pandoc.org/).
