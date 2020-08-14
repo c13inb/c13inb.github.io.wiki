@@ -44,6 +44,10 @@ pandoc -t FORMAT -s miarchivo.md -o mipresentacion.html
 - Donde `FORMAT` debe ser uno de `s5`, `slidy`, `slideous`, `dzslides` o `revealjs`.
 
 -------
+Quieres ver un resultado?
+Por [aquí!.](./presentaciones_geek.html)
+
+-------
 
 - `FORMAT` también puede ser `beamer`, pero en ese caso el output debe tener la extensión `pdf`
 - Se puede indicar un _theme_ de `beamer`:
