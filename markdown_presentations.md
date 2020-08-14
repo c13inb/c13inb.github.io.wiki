@@ -45,7 +45,7 @@ pandoc -t FORMAT -s miarchivo.md -o mipresentacion.html
 
 -------
 Quieres ver un resultado?
-Por [aquí!.](./presentaciones_geek.html)
+Por [aquí!.](https://github.com/c13inb/c13inb.github.io/blob/master/presentaciones_geek.html)
 
 -------
 
