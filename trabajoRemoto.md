@@ -44,7 +44,7 @@ La principal desventaja de `scp` es que le gusta copiar todo, y si algo falla, t
 ```bash
 rsync -avzh lconcha@penfield.inb.unam.mx:/misc/mansfield/lconcha/misResultados/final.txt /home/lconcha/Desktop/
 ```
-Hay un tutorial muy bueno de `rsync` [aquí](scp lconcha@penfield.inb.unam.mx:/misc/mansfield/lconcha/misResultados/final.txt /home/lconcha/Desktop/).
+Hay un tutorial muy bueno de `rsync` [aquí](https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/).
 
 Un truco muy bonito es generar un [alias](https://blog.desdelinux.net/creando-alias-en-gnulinux/) con todas las mejores opciones de `rsync` en un comando facilito de usar. Por ejemplo podemos hacer el alias del comando `scpresume`, para llamar a `rsync` con mil opciones, y usarlo cómodamente como si fuera un `scp`:
 
