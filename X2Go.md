@@ -56,7 +56,7 @@ Al hacer click se abre la ventana con las opciones de conexión. En ella se conf
 
 * **Host** dónde colocaremos la dirección  de **PENFIELD** `132.248.142.55`, o `penfield.inb.unam.mx`
 * **Usuario** es el usuario que usamos al acceder al clúster. 
-* Y es muy importante que en la sección *Tipo de sesión*, seleccionemos el gestor **LXDE**. Ya que es el más liviano de los gestores disponibles, además de que **Unity** el típico gestor de **Ubuntu** no está disponible para este servicio.
+* :warning: Es muy importante que en la sección *Tipo de sesión*, seleccionemos el gestor **LXDE**. Ya que es el más liviano de los gestores disponibles, además de que **Unity** el típico gestor de **Ubuntu** no está disponible para este servicio.
 
 Es importante que el **nombre de la sesión sea descriptivo** y haga referencia al servidor y a la conexión que se realiza.
 
