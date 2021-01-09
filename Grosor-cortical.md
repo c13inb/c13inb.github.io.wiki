@@ -18,3 +18,7 @@ Para el análisis del grosor cortical utilizando Freesurfer se necesitan imágen
    a) ``` recon-all -s nombredelsujeto -i /datos/maquina/usuario/CarpetaA/nombredelsujeto/0001.dcm ```
 
    b) ``` recon-all -s nombredelsujeto -i /datos/maquina/usuario/CarpetaA/nombred ```
+
+:warning: A partir de enero de 2021 la versión por default es la 7.0. 
+
+:warning: Muchos análisis se hicieron en el lab usando la versión 5.3, que ya no corre en ubuntu 18.04 por una [discrepancia](https://www.mail-archive.com/freesurfer@nmr.mgh.harvard.edu/msg47059.html) de `perl`. Por lo tanto, para correr la versión 5.3 es necesario hacerlo a través de un contenedor de [singularity](https://github.com/c13inb/c13inb.github.io/wiki/singularity_presentation), que quedó grabado en `/home/inb/lconcha/fmrilab_software/containers/freesurfer_5.3.sif`. Para correr un sujeto, un puede usar, por ejemplo, el comando: `singularity run /home/inb/lconcha/fmrilab_software/containers/freesurfer_5.3.sif recon-all -subjid XXXX -autorecon1`
