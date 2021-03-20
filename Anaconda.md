@@ -64,13 +64,15 @@ Si en el ambiente *(base)* de Anaconda hay paquetes que necesitas pero no están
 >  :warning: No es posible modificar los ambientes (base) y (dipy) del cluster, tratar de modificarlos de alguna manera lanzara un error de permisos.
 
 ### Configuracion inicial en tu cuenta para crear nuevos ambiente
-Por default Anaconda crea los nuevos ambientes del usuario en su carpeta /home, esto no es saludable para el cluster, ya que ambientes muy pesados podrian entorpercerlo y afectar respaldos.
+Por default Anaconda crea los nuevos ambientes del usuario en su carpeta /home. Esto no es saludable para el cluster ya que ambientes muy pesados podrían entorpercerlo y afectar respaldos.
 
-Para cambiar esto necesitamos hacer una configuracion sencilla en tu cuenta. Primero, es necesario crees un nuevo folder donde quieras almacenar tus ambientes, la reglamentacion  del cluster es que sea en algun folder de la carpeta misc y de preferencia dentro de una carpeta con titulo nobackup. Posteriormente escribiremos en la terminal
+Para cambiar esto necesitamos hacer una configuracion sencilla en tu cuenta. Primero es necesario crees un nuevo folder donde quieras almacenar tus ambientes. La reglas del cluster indican que sea un folder de la carpeta /misc y de preferencia dentro de una carpeta con titulo nobackup. 
+
+En una terminal nueva (que empiece en tu home) escribimos:
 ```
 gedit .condarc
 ```
-la cual abrira gedit, donde a continuacion pegaremos las siguientes lineas (cambiando "/misc/ruta/a/tu/folder/de/ambientes"  a la ruta del folder que acabas de crear) y le daremos Save
+la cual abrira gedit con un nuevo archiuvo .condrac vacio. Continuacion pegaremos las siguientes lineas (cambiando "/misc/ruta/a/tu/folder/de/ambientes"  a la ruta del folder que acabas de crear) y le daremos Save
 ```
 envs_dirs:
  - /misc/ruta/a/tu/folder/de/ambientes
@@ -80,7 +82,7 @@ env_prompt: ({name})
 Con esto tendremos Anaconda listo para crear ambientes nuevos.
 
 ### Crear/eliminar ambientes nuevos
-Para crear un ambiente nuevo de Anaconda escribimso en la terminal:
+Para crear un ambiente nuevo de Anaconda escribimos en la terminal:
 ```
 conda create -n myenv python
 ```
