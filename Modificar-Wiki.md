@@ -9,6 +9,8 @@ Para esto deberás contactar al Doctor Concha y darle tu usuario de github.
 
 Ya siendo colaborador puedes modificar la wiki con las opciones de manera web o local como se describe por aca: https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages
 
+La wiki esta escrita en lenguaje Markdown. Es muy simple de aprender y utilizar. Una googleada y unos 20 mins bastara. Para ver un cheatsheet de uso puedes empezar aca https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet .
+
 Algunas reglas básicas para la organización de la Wiki:
 - Si trabajas de forma local el archivo del markdown sera el titulo de tu entrada en la wiki. Dale un nombre descriptivo. No usar `\ / : * ? " < > |` para que no haya conflictos en copias locales en algunos sistemas operativos *cough cough* windows *cough cough*.
 - Si quieres que tu pagina aparezca en la sidebar de la derecha necesitas modificar el archivo _Sidebar (si estas usando el repo de manera local). En la interfaz web basta con apretar en el botón editar en "Tabla de contenidos".
