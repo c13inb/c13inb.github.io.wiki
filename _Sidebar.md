@@ -1,7 +1,7 @@
 **Tabla de contenidos**
 
   + [[Home]]
-  + [Como colaborar en la Wiki](./Modificar Wiki)
+  + [Como colaborar en la Wiki](./Modificar-Wiki)
   + [rocket.chat](./rocket.chat)
   + [[Resonadores]]
     + [Bruker](./Resonadores:Bruker)
