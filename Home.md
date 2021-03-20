@@ -19,8 +19,7 @@ Te invitamos a apoyar el desarrollo de esta wiki de las siguientes formas:
 1. Si deseas complementar o corregir alguna entrada que ya está en la wiki.
 1. Si aprendes algo nuevo y lo quieres incluir en esta wiki para que los demás podamos aprenderlo también.
 
-Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Si quieres participar ponte en contacto con el [administrador de la wiki y del cluster](lconcha@unam.mx). La wiki está en lenguaje `Markdown` el cual es muy sencillo de aprender. Para aprender más sobre como dominar Markdown revisa este [tutorial](https://guides.github.com/features/mastering-markdown/).
-
+Si deseas colaborar en esta wiki es necesario tener una cuenta de github y ser colaborador de este repositorio-wiki. Mas info en este [link](./Modificar-Wiki)
 
 ## Advertencias
 Recuerda que el clúster es un sistema que depende de que los equipos que lo forman estén activos y en condiciones adecuadas.
