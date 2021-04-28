@@ -1,5 +1,6 @@
 # PPMI, BIDS
 Para bajar datos de PPMI y convertirlos a [BIDS](./BIDS).
+:information_source: Requiere [docker](https://www.docker.com/) y python 3.x, así como una cuenta en PPMI.
 
 ## Bajar datos
 1.Ir a [PPMI](https://ida.loni.usc.edu/pages/access/search.jsp?tab=collection&loginKey=1607884889662832790&userEmail=lconcha%40unam.mx&project=PPMI&page=DOWNLOADS&subPage=IMAGE_COLLECTIONS).
