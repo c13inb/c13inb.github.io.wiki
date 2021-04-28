@@ -2,6 +2,7 @@
 Para bajar datos de PPMI y convertirlos a [BIDS](./BIDS).
 
 :information_source: Requiere [docker](https://www.docker.com/) y python 3.x, así como una cuenta en PPMI.
+
 :star: Basado en [PyPMI](https://pypi.org/project/pypmi/).
 
 ## Bajar datos
