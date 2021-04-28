@@ -1,4 +1,5 @@
 # PPMI, BIDS
+Para bajar datos de PPMI y convertirlos a [BIDS](./BIDS).
 
 ## Bajar datos
 1.Ir a [PPMI](https://ida.loni.usc.edu/pages/access/search.jsp?tab=collection&loginKey=1607884889662832790&userEmail=lconcha%40unam.mx&project=PPMI&page=DOWNLOADS&subPage=IMAGE_COLLECTIONS).
