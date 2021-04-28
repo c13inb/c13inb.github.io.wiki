@@ -41,7 +41,7 @@ pip install pypmi pydicom nibabel docker
 ipython
 ```
 4. Dentro de ipython:
-```python=
+```python
 from pypmi import bids
 bids.convert_ppmi('/mnt/newssd/rene/PPMI','/mnt/newssd/rene/bids') 
 ```
