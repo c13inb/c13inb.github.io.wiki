@@ -14,4 +14,4 @@ Listo para correr un contenedor? Tenemos instalado [Singularity](http://singular
 Como ejemplo, veamos cómo correr [fmriprep](https://fmriprep.readthedocs.io/en/stable/).  [Sigue esta liga para un corto tutorial.](./fmriprep)
 
 ## PPMI
-Para notas sobre cómo bajar datos de PPMI y convertirlos a BIDS, visita [aquí](./ppmi_bids).
+Para notas sobre cómo bajar datos de [PPMI](https://www.ppmi-info.org/) y convertirlos a BIDS, visita [aquí](./ppmi_bids).
