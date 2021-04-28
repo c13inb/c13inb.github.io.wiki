@@ -47,7 +47,7 @@ bids.convert_ppmi('/mnt/newssd/rene/PPMI','/mnt/newssd/rene/bids')
 ```
 La primera vez que lo corremos se tarda un poco, pues tiene que bajar un docker container de [heudiconv](https://github.com/nipy/heudiconv), y no hay mucha información en la terminal (me dí cuenta porque ví que estaba bajando muchos MB/s).
 Al terminar, tendremos nuestra carpeta bids
-```
+```bash
 (base) lconcha@syphon:/mnt/newssd/rene$ tree bids/
 bids/
 ├── CHANGES
