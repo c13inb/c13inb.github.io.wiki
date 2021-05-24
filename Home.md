@@ -61,6 +61,7 @@ Asuntos relacionados a imágenes pesadas adifusión, su procesamiento y tractogr
 ## Tutoriales Avanzados
 1. [Grosor Cortical](https://github.com/rcruces/MRI_analytic_tools/tree/master/Freesurfer_preprocessing), por rcruces.
 1. [Procesamiento DWI](https://github.com/rcruces/MRI_analytic_tools/tree/master/DWI_preprocessing), por rcruces.
+3. [Grosor Cortical con CIVET y FreeSurfer](https://elidom.github.io/Cortical-Thickness/), por elidom
 
 ## Enlaces externos
 + [Enlaces Interesantes](https://github.com/c13inb/c13inb.github.io/wiki/Enlaces) con diversas herramientas.
