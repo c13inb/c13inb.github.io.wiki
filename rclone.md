@@ -26,7 +26,7 @@ En la [página de rclone](https://rclone.org/overview/) encontrarás instruccion
 dropbox_mount=/misc/mansfield/lconcha/nobackup/mnt_dropbox
 mkdir $dropbox_mount
 ```
->  :warning: La carpeta está adentro de una carpeta llamada **`nobackup`**. Ya sabes por qué, verdad? Si no sabes, consulta la entrada de [[Datos]]
+>  :warning: La carpeta está adentro de una carpeta llamada **`nobackup`**. Ya sabes por qué, verdad? Si no sabes, consulta la entrada de [[Clúster]]
 >  :warning: Si alguna vez lconcha se encuentra una carpeta de éstas montada en algún lugar _respaldable_ habrá [consecuencias graves](https://media.giphy.com/media/ToMjGpIYtgvMP38WTFC/source.gif).
 
 
