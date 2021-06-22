@@ -1,5 +1,7 @@
 **ToDo** Escribir una intro de MRtrix y donde encontrar herramientas
 
+
+
 ## Pre-procesamiento ##
 Para garantizar que la amplitud de las FOD no esté modulada por inhomogeneidades de B1, y para estandarizar las unidades con la que se miden (en lugar de arbitrarias, que sean un porcentaje de las imágenes b=0), tenemos el script ```
  inb_mrtrix3_preproc.sh ``` . A manera de ejemplo:
@@ -12,6 +14,8 @@ Para garantizar que la amplitud de las FOD no esté modulada por inhomogeneidade
 
 
 2. Ahora sí corremos el script de preprocesamiento de mrtrix3
+
+:warning:  Este script ya está viejo (2014). Se recomienda usarlo como guía, pero no usarlo directamente (lconcha, 2021)
 
 ``` inb_mrtrix3_preproc.sh dti_ec.nii.gz dti_ec_encoding.b 1000 b0_mask.nii.gz proc ```
 
