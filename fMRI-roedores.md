@@ -12,10 +12,9 @@ Estos son los pasos que debes realizar previo a poder correr un GLM de primer ni
 
 **Paso 1**. Copiar la carpeta de /misc/brucker al directorio de trabajo
 
-  ```bash
-  cp -r /misc/bruker_pvDatasets3/nmrsu/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/ $PWD
-
-  ```
+```bash
+cp -r /misc/bruker_pvDatasets3/nmrsu/20190827_112430_INB_C13_melatonina_ct03_7d_1_1/ $PWD
+```
 
 **Paso 2**. En entrar en la carpeta del primer sujeto y buscar la secuencia funcional y la estructural. En este caso la carpetas 5 y 6 corresponden las secuencias de interés.
 
@@ -61,6 +60,7 @@ fsleyes fmri.nii.gz T2.nii.gz
 ```
 
 ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/rat_t2_fmri.png)
+
 
 **Paso 6.** Crear una carpeta para el analisis y moverse a ella y también mover las imagenes a esta carpeta
 
