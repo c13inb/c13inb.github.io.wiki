@@ -34,34 +34,31 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 **Paso 4.** converter los mih a nifti con el comando `mrconvert` de mrtrix3
 
-  estructural:
+estructural:
 
-  ```bash
-  mrconvert 5_005_T2_TurboRARE_E5.mih T2.nii.gz
-  ```
+```bash
+mrconvert 5_005_T2_TurboRARE_E5.mih T2.nii.gz
+```
 
-  funcional:
+funcional:
 
-  ```R
-  mrconvert 6_006_T2star_FID_EPI_rsfMRI_20s_uniE6_E6.mih fmri.nii.gz
+```bash
+mrconvert 6_006_T2star_FID_EPI_rsfMRI_20s_uniE6_E6.mih fmri.nii.gz
+```
 
-  ```
+Es normal que aparezca esta advertencia:
 
-  Es normal que aparezca esta advertencia:
-
-  ```bash
-  mrconvert: [WARNING] transform matrix contains invalid entries - resetting to sane defaults
-  mrconvert: [100%] copying from "5_005_T2_TurboRARE_E5.mih" to "T2.nii.gz"
-  mrconvert: [100%] compressing image "T2.nii.gz"
-
-  ```
+```bash
+mrconvert: [WARNING] transform matrix contains invalid entries - resetting to sane defaults
+mrconvert: [100%] copying from "5_005_T2_TurboRARE_E5.mih" to "T2.nii.gz"
+mrconvert: [100%] compressing image "T2.nii.gz"
+```
 
 **Paso 5** abrir las imagenes con el visor de tu elección y revisar que hayan sido correctamente transformadas
 
-    ```bash
-    fsleyes fmri.nii.gz T2.nii.gz
-
-    ```
+```bash
+fsleyes fmri.nii.gz T2.nii.gz
+```
 
 ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/rat_t2_fmri.png)
 
@@ -69,45 +66,43 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 **Paso 7.** Para poder aplicar `BET` es necesario cambiar las dimensiones del header del archivo a unas que el programa pueda leer. esto implica cambiar de micras a milímetros y es necesario hacerlo para ambas imágenes. las nuevas dimenciones 1x1x12mm para la T2 y 4.5x4.5x12mm.  este procedimiento quitará las etiquetas lo cual nos resulta conveniente.
 
-  ***Nota imporante***: para que transforme todos los volúmenes de la fMRI tiene que agregarse un 1 adicional en el comando*
+***Nota imporante***: para que transforme todos los volúmenes de la fMRI tiene que agregarse un 1 adicional en el comando*
 
-  ```bash
-  ## convetir la T2
-  fslchpixdim T2.nii.gz 1 1 12
-  ## convertir la fMRI
-  fslchpixdim fmri.nii.gz 4.5 4.5 12 1
-  ```
+```bash
+## convetir la T2
+fslchpixdim T2.nii.gz 1 1 12
+## convertir la fMRI
+fslchpixdim fmri.nii.gz 4.5 4.5 12 1
+```
 
 **Paso 8.**  Voltear el eje  x ambas imagenes con el comando `fslswapdim`
 
-    ```bash
-    # T2
-    T2.nii.gz -x y z T2_oriented.nii.gz
-    # fMRI
-    T2.nii.gz -x y z T2_oriented.nii.gz
-    ```
+```bash
+# T2
+T2.nii.gz -x y z T2_oriented.nii.gz
+# fMRI
+T2.nii.gz -x y z T2_oriented.nii.gz
+```
 
 **Paso 9.** Correr  `BET` para quitar cráneo y meninges de la T2. puede hacerse con `bet` o con `rbet` si tienes la fortuna de lograr instalarlo.
 
-      con  `bet`:
+con  `bet`:
 
-      ```bash
-      # T2
-      bet T2_oriented.nii.gz  T2_oriented_bet.nii.gz  -f 0.68 -g 0 -m
+```bash
+# T2
+bet T2_oriented.nii.gz  T2_oriented_bet.nii.gz  -f 0.68 -g 0 -m
+```
 
-      ```
+Posteriormente tendrás que hacer correcciones manuales
 
-      Posteriormente tendrás que hacer correcciones manuales
+con `rbet`: primero neceistas estimar a ojo de buen cubero las coordenadas del centro de masa y el readio del cerebro de cada una de las secuencias. Puedes usar mrview o fsleyes para hacerlo. Una vez hecho esto escribes en la terminal: `rbet <input> <output>   -r  < radio en mm> -c <cordenadas (voxel) centro de masa>`
 
-      con `rbet`: primero neceistas estimar a ojo de buen cubero las coordenadas del centro de masa y el readio del cerebro de cada una de las secuencias. Puedes usar mrview o fsleyes para hacerlo. Una vez hecho esto escribes en la terminal: `rbet <input> <output>   -r  < radio en mm> -c <cordenadas (voxel) centro de masa>`
+Ejemplo:
 
-      Ejemplo:
-
-      ```bash
-      ## T2
-      rbet T2_oriented.nii.gz T2_oriented_rbet.nii.gz -r 65 -c 126 150 11 -m
-
-      ```
+```bash
+## T2
+rbet T2_oriented.nii.gz T2_oriented_rbet.nii.gz -r 65 -c 126 150 11 -m
+```
 
 ### **IMPRESIONANTI!!!**
 
@@ -117,38 +112,37 @@ inb_bruker_recursive_convert_mih.sh 5 5;
 
 **Paso 10.**  Hacer la corrección de movimiento de la imagen funcional.
 
-  ```bash
-  ## para ver más opciones teclear mcflirt sin argumentos
-  mcflirt -in fmri_oriented.nii.gz -out mri_oriented_mocorr.nii.gz -mats -plots -report
-  ```
+```bash
+## para ver más opciones teclear mcflirt sin argumentos
+mcflirt -in fmri_oriented.nii.gz -out mri_oriented_mocorr.nii.gz -mats -plots -report
+```
 
 **Paso 11**. Hacer el Bet para la imagen funcional
 
-    Con `bet`
+Con `bet`
 
-    ```bash
-    bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m
-    ```
+```bash
+bet fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet.nii.gz   -f 0.68 -g 0 -m
+```
 
-    Con `rbet`
+Con `rbet`
 
-    ```bash
-    rbet  fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet -r 65 -c 32 38 11 -m
-
-    ```
+```bash
+rbet  fmri_oriented_mocorr.nii.gz bet fmri_oriented_mocorr_bet -r 65 -c 32 38 11 -m
+```
 
 **Nota:** en el caso de la funcional solo trasformara un volumen, por lo cual después debes multiplicar la mascara por tu imagen funcional ya corrigida por el movimiento
 
 
 **Paso 12.** multiplicar la imagen funcional por la mascara generada en el bet y sobreescribir la ya existente
 
-  ```bash
-  fslmaths mri_oriented_mocorr.nii.gz -mul fmri_oriented_mocorr_bet_mask.nii.gz fmri_oriented_mocorr_bet.nii.gz
-  ```
+```bash
+fslmaths mri_oriented_mocorr.nii.gz -mul fmri_oriented_mocorr_bet_mask.nii.gz fmri_oriented_mocorr_bet.nii.gz
+```
 
-  ### **MARAVILLOSA JUGADA!!!**
+### **MARAVILLOSA JUGADA!!!**
 
-  ![](https://github.com/c13inb/c13inb.github.io/blob/master/images/fmri_bet.png)
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/fmri_bet.png)
 
 
 
