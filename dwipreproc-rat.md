@@ -7,12 +7,14 @@ Analizar datos de difusión puede ser bastante sencillo, pero para lograrlo se r
 ## Convertir de bruker a nifti
 Hay dos maneras, con las herramientas de mrtrix y scripts del laboratorio, o con brkraw. 
 
-Para este ejercicio, voy a usar unos datos que están guardados en una ruta de `/misc`, y sobre los que yo sé _a priori_ que el escaneo número `4` contiene los datos de difusión. Para facilitar el ejercicio, los convertiré en variables:
+Para este ejercicio, voy a usar unos datos adquiridos por Alejandra Garay e Hiram Luna que están guardados en una ruta de `/misc`  (que **se pueden bajar desde [este link](https://drive.google.com/file/d/1zsYkIuYDUeZZwslLpbwsX156dPn3T8Ci/view?usp=sharing)**), y sobre los que yo sé _a priori_ que el escaneo número `4` contiene los datos de difusión. Para facilitar el ejercicio, los convertiré en variables:
 
 ```bash=
 BRUKERFOLDER=/misc/hahn2/difusion_aprendizaje/20210712_092738_INB_C13_hluna_irm1_rata277_1_1
 SCANNUMBER=4
 ```
+
+
 :information_source: Recordemos que si el B0map (map shim) se hace justo antes de la adquisición de difusión, entonces habrá dos reconstrucciones del scan `4`. La primer reconstrucción será siempre la de las imágenes de difusión, y la segunda es el B0map. Además, en el set de difusiones, podremos encontrar como reconstrucción aparte los mapas cuantitativos de DTI calculados por Paravision, los cuales podemos ignorar.
 
 :information_desk_person: Más información sobre cómo convertir de bruker a nifti por [acá](https://github.com/c13inb/c13inb.github.io/wiki/Resonadores:Bruker).
