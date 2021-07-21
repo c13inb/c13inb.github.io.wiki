@@ -4,6 +4,8 @@ Analizar datos de difusión puede ser bastante sencillo, pero para lograrlo se r
 
 :information_source: El comando `dwipreproc` de mrtrix encapsula la mayoría de estos pasos. Sin embargo, se sugiere que toda persona involucrada en difusión lea este ejercicio y arme su propio pipeline de preprocesamiento. Esto es por dos razones: Primero, las cajas negras nunca son buenas cuando uno se dedica a aprender cosas, y por éso estamos en el ámbito académico ¿no?. Segundo, los defaults de `dwipreproc` están afinados para datos de humanos, y cuando lidiamos con DWIs de roedores, la cosa cambia bastante.
 
+:information_source: Otra fuente de información muy útil para aprender sobre preprocesamiento de DWI es [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_04_Preprocessing.html). Aunque los datos ahí preprocesados son de humanos, muchos de los conceptos son similares con lo que hacemos con datos de ratas. De paso date una vuelta por el resto de esa página, que está fenomenal.
+
 ## Convertir de bruker a nifti
 Hay dos maneras, con las herramientas de mrtrix y scripts del laboratorio, o con brkraw. 
 
