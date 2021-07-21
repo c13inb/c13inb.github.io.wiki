@@ -92,7 +92,7 @@ Primero que nada, tenemos que ver las imágenes antes de preprocesar, si no cóm
 mrview dwi.mif
 ```
 
-![](https://i.imgur.com/EbYzumN.gif)
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/raw_50.gif)
 
 (si no se ve un gif animado con las imágenes, da clic [aquí](https://i.imgur.com/EbYzumN.gif).
 
