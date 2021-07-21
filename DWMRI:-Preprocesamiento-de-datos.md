@@ -2,6 +2,8 @@
 
 Para un ejercicio más extenso, usando datos de roedor, visita [esta entrada](./dwipreproc-rat).
 
+Visita [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_04_Preprocessing.html) para más información (y más actualizada).
+
 
 ## Conversion de datos 
 + Convertir de [DICOM a NIFTI](./Procesamiento-Imagen:-De-DICOM-a-NIFTI)
