@@ -83,8 +83,22 @@ mrconvert -bvalue_scaling false r277_004_DWI_3shell_E4.mih dwi.mif
 
 
 
-## Denoising
+## Revisando los datos crudos
 :thumbsup: Independientemente de la vía de conversión que elegimos, estamos listos para preprocesar `dwi.mif`
+
+Primero que nada, tenemos que ver las imágenes antes de preprocesar, si no cómo vamos a saber que sí las mejoramos al final.
+
+```bash=
+mrview dwi.mif
+```
+![](https://i.imgur.com/EbYzumN.gif)
+Se ven primero las imágenes DWI, seguidas por cada dirección de gradiente de difusión con tres distintos valores b, cada una. Por eso la imagen se hace obscura periódicamente. Mientras más valor b, menos SNR. Se aprecia cómo a lo largo de la adquisición la imagen se desplaza hacia abajo (ventralmente). En algunas imágenes se ve un fenómeno de enrollamiento en la parte ventral, donde aparece como fantasma el cerebro, debido a un artefacto común en EPI ([N/2 ghosting](http://mriquestions.com/nyquist-n2-ghosts.html)). 
+
+![](https://i.imgur.com/HM0TKpi.png)
+Esta vista triplanar muestra un volumen DWI con al menos dos rebanadas con _signal dropout_. En la vista coronal se nota claramente que la imagen está totalmente desplazada hacia abajo. Esta rebanada es un outlier, y deberá ser detectada por `eddy` como tal.
+
+## Denoising
+
 
 **Este debe ser siempre el primer paso del preprocesamiento**, para que la estructura del ruido esté intacta.
 
