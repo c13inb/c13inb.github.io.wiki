@@ -91,7 +91,9 @@ Primero que nada, tenemos que ver las imágenes antes de preprocesar, si no cóm
 ```bash=
 mrview dwi.mif
 ```
+
 ![](https://i.imgur.com/EbYzumN.gif)
+
 Se ven primero las imágenes DWI, seguidas por cada dirección de gradiente de difusión con tres distintos valores b, cada una. Por eso la imagen se hace obscura periódicamente. Mientras más valor b, menos SNR. Se aprecia cómo a lo largo de la adquisición la imagen se desplaza hacia abajo (ventralmente). En algunas imágenes se ve un fenómeno de enrollamiento en la parte ventral, donde aparece como fantasma el cerebro, debido a un artefacto común en EPI ([N/2 ghosting](http://mriquestions.com/nyquist-n2-ghosts.html)). 
 
 ![](https://i.imgur.com/HM0TKpi.png)
