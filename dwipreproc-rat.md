@@ -251,4 +251,5 @@ dwi2tensor \
 
 Y los vemos con `mrview`:
 ![](https://i.imgur.com/VyYH2of.png)
+
 Los mapas RGB son notablemente más claros cuando son derivados de imágenes preprocesadas. Hay mucho menos verde, que era causado por el drift de las imágenes a lo largo de la adquisición en dirección dorso-ventral, cosa que fue minimizada con el registro logrado con `eddy`. Aún quedan detalles, pero ciertamente estas imágenes ya están trabajables, sobre todo en s. blanca.
