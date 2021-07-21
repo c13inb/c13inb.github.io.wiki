@@ -6,6 +6,9 @@ puede incluso redirigir las X (interfaz gráfica) y tráfico de red. Es un
 protocolo relativamente seguro ya que el tráfico de datos viaja de manera
 encriptada entre los equipos.
 
+En linux y mac ssh está instalado y listo para usarse. En windows puedes usar [mobaxterm](https://mobaxterm.mobatek.net/)
+o [putty](https://www.putty.org/).
+
 En particular el uso de este protocolo  permite acceder a los diferentes
 equipos en el clúster.  Esto es recomendable, por ejemplo, para organizar datos
 que se encuentren en determinado equipo, desde el equipo en cuestión. Por lo
