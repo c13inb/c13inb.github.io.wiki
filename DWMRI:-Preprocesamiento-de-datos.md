@@ -1,4 +1,8 @@
 
+
+Para un ejercicio más extenso, usando datos de roedor, visita [esta entrada](./dwipreproc-rat).
+
+
 ## Conversion de datos 
 + Convertir de [DICOM a NIFTI](./Procesamiento-Imagen:-De-DICOM-a-NIFTI)
 + Convertir de [PARREC a NIFTI](./Procesamiento-Imagen:-De-PARREC-a-NIFTI)
