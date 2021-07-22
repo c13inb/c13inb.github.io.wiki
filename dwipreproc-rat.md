@@ -107,7 +107,7 @@ Esta vista triplanar muestra un volumen DWI con al menos dos rebanadas con _sign
 **Este debe ser siempre el primer paso del preprocesamiento**, para que la estructura del ruido esté intacta.
 
 Usaremos `dwidenoise`, de mrtrix, usando todos sus defaults, lo que incluye que el estimador de ruido está basado en Cordero-Grande 2019. 
-:information_source: El algoritmo de Cordero-Grande está disponible en mrtrix  versión 3.0.0 y superiores. Revisa la documentación de `dwidenoise` para asegurarte que lo tengas incluido.
+:information_source: El algoritmo de Cordero-Grande está disponible en mrtrix  versión 3.0.0 y superiores. Revisa la documentación de `dwidenoise` para asegurarte que lo tengas incluido. :point_right: Una bonita alternativa para el denoising es el algoritmo de [LPCA de José Manjón](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0073021), encapsulado en el script `inb_dwidenoise_LPCA_manjon.sh`. Suele quitar aún más ruido que `dwidenoise` (a veces demasiado, pero pruébalo!).
 ```bash=
 dwidenoise -info -noise noiseestimation.mif dwi.mif dwi_d.mif
 ```
