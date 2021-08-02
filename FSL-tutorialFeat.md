@@ -3,13 +3,11 @@ Luis Concha
 Instituto de Neurobiología, UNAM Campus Juriquilla
 lconcha@unam.mx
 
-En este tutorial usaremos las computadoras del Lanirem. En caso de querer instalar fsl en su computadora, [sigue éstas instrucciones](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation). Para ello usaremos el sofware X2Go ([sigue esta liga para instalarlo](https://sites.google.com/d/1TWOLvciT4qZ7FlGXMb9uVtWTQHeJlpG1/p/1DcFJwXzT_-VGBpYdGWTEVPe-nKMbTzmW/edit)).
+En este tutorial usaremos las computadoras del Lanirem. En caso de querer instalar fsl en su computadora, [sigue éstas instrucciones]
+(https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation).
 
-Una vez que entremos con nuestras credenciales, veremos algo similar a ésto:
-![](https://i.imgur.com/7Lzra9f.png)
+Una vez que entremos con nuestras credenciales, abrimos una terminal.
 
-Abrimos una terminal, en `Inicio -> SystemTools-LXTerminal`
-![](https://i.imgur.com/LPM7w7B.png)
 
 
 ## Conversión de formato
@@ -19,6 +17,7 @@ Por lo tanto, en la terminal tecleamos:
 ```bash=
 cd /misc/hahn2/nobackup/fMRI2021
 ```
+
 Si queremos ver el contenido de la carpeta, usamos el comando:
 ```bash=
 ls
