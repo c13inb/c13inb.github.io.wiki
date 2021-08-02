@@ -14,9 +14,9 @@ La combinación de teclas para el acceso directo a la terminal es:
 
     Ctrl+Alt+t
 
-Esto abre una ventana en nuestra sesión gráfica actual. En ella está definido por default FSL 4. Para cambiar a FSL 5 el alias a usar es:
+Esto abre una ventana en nuestra sesión gráfica actual. En ella está definido por default FSL 5. Para cambiar a FSL 6.0.2 el alias a usar es:
 
-    fsl5
+    fsl602
 
 A su vez para regresar a que FSL 4 se usa:
 
@@ -27,6 +27,7 @@ Para versiones específicas existen los siguientes alias:
 fsl506
 fsl509
 fsl511
+fsl4
 ```
 
 
