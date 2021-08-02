@@ -1,14 +1,12 @@
-**ToDo** Falta una descrición de que es FEAT.
+
+
+# Tutorial básico
+:tipping_hand_person: Para un tutorial paso a paso para el análisis de un diseño de bloques, pulsa [aquí](./FSL-tutorialFeat).
+
 
 ## Para iniciar el uso de FEAT 
 
-1.- Archivos necesarios:
-
-+ T1, que es la imágen anatómica
-+ Funcional, que es la imágen funcional
-+ Archivo **.times** proveniente de la conversión de eprime u otro programa que ejecute el paradigma.
-
-2.- Convertir archivos al formato adecuado 
+1.- Convertir archivos al formato adecuado 
 
 Los archivos T1 y Funcional pueden estar en formato DICOM o en formato PARREC y ambos deben ser convertidos a formato NIFTI.
 
@@ -16,11 +14,11 @@ Para realizar dichas conversiones revise las siguientes ligas:
 + [De DICOM a NIFTI](./Procesamiento-Imagen:-De-DICOM-a-NIFTI)
 + [De PARREC a NIFTI](./Procesamiento-Imagen:-De-PARREC-a-NIFTI)
 
-3.-  Utilizar BET (Brain extraction tool) 
+2.-  Utilizar BET (Brain extraction tool) 
 
 Para poder utilizar la imagen estructural en FEAT, esta no debe tener tejido ajeno al encéfalo como lo las meninges o el cráneo. Para quitar estas estructuras de la imagen se usa en la terminal el comando [BET](./FSL_-Brain-extraction-tool-BET).
 
-4.- Abriendo FEAT 
+3.- Abriendo FEAT 
 
 Para abrir la herramienta, escribir en la terminal:**Feat** (¡No olvidar la mayúscula!)
 
