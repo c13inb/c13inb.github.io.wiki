@@ -6,6 +6,8 @@ Analizar datos de difusión puede ser bastante sencillo, pero para lograrlo se r
 
 :information_source: Otra fuente de información muy útil para aprender sobre preprocesamiento de DWI es [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_04_Preprocessing.html). Aunque los datos ahí preprocesados son de humanos, muchos de los conceptos son similares con lo que hacemos con datos de ratas. De paso date una vuelta por el resto de esa página, que está fenomenal.
 
+:tipping_hand_person: Estos pasos han sido encapsulados en el script `inb_dwi_bruker_preproc.sh` disponible el 24 de agosto de 2021 en Don Clusterio. Invoca el comando sin argumentos para aprender su uso. El script tiene la ventaja que además de hacer todo ésto, utiliza `eddy_quad` para hacer un reporte de control de calidad. Como bonus, se generan imágenes `png` para una rápida visualización de mapas RGB antes y después de pre-procesar los datos. Ojo, que aunque existe el script, se recomienda leer esta entrada para que sepas qué hace esa caja negra. El script está pensado en datos EPI-2D de rata, pero es probable que funcione en ratón, y con datos 3D-EPI. Para datos de humanos sería más conveniente usar `dwifslpreproc`.
+
 ## Convertir de bruker a nifti
 Hay dos maneras, con las herramientas de mrtrix y scripts del laboratorio, o con brkraw. 
 
