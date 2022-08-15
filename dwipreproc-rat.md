@@ -139,9 +139,14 @@ Este paso corrige inhomogeneidades geométricas inducidas por los gradientes de 
 
 :information_source: Si vas a instalar CUDA en tu laptop, encuentra las instrucciones por [acá](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html). 
 
-En don clusterio, hay varias máquinas listas para usar CUDA. Asegúrate de correr los siguientes comandos en una computadora con CUDA.
+En don clusterio, debemos preparar el ambiente para usar CUDA. Usa el siguiente comando:
 
-:information_source: Para saber si tienes CUDA instalado en la máquina, ejecuta el comando `nvidia-smi`. Si no se encuentra el comando, CUDA no está instalado. Una correcta instalación te debe desplegar información acerca de la tarjeta de video y los procesos que están corriendo en el GPU (de hecho lo puedes usar como una alternativa a `top` para GPU).
+```bash=
+source /home/inb/lconcha/fmrilab_software/tools/inb_config_cuda9.sh
+```
+Revisa más información sobre CUDA en Don Clusterio en [este link](https://github.com/c13inb/c13inb.github.io/wiki/CUDA).
+
+:information_source: El comando `nvidia-smi` te debe desplegar información acerca de la tarjeta de video y los procesos que están corriendo en el GPU (de hecho lo puedes usar como una alternativa a `top` para GPU).
 
 :information_source: En una instalación en una computadora personal, lo ideal es hacer un soft link llamado `eddy` que apunte a `eddy_cuda9.1`, ambos dentro de la carpeta `$FSLDIR/bin/`. Así, si mandamos llamar a `eddy`, automáticamente se ejecutará la versión cuda.
 
