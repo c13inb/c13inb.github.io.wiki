@@ -12,3 +12,9 @@ En realidad, lo único que hace ese script es revisar si CUDA 9.1 está instalad
 
 
 :warning: No todas las PCs tienen GPU Nvidia, por lo que no todas las máquinas corren CUDA. Si vas a estar haciendo cosas en GPU, primero fíjate si puedes usarlo. 
+
+
+:information_source: Update 25 de agosto 2022:
+Existe una cola en SGE llamada `nvidia.q` que está configurada para ser usada a través de `fsl_sub` de fsl 6.0.2 o 6.0.5. Para mandar muchos jobs con programas que aprovechan CUDA, se puede usar:
+
+    fsl_sub -q nvidia.q mi_script_que_usa_cuda.sh
