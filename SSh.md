@@ -90,4 +90,4 @@ Para hacer las transferencias a traves de ssh:
 
 # ssh-keygen
 Es un utilidad que permite generar, administrar y convertir llaveros de autentificación para el protocolo ssh.
-Por el momento habrá que revisar este link [generating ssh key gen]()
+[Revisa este link ](ssh-keygen)
