@@ -48,6 +48,12 @@ Si quieres aprender a utilizar `qsub` de verdad, consulta [acá](http://bioinfor
 
 
 
+## Controlando _multi-threaded jobs_
+
+:warning: Algunos comandos se paralelizan _dentro_ de un CPU, usando una tecnología llamada multi-threading. Esto es **encima de la paralelización del cluster**. Los usuarios deben ser cuidadosos de al enviar jobs paralelizados al cluster. 
+
+:information_source: Podemos usar `fsl_sub -s smp,$nthreads miscript.sh`, donde -s significa _ambiente paralelo_, y sus opciones son `smp` que así está bautizado el ambiente configurado en Don Clusterio, y `4` que es un ejemplo de cuantos threads quiere uno usar. El número de threads es distinto en cada PC, pero la gran mayoría tiene 7; solo las más nuevas como nyquist o geminis tienen 15 **Ejemplo:** `fsl_sub -s smp,7 tckgen -nthreads 7 -algorithm iFOD2 -seed_image mask.mif csd.mif tractos.tck`. Nótese como `-s smp,7` y `-nthreads 7` coinciden. Así, la PC a la que le caiga usará 7 de sus 7 slots en este job en particular, y no le puede caer otro job similar de manera simultánea. En una PC con 15 slots, le pueden caer dos de estos jobs sin problemas, y no se pone lenta.
+
 
 ## Una vez que enviaste tu job...
 
