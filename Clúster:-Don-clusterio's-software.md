@@ -16,7 +16,7 @@ Lista de software instalado en Don Clusterio orientado a neuroimagen, ciencia y 
 |  | |
 | [`Matlab`](https://www.mathworks.com/products/matlab.html) | <i>Programming language that expresses matrix and array mathematics directly.</i> |
 | [`rstudio`](https://www.rstudio.com/) | <i>Professional software for data science teams.</i> |
-| [`VScode`]((https://code.visualstudio.com/)) | <i>Code editing. Redefined.</i> |
+| [`VScode`](https://code.visualstudio.com/) | <i>Code editing. Redefined.</i> |
 | [`Singularity`](https://docs.sylabs.io/guides/3.5/user-guide/introduction.html) | <i>Container platform</i> |
 | [`gitkraken`](https://www.gitkraken.com/) | <i>Intuitive Git GUI & powerful Git CLI.</i> |
 |  | |
