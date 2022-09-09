@@ -38,7 +38,7 @@ Nota: El python default en el cluster es python3 que trae matplotlib y numpy ins
 | Package Name   | Description   |
 | :------------- | :------------ |
 | [`Brave`](https://brave.com/) | <i>Browse privately. Search privately. And ditch Big Tech.</i> |
-| [`Google chrome`]((https://www.google.com/chrome/)) | <i>Fast, Secure Browser from Google.</i> |
+| [`Google chrome`](https://www.google.com/chrome/) | <i>Fast, Secure Browser from Google.</i> |
 |  | |
 | [`bitwarden`](https://bitwarden.com/) | <i>Open Source Password Manager.</i> |
 | [`keepassxc`](https://keepassxc.org/) | <i>Cross-Platform Password Manager.</i> |
