@@ -86,7 +86,7 @@ Nota: El python default en el cluster es python3 que trae matplotlib y numpy ins
 | [`DSI studio`](https://dsi-studio.labsolver.org/) | <i>Tractography software tool</i> |
 | [`itk-snap`](http://www.itksnap.org/pmwiki/pmwiki.php) | <i>Software application used to segment structures in 3D medical images.</i> |
 | [`MRIcroGL`](https://www.nitrc.org/projects/mricrogl) | <i>MRI viewer.</i> |
-| [`Fiji`](https://fiji.sc/) | <i>ImajeG with many useful plugins</i> |
+| [`Fiji`](https://fiji.sc/) | <i>ImajeJ with many useful plugins</i> |
 
 
 
