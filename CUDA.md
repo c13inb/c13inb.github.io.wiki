@@ -10,6 +10,11 @@ source /home/inb/lconcha/fmrilab_software/tools/inb_config_cuda9.sh
 
 En realidad, lo único que hace ese script es revisar si CUDA 9.1 está instalado, y si sí, agregarlo al `LD_LIBRARY_PATH`.
 
+Tienes duda si ya quedó? Usa el siguiente comando:
+
+```bash=
+inb_test_cuda9.sh
+```
 
 :warning: No todas las PCs tienen GPU Nvidia, por lo que no todas las máquinas corren CUDA. Si vas a estar haciendo cosas en GPU, primero fíjate si puedes usarlo. 
 
