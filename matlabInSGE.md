@@ -26,7 +26,7 @@ Veamos qué está pasando:
 
 El script de bash recibirá dos argumentos, que asignará a variables `$A` y `$B`. 
 
-Se generará un archivo de texto que contendrá los comandos de matlab. Las líneas con `echo` agregan los comandos de matlab. En el tercer `echo` se ve cómo se sustituyen las variables `$A` y `$B` (de bash) dentro de una función simple de matlab. 
+Se generará un archivo de texto que contendrá los comandos de matlab. Las líneas con `echo` agregan los comandos de matlab. Si es necesario, agregamos cosas al `path` de matlab ahí. En el tercer `echo` se ve cómo se sustituyen las variables `$A` y `$B` (de bash) dentro de una función simple de matlab. 
 
 La penúltima línea corre matlab sin GUI. Si el script de matlab hubiera escrito archivos, matlab se habría encargado de hacerlo, no bash.
 
