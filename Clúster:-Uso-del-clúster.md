@@ -113,4 +113,4 @@ A partir de que se escribe esto en la terminal, el uso de programas se hará de 
 
 ## Matlab en paralelo con SGE
 
-No es posible paralelizar funciones de matlab al estilo [matlab pool](https://la.mathworks.com/help/parallel-computing/parpool.html). Sin embargo, sí es posible paralelizar trabajos de matlab encapsulándolos en bash y mandándolos al cluster mediante SGE. [Sigue estas instrucciones para aprender cómo](Clúster:matlabInSGE).
+No es posible paralelizar funciones de matlab al estilo [matlab pool](https://la.mathworks.com/help/parallel-computing/parpool.html). Sin embargo, sí es posible paralelizar trabajos de matlab encapsulándolos en bash y mandándolos al cluster mediante SGE. [Sigue estas instrucciones para aprender cómo](matlabInSGE).
