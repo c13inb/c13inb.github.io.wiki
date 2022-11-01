@@ -110,3 +110,7 @@ unset FSLPARALLEL
 unset SGE_ROOT
 ```
 A partir de que se escribe esto en la terminal, el uso de programas se hará de forma local sin mandarlos al clúster. Sin embargo el equipo seguira formando parte del clúster. Cuando abras una nueva terminal se quitará este efecto mágico, y regresarás al *default de sí usar el cluster*.
+
+## Matlab en paralelo con SGE
+
+No es posible paralelizar funciones de matlab al estilo [matlab pool](https://la.mathworks.com/help/parallel-computing/parpool.html). Sin embargo, sí es posible paralelizar trabajos de matlab encapsulándolos en bash y mandándolos al cluster mediante SGE. [Sigue estas instrucciones para aprender cómo](?id=matlabInSGE).
