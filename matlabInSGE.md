@@ -4,7 +4,7 @@ Matlab corre sin problemas en el cluster usando su interfaz gráfica. La mayorí
 
 Haré un script de bash llamado `corre_matlab.sh`, que usará matlab para calcular el promedio de dos números. Lo sé, un ejemplo muy simplón, pero ya imaginarás que este ejemplo se puede modificar para códigos tan complicados como una película de Christopher Nolan.
 
-```bash=
+```bash
 #!/bin/bash
 A=$1
 B=$2
