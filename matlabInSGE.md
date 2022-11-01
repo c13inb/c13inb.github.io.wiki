@@ -39,7 +39,7 @@ Ahora, para correr esto en el cluster, sería sencillo:
 1. Nos aseguramos de estar corriendo la última versión de fsl (fsl 6.0.2 o 6.0.5), pues aprovecharemos su gestor de SGE (`fsl_sub`). 
 2. Dado que el script de prueba  se llama `corre_matlab.sh`, entonces enviamos al cluster así
 
-```bash=
+```bash
 PRIMERO=10
 SEGUNDO=20
 fsl_sub -N nombreDelJob -l /ruta/para/logs corre_matlab.sh $PRIMERO $SEGUNDO
