@@ -42,5 +42,5 @@ Ahora, para correr esto en el cluster, sería sencillo:
 ```bash
 PRIMERO=10
 SEGUNDO=20
-fsl_sub -N nombreDelJob -l /ruta/para/logs corre_matlab.sh $PRIMERO $SEGUNDO
+fsl_sub -N nombreDelJob -l /ruta/para/logs ./corre_matlab.sh $PRIMERO $SEGUNDO
 ```
