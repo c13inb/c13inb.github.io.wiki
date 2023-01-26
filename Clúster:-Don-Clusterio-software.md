@@ -14,6 +14,7 @@ Lista de software instalado en Don Clusterio orientado a neuroimagen, ciencia y 
 | [`freesurfer`](https://surfer.nmr.mgh.harvard.edu/) | <i>Neuroimaging toolkit for processing, analyzing, and visualizing human brain MRI</i> |
 | [`Afni`](https://afni.nimh.nih.gov/) | <i> Analysis and display of multiple MRI modalities (FMRI, MRI and DTI). </i> |
 | [`MRIcroGL`](https://www.nitrc.org/projects/mricrogl) | <i>MRI viewer.</i> |
+| [`DSI studio`](https://dsi-studio.labsolver.org/) | <i>Tractography software tool</i> |
 |  | |
 | [`Matlab`](https://www.mathworks.com/products/matlab.html) | <i>Programming language that expresses matrix and array mathematics directly.</i> |
 | [`rstudio`](https://www.rstudio.com/) | <i>Professional software for data science teams.</i> |
@@ -84,15 +85,8 @@ Nota: El python default en el cluster es python3 que trae matplotlib y numpy ins
 | Package Name   | Description   |
 | :------------- | :------------ |
 | [`ants`](http://stnava.github.io/ANTs/) | <i>Advanced Normalization Tools</i> |
-| [`DSI studio`](https://dsi-studio.labsolver.org/) | <i>Tractography software tool</i> |
 | [`itk-snap`](http://www.itksnap.org/pmwiki/pmwiki.php) | <i>Software application used to segment structures in 3D medical images.</i> |
 | [`Fiji`](https://fiji.sc/) | <i>ImajeJ with many useful plugins</i> |
-
-
-
-
-
-
 
 
 
