@@ -10,7 +10,7 @@ En esta entrada de la wiki encontrarás algunos comandos básicos para su uso e 
 >  :warning: Si ya tenias una instalación local previa de Anaconda y planeas crear nuevos ambientes es necesario realizar una configuracion inicial para no saturar los discos del cluster. Mas de esto en esta wiki.
 
 
-## Instalando anaconda (miniconda) en el clsuter
+## Instalando anaconda (miniconda) en el cluster
 
 >  :warning: Lo más relevante de esta sección es asegurarse de que que conda se instale fuera de tu carpeta home. Instalar conda dentro de home inflinge las normativas del cluster con respecto al uso de espacio de discos duros.
 
@@ -48,8 +48,8 @@ Una de las cosas mas utiles de Anaconda es que puedas crear tus propios ambiente
 Tu ambiente *(base)* de Anaconda será un python vanilla. Si hay paquetes que necesitas que quisieras tener, ha llegado la hora de que crees tus propios ambientes y les instales lo que requieras.
 
 
-### Configuracion inicial en tu cuenta para crear nuevos ambiente
-Por default Anaconda crea los nuevos ambientes del usuario en su carpeta /home. Esto no es saludable para el cluster ya que ambientes muy pesados podrían entorpercerlo y afectar respaldos.
+### Configuracion para crear ambiente fuera de la carpeta de instalacion
+Por default Anaconda crea los ambientes en el mismo lugar donde instalaste Anaconda en el paso de instalación. Si instalaste correctamente anaconda en algun lugar de /misc puedes brincarte estas instrucciones. Este paso es opcional si requieres a tus ambientes en otro lugr fuera de la ruta de instalación.
 
 Para cambiar esto necesitamos hacer una configuracion sencilla en tu cuenta. Primero es necesario crees un nuevo folder donde quieras almacenar tus ambientes. La reglas del cluster indican que sea un folder de la carpeta /misc y de preferencia dentro de una carpeta con titulo nobackup. 
 
@@ -65,6 +65,8 @@ envs_dirs:
 env_prompt: ({name})
 ```
 Con esto tendremos Anaconda listo para crear ambientes nuevos.
+
+Nota: Sí algún día borras anaconda no olvides eliminar estos ambientes de dicho lugar.
 
 ### Crear/eliminar ambientes nuevos
 Para crear un ambiente nuevo de Anaconda escribimos en la terminal:
