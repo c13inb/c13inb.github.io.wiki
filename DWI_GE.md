@@ -23,3 +23,8 @@ El sistema incluye algunos protocolos famosos pre-cargados. Para utilizarlos, va
 El manual de usuario del software del resonador GE está disponible [aquí](https://drive.google.com/file/d/1NfvfB3EoYON41HucbuNLgt9Rq6X1Yo9i/view?usp=sharing). Se recomienda revisar página 1807.
 
 Hay más explicaciones y scripts para generar nuestros propios archivos `tensor????.dat` en [este fabuloso link](https://github.com/naveau/qspacesampling2GE).
+
+
+## User CVs
+Para evitar que se interpolen las imágenes en el plano (no bueno para dwidenoise), usar CV `rhmethod=1`.
+Para cambiar la polaridad del _phase encoding_ para poder usar [eddy y topup](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup), usar `revpe`.
