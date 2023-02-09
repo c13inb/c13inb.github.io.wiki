@@ -6,6 +6,7 @@ Procesar datos de imágenes de difusión es bastante complicado, y hay muchos as
 + Uso de [MRtrix3](./MRtrix3)
 + [Tractografía](./MRtrix3:-Tractografía) con MRtrix3.
 + [Registro](./DWMRI:-Registro)
++ [Resonador GE](./DWI_GE)
 
 
 
