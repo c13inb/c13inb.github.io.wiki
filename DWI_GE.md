@@ -14,18 +14,17 @@ El sistema incluye algunos protocolos famosos pre-cargados. Para utilizarlos, va
 
 En caso de querer colocar nuestros propios archivos de protocolos multishell, los pondremos en esa ruta, con la ayuda del físico médico de la URM. Los archivos pueden consultarse [aquí](https://drive.google.com/drive/folders/1l8ZdOjHbMcL4t4z_8ALl78SQya3ZYP_G?usp=share_link) y se resumen a continuación:
 
-| archivo        | nDirs en consola | bval en consola | nb0 | b1   | dirs1 | b2   | dirs2 | b3   | dirs3 | b4   | dirs4 | Notas                                       |
-| -------------- | ---------------- | --------------- | --- | ---- | ----- | ---- | ----- | ---- | ----- | ---- | ----- | ------------------------------------------- |
-| tensor1090.dat | 90               | 2000            | 0   | 1000 | 45    | 2000 | 45    |      |       |      |       | Especificar nb0 en consola                  |
-| tensor1127.dat | 126              | 2000            | 6   | 500  | 6     | 1000 | 48    | 2000 | 60    |      |       | Recomendado para gradientes >70 mT/m        |
-| tensor1127.dat | 100              | 2000            | 9   | 500  | 6     | 1000 | 38    | 2000 | 47    |      |       | Recomendado para gradientes menos poderosos |
-| tensor4321.dat | 102              | 3000            | 6   | 500  | 6     | 1000 | 15    | 2000 | 15    | 3000 | 60    |                                             |
-| tensor4321.dat | 96               | 3000            | 0   | 500  | 6     | 1000 | 15    | 2000 | 15    | 3000 | 60    | Especificar nb0 en consola                  |
-| tensor521.dat  | 104              | 2000            | 4   | 1000 | 50    | 2000 | 50    |      |       |      |       |                                             |
-| tensor521.dat  | 6                | 2000            | 3   | 2000 | 3     |      |       |      |       |      |       | Para revpe                                  |
-| tensor8313.dat | 296              | 3000            | 26  | 1000 | 90    | 2000 | 90    | 3000 | 90    |      |       |                                             |
-| tensor8313.dat | 270              | 3000            | 0   | 1000 | 90    | 2000 | 90    | 3000 | 90    |      |       | Especificar nb0 en consola                  |
-
+|protocolo       | archivo        | nDirs en consola | bval en consola | nb0 | b1   | dirs1 | b2   | dirs2 | b3   | dirs3 | b4   | dirs4 | Notas                                       |
+| -------------- | -------------- | ---------------- | --------------- | --- | ---- | ----- | ---- | ----- | ---- | ----- | ---- | ----- | ------------------------------------------- |
+|HCP             | tensor1090.dat | 90               | 2000            | 0   | 1000 | 45    | 2000 | 45    |      |       |      |       | Especificar nb0 en consola                  |
+|ADNI-3          | tensor1127.dat | 126              | 2000            | 6   | 500  | 6     | 1000 | 48    | 2000 | 60    |      |       | Recomendado para gradientes >70 mT/m        |
+|ADNI-3          | tensor1127.dat | 100              | 2000            | 9   | 500  | 6     | 1000 | 38    | 2000 | 47    |      |       | Recomendado para gradientes menos poderosos |
+|ABCD            | tensor4321.dat | 102              | 3000            | 6   | 500  | 6     | 1000 | 15    | 2000 | 15    | 3000 | 60    |                                             |
+|ABCD            | tensor4321.dat | 96               | 3000            | 0   | 500  | 6     | 1000 | 15    | 2000 | 15    | 3000 | 60    | Especificar nb0 en consola                  |
+|UK Biobank      | tensor521.dat  | 104              | 2000            | 4   | 1000 | 50    | 2000 | 50    |      |       |      |       |                                             |
+|UK Biobank      | tensor521.dat  | 6                | 2000            | 3   | 2000 | 3     |      |       |      |       |      |       | Para revpe                                  |
+|Desconocido     | tensor8313.dat | 296              | 3000            | 26  | 1000 | 90    | 2000 | 90    | 3000 | 90    |      |       |                                             |
+|Desconocido     | tensor8313.dat | 270              | 3000            | 0   | 1000 | 90    | 2000 | 90    | 3000 | 90    |      |       | Especificar nb0 en consola                  |
 
 
 El manual de usuario del software del resonador GE está disponible [aquí](https://drive.google.com/file/d/1NfvfB3EoYON41HucbuNLgt9Rq6X1Yo9i/view?usp=sharing). Se recomienda revisar página 1807.
