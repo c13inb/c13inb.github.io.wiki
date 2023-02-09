@@ -4,6 +4,9 @@ Una de las principales mejoras es la capacidad de incorporar protocolos DWI mult
 
 Para adquirir DWI multi-shell, se debe seleccionar la opción `Tensor`, y escribir el número de direcciones _totales_ (la suma de todas las direcciones en todos los shells), y como `bvalue` escribir el máximo valor de _b_ en nuestras shells. 
 
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/q-space-sampling_advanced-setup.png)
+
+
 El sistema incluye algunos protocolos famosos pre-cargados. Para utilizarlos, vamos a la pestaña `Advanced` y en `Tensor filename` ponemos el número entero que corresponde a un archivo llamado `Tensor????.dat` que está grabado en la carpeta `/usr/g/bin` del resonador. En caso de querer colocar nuestros propios archivos de protocolos multishell, los pondremos en esa ruta, con la ayuda del físico médico de la URM. Los archivos pueden consultarse [aquí](https://drive.google.com/drive/folders/1l8ZdOjHbMcL4t4z_8ALl78SQya3ZYP_G?usp=share_link) y se resumen a continuación:
 
 | archivo        | nDirs en consola | bval en consola | nb0 | b1   | dirs1 | b2   | dirs2 | b3   | dirs3 | b4   | dirs4 | Notas                                       |
