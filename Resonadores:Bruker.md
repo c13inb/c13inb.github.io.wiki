@@ -33,6 +33,8 @@ brkraw gui -i /misc/pvDatasets3/.... (carpeta del estudio).
 
 (recordemos que cada quien instala su propia anaconda, instrucciones para ello por [acá](https://github.com/c13inb/c13inb.github.io/wiki/Anaconda)).
 
+:information_source:  *Puse un pequeño [tutorial por acá](https://github.com/c13inb/c13inb.github.io/wiki/brkraw_tutorial)*
+
 ## bruker2nifti
 Este es un buen convertidor [bruker2nifti](https://github.com/SebastianoF/bruker2nifti)
 ## `convert_bruker`
