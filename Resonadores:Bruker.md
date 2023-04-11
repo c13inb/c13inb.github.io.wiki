@@ -24,12 +24,14 @@ En las computadoras del clúster, puedes acceder a tus datos en las rutas `/misc
 # Convertir datos del bruker
 Si requieres convertir a .mif o .nii.gz sin pasar por DICOM tienes las siguientes maneras de hacerlo:
 ## [`brkraw`](https://brkraw.github.io/)
-Este convertidor salió en mayo-junio de 2020, y parece ser bastante maravilloso. Está hecho en python, así que usaremos `anaconda` del cluster:
+Este convertidor salió en mayo-junio de 2020, y parece ser bastante maravilloso. Está hecho en python, así que usaremos `anaconda`:
+
 ```
-inb_anaconda_on
 conda activate brkraw
 brkraw gui -i /misc/pvDatasets3/.... (carpeta del estudio).
 ```
+
+(recordemos que cada quien instala su propia anaconda, instrucciones para ello por [acá](https://github.com/c13inb/c13inb.github.io/wiki/Anaconda)).
 
 ## bruker2nifti
 Este es un buen convertidor [bruker2nifti](https://github.com/SebastianoF/bruker2nifti)
