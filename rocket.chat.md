@@ -3,6 +3,8 @@
 El rocket.chat de Red-Lanirem está en la siguiente dirección:
 https://chat-lanirem.lavis.unam.mx
 
+:rotating_light: **Ya tienes cuenta y no puedes entrar desde la app de tu teéfono?** :arrow_right: [Sigue este link.](https://hackmd.io/EUm9hfDcRYecYU_Uov5lNA?view)
+
 ## Crear nueva cuenta
 Si es la primera vez que nos visitas, crea una nueva cuenta (*Register a new account*):
 ![](https://i.imgur.com/uZSTKML.png)
