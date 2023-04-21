@@ -1,8 +1,10 @@
 
 
-Para un ejercicio más extenso, usando datos de roedor, visita [esta entrada](./dwipreproc-rat).
+Antes de empezar, algunos detalles:
 
-Visita [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_04_Preprocessing.html) para más información (y más actualizada).
+* Para un ejercicio más extenso, usando datos de roedor, visita [esta entrada](./dwipreproc-rat).
+* Visita [Andy's brain book](https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_04_Preprocessing.html) para más información (y más actualizada).
+* [Lista de herramientas para preprocesamiento](https://hackmd.io/@c13lab/preproc) compilada por Ricardo Ríos.
 
 
 ## Conversion de datos 
