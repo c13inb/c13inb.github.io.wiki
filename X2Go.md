@@ -138,3 +138,14 @@ También podemos cerrar la ventana de X2Go manteniendo los programas y el espaci
 Cuando abandonamos la sesión de trabajo, en ocasiones podemos tener problemas al retomarla nuevamente. Esto puede ser por velocidad de conexión, para lo cual modificamos en preferencias la velocidad de conexión. Pero también puede deberse a que algunos de los salvapantallas entorpecen el incio de sesión. Por lo que es recomendable desactivar los salvapantallas de la sesión lxde.
 
 Se logra abriendo el **Menú de inicio** > **Preferencias** > **Screensarver**. En la ventana simplemente cambiamos el nombre del screensaver, que por default esta en alaeatorio y seleccionamos la opción de **"Disable Screen Saver"**, que también puede ser seleccionada la opción **"Black Screen Only"**. Con esto se puede retomar la sesión con mayor facilidad.
+
+## Evitar screensaver (salvapantallas)
+El screensaver está activado por defecto en la PC a la que nos estamos conectando (servidor). Cuando se inicia el screensaver (por inactividad en la sesión), los gráficos se transmiten por internet hacia la máquina cliente. Esto genera mucho tráfico innecesario en la red. Afortunadamente, es fácil desactivar el screensaver en LXDE:
+
+Primero buscamos la aplicación del screensaver:
+
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/screensaver_paso1.png)
+
+Y lo desabilitamos: 
+
+![](https://github.com/c13inb/c13inb.github.io/blob/master/images/screensaver_paso2.png)
