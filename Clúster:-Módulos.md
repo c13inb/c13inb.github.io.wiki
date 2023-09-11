@@ -14,7 +14,7 @@ Hay dos comandos principales para utilizar módulos:
 
 Por ejemplo, en una terminal nueva escribir el comando `module avail` nos arroja la lista de módulos de don clusterio:
 
-[[images/module_avail]]
+[[images/module_avail.png]]
 
 Como ejemplo activaremos el módulo de mrtrix con `module load mrtrix`. Si volvemos a enliastar los modulos veremos ahora está activo:
 
