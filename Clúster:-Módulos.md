@@ -1,7 +1,7 @@
 # Módulos
 Los [módulos](https://modules.readthedocs.io/en/latest/) son una herramienta que permite personalizar el software disponible al usuario en una sesión de su terminal mediante archivos de módulos. 
 
-Los archivos de módulo contienen rutas de carpetas y variables de entorno que se agregan al PATH cuando se manda a llamar dicho módulo. Esto permite tener un buen control de las librerías activas en una sesión para evitar conflictos (o al menso tener mejor control) entre las paqueterías de software activas en una misma sesión.
+Los archivos de módulo contienen rutas de carpetas y variables de entorno que se agregan al PATH cuando se manda a llamar dicho módulo. Esto permite tener un buen control de las librerías activas en una sesión para evitar conflictos (o al menos tener mejor control) entre las paqueterías de software activas en una misma sesión.
 
 ## Uso básico
 
