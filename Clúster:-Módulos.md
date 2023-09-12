@@ -16,7 +16,7 @@ Por ejemplo, en una terminal nueva escribir el comando `module avail` nos arroja
 
 [[images/module_avail.png]]
 
-Como ejemplo activaremos el módulo de mrtrix con `module load mrtrix`. Si volvemos a enliastar los modulos veremos ahora está activo:
+Como ejemplo activaremos el módulo de mrtrix con `module load mrtrix`. Enlistando los módulos vemos ahora está activo:
 
 [[images/module_load_mrtrix.png]]
 
