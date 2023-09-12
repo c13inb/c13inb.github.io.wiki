@@ -20,11 +20,11 @@ Como ejemplo activaremos el módulo de mrtrix con `module load mrtrix`. Si volve
 
 [[images/module_load_mrtrix.png]]
 
-Podemos activar varios módulos en una misma linea. Por ejemplo para agregar fsl y brkraw a nuestra sesión actial podriamos escribir `module load fsl brkraw`.
+Podemos activar varios módulos en una misma línea. Por ejemplo para agregar fsl y brkraw a nuestra sesión actual podríamos escribir `module load fsl brkraw`.
 
 [[images/module_load_fsl_brkraw.png]]
 
-Por default, si solo escribimos el nombre del modulo se carga la última versión disponible. Podemos especificar la versión a cargar del algún módulo ecribiendo su nombre/versión. Por ejemplo, para cargar una versión anterior de afni podriamos utilizar 'module load afni/22.2.04 '. 
+Si escribimos solo el nombre del módulo se carga la última versión disponible. Podemos especificar la versión a cargar del algún módulo escribiendo su nombre/versión. Por ejemplo, para cargar una versión antigua de AFNIpodriamos utilizar `module load afni/22.2.04`. 
 
 [[images/module_load_afni.png]]
 
