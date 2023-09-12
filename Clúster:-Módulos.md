@@ -38,3 +38,11 @@ Tip: El autocompletar con tabulador funciona en los módulos!
 - `module av`: Alias de module avail.
 - `module add`: Alias de modulo load.
 - `module rm`: Alias de modulo unload.
+
+## Cargando módulos en todas las sesiones.
+Si hay algún modulo que utilizas seguido (y no conflictúa mucho con otros módulos) puedes cargarlo de manera persistente en todas tus sesiones sin necesidad de cargarlo una vez por sesión. 
+
+Para esto sólo requires modificar el archivo `.bashrc` que se encuentra oculto en tu carpeta HOME agregando al final del mismo la línea con la cual cargas tu modulo (i.e. module load <módulo>).
+
+Puedes modificar este archivo con alguno de los editores de texto de Don Clusterio (e.g. micro, nano, vim, gedit) abriendo una terminal nueva y escribiendo (ejemplo con micro) `micro .bashrc` y agregando los módulos que quieras al final (o al menos asegúrate que sea después del source de configuración de Don Clusterio) y guardando el archivo (para el caso de micro es con `CTRL + S`).
+
