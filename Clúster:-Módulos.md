@@ -35,6 +35,7 @@ Tip: El autocompletar con tabulador funciona en los módulos!
 - `module unload <module>`: Desactiva un módulo de la sesión actual.
 - `module purge`: Desactiva todos los módulos de la sesión actual.
 
+- `ml`: Alias corto para module load. Podemos cargar modulos mediante `ml <module>`.
 - `module av`: Alias de module avail.
 - `module add`: Alias de modulo load.
 - `module rm`: Alias de modulo unload.
