@@ -1,7 +1,7 @@
 # Módulos
 Los [módulos](https://modules.readthedocs.io/en/latest/) son una herramienta que permite personalizar el software disponible al usuario en una sesión de su terminal mediante archivos de módulos. 
 
-Los archivos de módulo contienen rutas de carpetas y variables de entorno que se agregan al PATH cuando se manda a llamar dicho módulo. Esto permite tener un buen control de las librerías activas en una sesión para evitar conflictos (o al menos tener mejor control) entre las paqueterías de software activas en una misma sesión.
+Los archivos de módulo contienen rutas de carpetas y variables de entorno que se agregan al PATH cuando se manda a llamar dicho módulo. Esto permite tener un buen control de las librerías activas en una sesión para evitar conflictos entre las paqueterías de software en una misma sesión.
 
 ## Uso básico
 
@@ -28,10 +28,10 @@ Por default, si solo escribimos el nombre del modulo se carga la última versió
 
 [[images/module_load_afni.png]]
 
-Tip: El autocomplentar con tabulador funciona en los módulos!
+Tip: El autocompletar con tabulador funciona en los módulos!
 
-## Otros comandos:
-- `module list`: Enlista los móduclos actualmente activos en la sesión.
+## Otros comandos
+- `module list`: Enlista los módulos actualmente activos en la sesión.
 - `module unload <module>`: Desactiva un módulo de la sesión actual.
 - `module purge`: Desactiva todos los módulos de la sesión actual.
 
