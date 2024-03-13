@@ -48,7 +48,5 @@ Para esto sólo requires modificar el archivo `.bashrc` que se encuentra oculto 
 Puedes modificar este archivo con alguno de los editores de texto de Don Clusterio (e.g. micro, nano, vim, gedit) abriendo una terminal nueva y escribiendo (ejemplo con micro) `micro .bashrc` y agregando los módulos que quieras al final (o al menos asegúrate que sea después del source de configuración de Don Clusterio) y guardando el archivo (para el caso de micro es con `CTRL + S`).
 
 ## NOTAS
-- Los antiguos comandos/alias para cargar software aún funcionan (mrtrix3, fsl6, freesurfer7). Sin embargo internamente ya usan módulos y eventualmente desaparecerán.
 - El módulo inb_tools contiene una serie de joyitas programadas por el Dr. Concha (en su mayoría en bash) a lo largo de los años de Don Clusterio. Este módulo se activa por default para los usuarios. Puedes ver los scripts en su github (https://github.com/lconcha/inb_tools). Te invitamos a contribuior si sale una idea cool para el cluster!
-- El módulo fsl/6.0.5.2 es una instalación incompleta de fsl pero que aún tiene fslview.
-- Los módulos dipy y deeplabcut utilizan ambientes de python. Van a generar conflicto con  ambientes locales de conda si los activas a la par. Cabe decir que estamos experimentando ver si vale la pena mantener módulos de ambientes de python de estar forma.
+- El módulo de dipy utiliza ambientes de python. Van a generar conflicto con  ambientes locales de conda si los activas a la par. Cabe decir que estamos experimentando ver si vale la pena mantener módulos de ambientes de python de estar forma.
