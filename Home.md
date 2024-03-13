@@ -40,7 +40,7 @@ Recuerda que el clúster es un sistema que depende de que los equipos que lo for
 ## Kit de supervivencia
 + *Aprende a buscar información*
 + [[Clúster]]. Aquí se explica cómo está organizado el cluster, cómo se utiliza y los errores más frecuentes durante su uso.
-+ login
++ [Modulos](./Modules): Los módulos es una forma de cargar software a tu sesión de temrinal en el clúster. La mayoría de lso móludos están orientados a software de neuroimagen. Esta entrada explica como hacerlo.
 + [/home](./Clúster:-Folder-usuario-(home)): *¿Qué es y cómo se usa?*. En esta sección se mencionan las mejores prácticas para el uso de `home` en un sistema __NFS__, el uso de la carpeta [temporal](./Clúster:-Folder-temporal-(tmp)), cómo se realiza el [respaldo home](./Clúster:-Respaldo-de-datos) y el respaldo de los [datos](./Clúster:-Folder-almacenamiento-(misc)) en general.
 + [/misc](./Clúster:-Folder-almacenamiento-(misc)): *¿Dónde guardar mis datos?*. Si bien `/home` guarda las configuraciones individuales de cada usuario, el respaldo de los datos (como las imágenes) debe realizarse en el directorio `/misc` con el fin de mejorar el uso del cluster.
 + [[Bash]]. **Bash** que es un programa informático cuya función es interpretar ordenes.
