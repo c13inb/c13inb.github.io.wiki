@@ -20,7 +20,7 @@ singularity run \
   -B /home/inb/soporte \
   -B /misc/mansfield/lconcha/exp/glaucoma \
   $deepprep \
-  $bids_dir` \
+  $bids_dir \
   $out_dir \
   participant  \
   --fs_license_file $lic  \
