@@ -3,7 +3,7 @@
 
 Cómo correrlo.
 
-Debemos tener todo en bids, si no ni maiz.
+Debemos tener todo en bids.
 
 ```bash!
 cd /misc/mansfield/lconcha/exp/glaucoma
