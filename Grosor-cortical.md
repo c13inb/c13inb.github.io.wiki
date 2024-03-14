@@ -4,6 +4,9 @@ El grosor cortical es una medida dada por la distancia existente entre la superf
 ### FreeSurfer ###
 Es una plataforma desarrollada por el Hospital General de Massachusetts para el análisis de IRM. Facilita la visualización, el análisis volumétrico de algunas estructuras y la obtención del grosor cortical: [[http://freesurfer.net/]]
 
+## Deepprep
+En marzo de 2024 apareció [deepprep](https://deepprep.readthedocs.io/en/latest/api.html), que utiliza la GPU para acelerar muchos procesos. Instrucciones para correrlo como contenedor de singularity [aquí](deepprep).
+
 ### Archivos a utilizar ###
 Para el análisis del grosor cortical utilizando Freesurfer se necesitan imágenes tipo T1-3D. Pueden ser DICOMs o nifti.
 
