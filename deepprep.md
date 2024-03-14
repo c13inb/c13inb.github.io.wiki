@@ -25,7 +25,7 @@ singularity run \
   --anat_only \
   --skip_bids_validation \
   --device 0 \
-  --cpus 26 \
+  --cpus 8 \
   --participant-label sub-74805
 ```
 
