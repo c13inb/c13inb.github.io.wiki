@@ -9,7 +9,7 @@
     + [Philips](./Resonadores:Philips)
   + [[Bash]]
     + [Comandos Básicos](./Bash:-Comandos-Básicos)
-    + [Otros comandos](./Bash:-Otros-comandos)
+    + [Avanzado](./Bash:-Avanzado)
   + [[Clúster]]
     + [Organización de datos](./Clúster)
     + [Respaldo de datos](./Clúster:-Respaldo-de-datos)
