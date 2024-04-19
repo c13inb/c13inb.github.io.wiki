@@ -22,6 +22,11 @@ En la entrada [Respaldo de datos](./Clúster:-Respaldo-de-datos) podemos encontr
 
 En la entrada  [Gestión de procesos](./Bash:-Gestión-de-procesos) encontramos los principales comandos para monitorear los trabajos, eliminar trabajos con error y para revisar la carga del clúster.
 
+## Módulos
+
+Los módulos es una forma de cargar los softwares a tu sesión de manera fácil y sin conflictos entre versiones. Checa a detalle como activarlos en la entrada de [Módulos](https://github.com/c13inb/c13inb.github.io/wiki/Modules).
+
+
 ## Uso del clúster
 
 En la entrada [Uso del clúster](./Clúster:-Uso-del-clúster) podemos encontrar ejemplos para hacer ejecuciones en el clúster.
