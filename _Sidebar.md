@@ -14,6 +14,7 @@
     + [Organización de datos](./Clúster)
     + [Respaldo de datos](./Clúster:-Respaldo-de-datos)
     + [Gestión de procesos](./Bash:-Gestión-de-procesos)
+    + [Módulos](./Modules)
     + [Uso del clúster](./Clúster:-Uso-del-clúster)
     + [Errores del clúster](./Clúster:-Errores-del-clúster)
   + [Procesamiento de Imágenes](./Procesamiento-Imagen)
