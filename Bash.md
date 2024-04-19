@@ -12,4 +12,4 @@ El 95% de todos los comandos, trucos y piruetas que **se recomienda que todo int
 
 
 ## bash - Avanzado ##
-Una vez aprendidos los comandos básicos puede consultar la sección [Otros comandos](./Bash:-Otros-comandos), la cual contiene comandos que te  permitirán realizar muchas más acciones en la terminal.
+Una vez aprendidos los comandos básicos puede consultar la sección de bash [avanzado](./Bash:-Avanzado), la cual contiene comandos que te  permitirán realizar muchas más acciones en la terminal.
