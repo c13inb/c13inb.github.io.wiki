@@ -5,8 +5,8 @@ Procesar datos de imágenes de difusión es bastante complicado, y hay muchos as
 + [Preprocesamiento en roedores](./DWMRI:-Preprocesamiento-roedores)
 + [Preprocesamiento con Designer](./DWMRI:designer)
 + Procesamiento básico con el uso del comando ``` inb_mrtrix_proc.sh ```
-+ Uso de [MRtrix3](./MRtrix3)
 + [Tractografía](./MRtrix3:-Tractografía) con MRtrix3.
++ [Multi-resolution discrete-search](./DWMRI:-Multi-tensor)
 + [Registro](./DWMRI:-Registro)
 + [Resonador GE](./DWI_GE)
 
