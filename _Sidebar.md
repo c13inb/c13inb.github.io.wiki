@@ -27,8 +27,8 @@
   + [DW-MRI](./DWMRI)
     + [Preprocesamiento humanos.](./DWMRI:-Preprocesamiento-humanos)
     + [Preprocesamiento roedores.](./DWMRI:-Preprocesamiento-roedores)
-    + [MRtrix3](./MRtrix3)
     + [Tractografía](./MRtrix3:-Tractografía)
+    + [Multi-tensor](./DWMRI:-Multi-tensor)
     + [Registro](./DWMRI:-Registro)
   + Herramientas Software
     + [FSL](./FSL)
