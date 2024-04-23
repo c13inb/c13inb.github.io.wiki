@@ -7,7 +7,7 @@ Este comando te sirve para disminuir el tamaño de los archivos que se manejan e
 ## [Variables](./Bash:-Variables) ##
 El manejo de variables es fundamental para la programación y bash scripting no es la excepción. Aquí te explico más.
 
-## [Bucles/Loops](./Bash:-for) ##
+## [Bucles/Loops](./Bash:-Loops) ##
 Los comandos `for`, `while` y otros te permiten repetir una misma tarea tantas veces lo requieras y son altamente efectivas para automatizar procesos. En esta entrada hay ejemplos.
 
 ## [Funciones](./Bash:-Funciones) ##
