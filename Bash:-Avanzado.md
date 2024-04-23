@@ -9,6 +9,7 @@ El manejo de variables es fundamental para la programación y bash scripting no 
 
 ## [Bucles/Loops](./Bash:-for) ##
 Los comandos `for`, `while` y otros te permiten repetir una misma tarea tantas veces lo requieras y son altamente efectivas para automatizar procesos. En esta entrada hay ejemplos.
+
 ## [Funciones](./Bash:-Funciones) ##
 
 ## [Comando `sed`](./Bash:-sed) ##
