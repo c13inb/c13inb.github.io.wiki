@@ -31,13 +31,9 @@
     + [Multi-tensor](./DWMRI:-Multi-tensor)
     + [Registro](./DWMRI:-Registro)
   + Herramientas Software
-    + [FSL](./FSL)
-    + [FEAT](./FEAT)
-    + [MRtrix3](./MRtrix3)
     + [rclone](./rclone)
     + [X2Go](./X2Go)
     + [SSH](./SSh)
-    + [FreeSurfer](./Grosor-cortical)
     + [Git](./git)
     + [Anaconda](./Anaconda)
   + Otros
