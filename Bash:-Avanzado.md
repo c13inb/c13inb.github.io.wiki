@@ -1,27 +1,26 @@
-## Permisos ##
-Los [permisos](./Bash:-Permisos) de archivos determinan los usuarios que pueden interactuar con éstos. Quién puede modificar, borrar o mover los mismos.
+## [Permisos](./Bash:-Permisos) ##
+Los permisos de archivos determinan los usuarios que pueden interactuar con éstos. Quién puede modificar, borrar o mover los mismos.
 
-## Comprimir ##
-[Comprimir](./Bash:-Comprimir): sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
+## [Comprimir](./Bash:-Comprimir) ##
+Este comando te sirve para disminuir el tamaño de los archivos que se manejan en el clúster se puede utilizar el formato __TAR__ comprimido por __gzip__.
 
-## Bucle "for" o iteración de comandos ##
-El comando [For](./Bash:-for) permite repetir un comando sobre una serie de palabras de una cadena.
+## [Variables](./Bash:-Variables) ##
+El manejo de variables es fundamental para la programación y bash scripting no es la excepción. Aquí te explico más.
 
+## [Bucles/Loops](./Bash:-for) ##
+Los comandos `for`, `while` y otros te permiten repetir una misma tarea tantas veces lo requieras y son altamente efectivas para automatizar procesos. En esta entrada hay ejemplos.
+## [Funciones](./Bash:-Funciones) ##
 
-## Gestión de procesos y del sistema ##
-Conocer los comandos de [Gestión de procesos](./Bash:-Gestión-de-procesos) es importante para el buen uso del cluster.
+## [Comando `sed`](./Bash:-sed) ##
 
-## Búsqueda con GrepFind ##
-GrepFind es una herramienta muy poderosas para busqueda y otros procesos en linux en linux.
+## [Comando `grep`](./Bash:-grep) ##
+El comando `grep` es una herramienta muy poderosas para búsqueda y otros procesos en linux.
 
-**grep - Ejemplo**
-El siguiente ejemplo te permite encontrar una palabra (**string**) dentro de un directorio seleccionado:
-``` bash
-grep -nr Mi_Palabra* ./
-```
+## [AWK Programming Language](./Bash:-AWK) ##  
+El lenguaje `awk` permite procesar datos de texto y numeros con decimales (de punto flotante). Aquí encontraras ejemplos prácticos para el procesamiento de imágenes con bash.
 
-## AWK Programming Language ##  
-[AWK](./Bash:-AWK) permite procesar datos de texto y numeros con decimales (de punto flotante). Aquí encontraras ejemplos prácticos para el procesamiento de imágenes con BASH.
+## [Gestión de procesos](./Bash:-Gestión-de-procesos) ##
+Conocer los comandos de gestión de procesos y del sistema es importante para el buen uso del cluster.
 
-## ssh - Security Shell ##
-El protocolo **ssh** permite realizar acceso remoto con una interacción a nivel de consola o mediante interfaces gráficas. Puede ver una guia básica en esta wiki en [[ssh]].
+## [ssh - Security Shell](./SSh) ##
+El protocolo **ssh** permite realizar acceso remoto con una interacción a nivel de consola o mediante interfaces gráficas. 
