@@ -12,6 +12,7 @@ Aquí encontrarás varias herramientas con la cual puedes realizar procesamiento
   + [Melodic](./FSL:-Melodic)
   + [BIDS](./BIDS)
 + [MRtrix3](./MRtrix3)
++ [FreeSurfer](./Grosor-cortical)
 + [ImageJ](./ImageJ)
 
 ## Transformación de Datos
