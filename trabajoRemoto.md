@@ -15,7 +15,11 @@ Te pedirá tu password de las computadoras del laboratorio. Luego vamos a otra t
 ```
 chromium-browser --proxy-server="socks5://localhost:8080"
 ```
-Esto se puede hacer igualito usando `google-chrome`. Y sé que se puede hacer con firefox, usando la extensión `foxyproxy`. Búscala y si aprendes a hacerlo, edita esta página.
+Esto se puede hacer igualito usando `google-chrome`. ~Y sé que se puede hacer con firefox, usando la extensión `foxyproxy`. Búscala y si aprendes a hacerlo, edita esta página.~
+
+Para firefox, podemos utilizar la extensión [multi-account-containers](https://addons.mozilla.org/es/firefox/addon/multi-account-containers/), con la ventaja de que podemos crear diferentes entornos para cada pestaña. 
+Abrimos la extensión y hacemos click en administrar contenedores; creamos uno nuevo _ex-profeso_ para todas nuestras necesidades remotas, personalizamos nuestro contenedor al gusto y en "configuración avanzada del proxy" escribimos "socks://localhost:8080". Le damos aplicar y ¡listo!
+[Más info](https://mzl.la/3Vdm23t)
 
 
 # Quiero acceder gráficamente, con un entorno de escritorio
