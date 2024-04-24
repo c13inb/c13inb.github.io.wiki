@@ -20,7 +20,7 @@
   + [Procesamiento de Imágenes](./Procesamiento-Imagen)
     + [Herramientas](./Procesamiento-Imagen)
        * [FSL](./FSL)
-       * [MRtrix](./MRtrix)
+       * [MRtrix3](./MRtrix3)
        * [FreeSurfer](./Grosor-cortical)
        * [BIDS](./BIDS)
        * [ImageJ](./ImageJ)
