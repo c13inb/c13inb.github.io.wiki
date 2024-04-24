@@ -1,59 +1,42 @@
-* [FSL]:  FMRIB Software Library*
+# FMRIB Software Library - FSL
 
-**ToDo** Falta mayor descripción sobre FSL, (qué hace y para qué se usa)
+FSL es una libreria _open access_ de herramientas para el análisis de imagenes de resonancia magnética, desarrollada por investigadores de la Universidad de Oxford. Al día de hoy cuenta con una colección extensa para el análisis y procesamiento de imágenes estructurales, pesadas a difusión (DWI) y funcionales (fMRI). La librería FSL no le hace el feo a nadie y la puedes descargar en cualquier sistema operativo Linux, macOS o Windows (bueno, poquito a windows, hay que hacerlo mediante WSL). En este [link](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation) te dicen como paso a paso.
+
+## Herramientas
+En esta sección estan las herramientas más utilizadas de FSL y una breve introducción de qué hace. 
+
+### Imágenes estructurales
++ [fsl_anat](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/fsl_anat) : si lo que buscas es una manera directa de procesar tus imágenes T1w, esta es una opción. El pipeline tiene la ventaja de que envuelve todas las herramientas de abajo.  
++ [BET](./FSL:-Brain-extraction-tool-BET) : esta herramienta elimina todo lo que no sea tejido de cerebro en la imágen, así como las superficies del cráneo. 
++ [FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST) : realiza una segmentación de los diferentes tejidos del cerbero, ya sea sustancia gris, blanca, liquido cefaloraquídeo, etc. 
++ [FIRST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FIRST/UserGuide) : por otro lado, esta herramienta segmenta areas subcorticales. 
++ [FLIRT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FLIRT) : es una herramienta robusta para registrar imágenes de manera lineal y no lineal con [FNIRT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FNIRT).
+
+### Imágenes funcionales
++ [FEAT](./FEAT) : herramienta bastante extensa y robusta para procesar y analizar datos funcionales. 
++ [MELODIC](./FSL:-Melodic) : sirve para realizar un análisis de componentes independientes. 
+
+### Imágenes difusión
++ [FDT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FDT) : es una herramienta para el análisis de las DWI y lo puedes correr desde una interfaz gráfica o desde la terminal. Este pipeline incluye eddy, ajuste de tensores y tractografía. 
++ [TBSS](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/TBSS) : esta herramienta proyecta todos los mapas de FA de todos los sujetos de estudio (a partir de un registro no-lineal) en un "esqueleto" de FA promedio. 
++ [EDDY](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/eddy) : forma parte fundamental del preprocesamiento, ya que corrige tanto el moviemiento del sujetoo como las distorsiones generadas por los cambios en los gradientes de difusion. 
++ [TOPUP](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup) : a la par de eddy, esta herramienta esta diseñada para corregir las distorsiones causadas por las inhomogeneidades del campo magnético. Por ejemplo, si adquirimos las imágenes en una dirección postero-anterior, la imágen resultante tendrá la distorsión notoria en la parte mas anterior (donde parece que la cabeza tiene un chipote gigante). 
+
+⭐ Recuerda que si eres miembro de la wiki y usas algunas de estas herramientas puedes colaborar generando nuevas entradas con tus mejores tips!
+
+
+***
 
 ## Manejo de versión de FSL
 
-Primero debes definir la versión de FSL que utilizarás. La versión por default es la 4, pero tenemos la posibilidad de utilizar la versión 5. Decide por una y siempre realiza todos tus análisis en ella.
-
-### Cambio de versión de FSL
-
-Para cambiar la versión de FSL se pueden usar alias dentro de una terminal en nuestra sesión.
-
-La combinación de teclas para el acceso directo a la terminal es:
-
-    Ctrl+Alt+t
-
-Esto abre una ventana en nuestra sesión gráfica actual. En ella está definido por default FSL 5. Para cambiar a FSL 6.0.2 el alias a usar es:
-
-    fsl602
-
-A su vez para regresar a que FSL 4 se usa:
-
-    fsl4
-
-Para versiones específicas existen los siguientes alias:
+Gracias a los [módulos](./Modules) ya no tendrás conflicto entre versiones. Hasta el momento (Abril 2024) hay dos versiones en el Cluster:
 ```
-fsl506
-fsl509
-fsl511
-fsl4
+module avail fsl
+
+fsl/6.0.7.1
+fsl/6.0.7.4
 ```
-
-
-### Cambiar a FSL 5 por default
-
-Si lo que deseamos es mantener FSL 5 como la versión determinada, necesitamos modificar el archivo __.bashrc__ este es el archivo que maneja nuestras configuraciones. Podemos modificarlo con
-
-    gedit ~/.bahsrc
-
-A este archivo es necesario agregar al final
-
-    export FSL5_SETUP_FILE=/home/inb/lconcha/fmrilab_software/tools/setup_fsl5
-    source $FSL5_SETUP_FILE
-
-Así cada vez que iniciemos sesión el FSL predeterminado será el __FSL 5__.
-
-## Correr trabajo localmente
-
-En el caso que se necesite correr un trabajo fuera del clúster, es necesario quitar la variable __FSLPARALLEL__ esto funciona en la terminal dónde se deshabilita y es ahí dónde el comando __fsl__ se debe utilizar.
-
-     unset FSLPARALLEL
-
-## Herramientas contenidas en FSL
-+ [FEAT](./FEAT)
-+ [BET](./FSL:-Brain-extraction-tool-BET)
-+ [Melodic](./FSL:-Melodic)
+Lo unico que tienes que hacer es elegir la version con la que quieras trabajar y mandarla a llamar con `module load`. Como sugerencia, realiza tus análisis siempre con una misma versión. 
 
 
 ## Algunos tips del uso de FSL
