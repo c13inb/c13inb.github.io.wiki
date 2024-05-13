@@ -21,7 +21,7 @@ module load brkraw/0.3.11
 Y ahora puedes ejecutar la conversion de la siguiente manera:
 
 ```
-brkraw tonii 20220104_085643_INB_C13_hluna_irm150d_rata64A_INB_C13_hluna_1_1/ -o ./64A_dwi -r 1 -s 6
+brkraw tonii $BRUKERFOLDER -o ./64A_dwi -r 1 -s $SCANNUMBER
 ```
 En otras palabras:
 
