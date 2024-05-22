@@ -15,7 +15,8 @@ singularity run --nv $designer_container \
   -mask \
   -denoise \
   -rpe_pair bids/sub-26651/fmap/sub-26651_acq-hb_epi.nii.gz \
-  -pe_dir AP bids/sub-26651/dwi/sub-26651_acq-hb_dwi.nii.gz \
+  -pe_dir AP \
+  bids/sub-26651/dwi/sub-26651_acq-hb_dwi.nii.gz \
   outputdesigner.nii
 ```
 
