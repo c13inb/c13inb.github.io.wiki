@@ -19,7 +19,7 @@ Este método es anticuado y sub-óptimo, pero lo único que se puede hacer en ca
 ## Reacomodo de la tabla de gradientes para la compatibilidad de mrtrix
 Si queremos usar mrtrix debemos cambiar el formato de la tabla de gradientes a como le gusta a mrtrix. Para ello usamos: 
 
-``` inb_mrtrix_nii2mif.sh ```
+``` mrconvert -fslgrad dwi.bvec dwi.bval dwi.nii.gz dwi.mif ```
 
 El formato preferido de mrtrix es ``` .mif ```, pero es perfectamente feliz leyendo  ``` .nii ``` y ```.nii.gz ```, así que por comodidad utilizamos estos últimos. Esto quiere decir que no vamos a generar ningún archivo ``` .mif ```, pero sí nuestra tabla de gradientes. Entonces vamos a engañar un poco al script para que no genere el archivo ``` . mif ```, utilizando la opción ``` -onlyGrads ```. Por ejemplo:
 
