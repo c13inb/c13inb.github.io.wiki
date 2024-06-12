@@ -25,5 +25,5 @@ El formato preferido de mrtrix es ``` .mif ```, pero es perfectamente feliz leye
 
 ``` inb_mrtrix_nii2mif.sh dwi_ec.nii.gz dwi_ec.mif dwi.bvec dwi.bval -flip_y -flip_z -onlyGrads ```
 
-Esto generará el archivo ``` dwi_ec_encoding.b ``` en el cual el sentido de los componentes  ``` y ``` y  ``` z ``` de los gradientes están invertidos. Esto se requiere por el cambio de formato, y es dependiente de cada protocolo de imagen. Para saber qué componentes hay que invertir se hace por ensayo y error.
+Esto generará el archivo ``` dwi_ec_encoding.b ``` en el cual el sentido de los componentes  ` y` y  `z` de los gradientes están invertidos. Esto se requiere por el cambio de formato, y es dependiente de cada protocolo de imagen. Para saber qué componentes hay que invertir se hace por ensayo y error.
 
