@@ -395,7 +395,9 @@ Ahora, para visualizar tus fixels vamos a necesitar el archivo `dwi_MRDS_Diff_BI
 ```
 mrview 64A_dwi.nii.gz -fixel.load dwi_MRDS_Diff_BIC_PDDs_CARTESIAN.nii
 ```
-Te recomiendo que primero mejor escales tus PDD's de acuerdo al tamaño de cada tensor/compartimento. Esto con el fin de mejorar la visualización por voxel. Puedes escalarlos usando el siguiente script:
+<img width="946" alt="Captura de pantalla 2024-06-17 a la(s) 10 54 22 a m" src="https://github.com/c13inb/c13inb.github.io/assets/129544525/ca56181e-5048-4c5a-9468-e8614494285b">
+
+También puedes escalar tus PDD's de acuerdo al tamaño de cada tensor/compartimento para entender mejor la distribución de estos por voxel. Puedes hacerlo usando el siguiente script:
 ```
 #!/bin/bash
 
@@ -409,7 +411,7 @@ mrconvert -coord 3 0:2 $PDDs ${tmpDir}/PDD_0.mif
 mrconvert -coord 3 3:5 $PDDs ${tmpDir}/PDD_1.mif
 mrconvert -coord 3 6:8 $PDDs ${tmpDir}/PDD_2.mif
 
-mrinfo $NUMCOMP
+mrinfo $COMPSIZE
 
 mrconvert -coord 3 0 $COMPSIZE ${tmpDir}/fraction_0.mif
 mrconvert -coord 3 1 $COMPSIZE ${tmpDir}/fraction_1.mif
@@ -432,5 +434,6 @@ Ahora sí visualizamos esos fixels escalados:
 mrview 64A_dwi.nii.gz -fixel.load scaled_PDDs.nii
 ```
 
+<img width="946" alt="Captura de pantalla 2024-06-17 a la(s) 10 54 01 a m" src="https://github.com/c13inb/c13inb.github.io/assets/129544525/0283b442-f15d-4c51-a98f-b931aa93e981">
 
 
