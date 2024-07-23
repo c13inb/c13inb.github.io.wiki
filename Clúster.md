@@ -1,5 +1,8 @@
 El término clúster (del inglés cluster, "grupo" o "racimo") se aplica a los conjuntos o conglomerados de computadoras construidos mediante la utilización de hardwares comunes y que se comportan como si fuesen una única computadora.
 
+El clúster de cómputo del INB se llama `Don Clusterio`.
+
+
 # Cambio de contraseña (password):
 Cada usuario puede cambiar su contraseña, y es recomendable hacerlo con cierta periodicidad. Utiliza una contraseña fuerte, que use letras mayúsculas y minúsculas, números y caracteres especiales. 
 
