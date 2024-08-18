@@ -35,6 +35,7 @@
     + [Tractografía](./MRtrix3:-Tractografía)
     + [Multi-tensor](./DWMRI:-Multi-tensor)
     + [Registro](./DWMRI:-Registro)
+  + [FIJI - Análisis histológico](./FIJI)
   + Herramientas Software
     + [rclone](./rclone)
     + [X2Go](./X2Go)
