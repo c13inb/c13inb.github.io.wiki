@@ -15,4 +15,9 @@ En el siguiente [link](https://imagej.net/software/fiji/downloads) podrás encon
 
 ## Análisis de imágenes
 
-Structure Tensor
+[Tensor de Estructura (Structure Tensor)](./TensorEstructura) es una herramienta que se utiliza para procesar y analizar la información direccional y de coherencia local de una imagen. Es un método análogo al tensor de difusión de la resonancia magnética sensible a difusión, pero aplicado en imágenes histológicas. En el link encontraras mas información y un tutorial de como aplicarlo.
+
+
+
+
+
