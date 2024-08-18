@@ -35,6 +35,7 @@
     + [Multi-tensor](./DWMRI:-Multi-tensor)
     + [Registro](./DWMRI:-Registro)
   + [FIJI - Análisis histológico](./FIJI)
+    + [Tensor de Estructura](./TensorEstructura)
   + Herramientas Software
     + [rclone](./rclone)
     + [X2Go](./X2Go)
