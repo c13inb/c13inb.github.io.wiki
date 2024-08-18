@@ -1,0 +1,18 @@
+**FIJI** (**F**IJI **I**s **J**ust **I**mageJ) es una herramienta muy útil para el procesamiento y análisis de imágenes, especialmente histológicas. En esta entrada abordaremos algunas de sus características principales. 
+
+Este software esta lleno de opciones para procesar las imágenes y ademas cuenta con una librería muy vasta de plugins para realizar diferentes tipos de análisis. Toda la comunidad que desee compartir sus trucos en FIJI para sus análisis es bienvenido a colaborar en esta wiki!
+
+### Descarga FIJI
+En el siguiente [link](https://imagej.net/software/fiji/downloads) podrás encontrar los enlaces de descarga dependiendo de tu sistema operativo.
+
+### Tutoriales de supervivencia
+
+* Videos en su canal de YouTube [aquí](https://www.youtube.com/@fijichannel) 
+* Tutoriales y guias básicas de procesos y análisis [aquí](https://imagej.net/imaging/index)
+
+
+***
+
+## Análisis de imágenes
+
+Structure Tensor
