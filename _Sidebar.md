@@ -23,7 +23,6 @@
        * [MRtrix3](./MRtrix3)
        * [FreeSurfer](./Grosor-cortical)
        * [BIDS](./BIDS)
-       * [FIJI](./FIJI)
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
