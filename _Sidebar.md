@@ -17,6 +17,7 @@
     + [Módulos](./Modules)
     + [Uso del clúster](./Clúster:-Uso-del-clúster)
     + [Errores del clúster](./Clúster:-Errores-del-clúster)
+    + [Agilizando tu sesión](./Cluster:XDG)
   + [Procesamiento de Imágenes](./Procesamiento-Imagen)
     + [Herramientas](./Procesamiento-Imagen)
        * [FSL](./FSL)
