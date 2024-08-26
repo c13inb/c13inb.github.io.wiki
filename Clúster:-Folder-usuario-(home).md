@@ -47,6 +47,8 @@ En distribuciones modernas de linux (como ubuntu), la carpeta de configuración 
 
 Usa el script `inb_config_XDG.sh` para mover tus carpetas de configuración a un disco duro local. 
 
+:information_source: [CHECA AQUÍ UN TUTORIAL](./Cluster:XDG) :smile: 
+
 
 ```
 Uso: inb_config_XDG.sh </misc/DISCO/USUARIO/newXDG>
