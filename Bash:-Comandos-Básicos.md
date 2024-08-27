@@ -41,7 +41,7 @@ echo Hello world!
 ## Hello world!
 ```
 
-## pdw = print working directory
+## pwd = print working directory
 Si necesitas saber en que directorio estas tranajando, este comando lo que hace es que imprime tu actual directorio 
 ```
 pwd
