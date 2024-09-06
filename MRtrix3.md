@@ -24,4 +24,4 @@ Carga la versión que deseas con `module load mrtrix/...`. Ten en cuenta que tod
 
 + [Anatomically constrained tractography (ACT)](./MRtrix:-ACT)
 
-+ [Sacar AFD de un tracto](./MRtrix:-afdfromtck)
++ [Sacar AFD de un tracto](https://hackmd.io/@lconcha/ry2S2Fun0)
