@@ -23,3 +23,5 @@ Carga la versión que deseas con `module load mrtrix/...`. Ten en cuenta que tod
 + [Deconvolución esférica de la señal DWI](./MRtrix:-DE)
 
 + [Anatomically constrained tractography (ACT)](./MRtrix:-ACT)
+
++ [Sacar AFD de un tracto](./MRtrix:-afdfromtck)
