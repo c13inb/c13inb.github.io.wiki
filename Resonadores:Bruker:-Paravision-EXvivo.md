@@ -18,4 +18,4 @@ Operación del programa Paravision para la adquisición de imágenes ex-vivo
 
 9.- Para iniciar la secuencia, se da clic en apply y posteriormente, en continue.
 
-10.- Si queremos supervisar a distancia el progreso de la adquisición, esto se puede realizar con la aplicación de Teamviewer. Llamando a un terminal Ctrl + Alt + T y escribiendo en esta teamviewer. Lo que nos habilitará una ventana con un id y un password para ingresar en otro dispositivo.
+10.- Si queremos supervisar a distancia el progreso de la adquisición, esto se puede realizar con la aplicación de teamviewer o similar (rust-desktop está bueno). Llamando a un terminal Ctrl + Alt + T y escribiendo en esta teamviewer. Lo que nos habilitará una ventana con un id y un password para ingresar en otro dispositivo.
