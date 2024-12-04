@@ -10,7 +10,7 @@ En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, lo
 Es importante que periódicamente revises que tus respaldos sí se estén haciendo. Localiza algún archivo que hayas generado la semana pasada, por ejemplo, y búscalo en los respaldos.
 
 # Dónde están los respaldos
-Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre de usuario. Una vez en `tesla`, encontrarás los respaldos de `/misc` en la carpeta `/bak.misc`. Dentro de ella, verás diferentes versiones temporales de los respaldos (los últimos 3 días, uno para la semana pasada, y uno para cada uno de los dos meses anteriores).
+Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre de usuario (no sabes ssh? pícale [aquí](./SSh). Una vez en `tesla`, encontrarás los respaldos de `/misc` en la carpeta `/bak.misc`. Dentro de ella, verás diferentes versiones temporales de los respaldos (los últimos 3 días, uno para la semana pasada, y uno para cada uno de los dos meses anteriores).
 
 ![image](https://github.com/user-attachments/assets/470d1e73-f53a-40cc-8895-949e1ba6c592)
 
