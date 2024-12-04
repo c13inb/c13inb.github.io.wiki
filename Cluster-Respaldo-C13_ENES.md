@@ -16,7 +16,7 @@ Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre
 
 :information_source: Los datos de cada PC se guardan en una carpeta que tiene su nombre. Por ejemplo, `/misc/mansfield` está en las carpetas `/bak.misc/mansfield-*`. Por lo tanto, no esperes encontrar (por ejemplo) datos que estaban en `/misc/carr` dentro de `/bak.misc/lauterbur-*`.
 
-![image](https://github.com/user-attachments/assets/8532a2a6-c318-4aba-948d-1278cf0e6644)
+![image](https://github.com/user-attachments/assets/0ee93893-d1ea-4a76-b4af-3425680ae023)
 
 
 :warning: La primera vez que navegas por las carpetas de `/bak.misc` habrá un rezago (se tarda), porque el sistema debe armar el árbol de directorios. Espera alrededor de un minuto antes de espantarte de que no funciona. Las siguientes llamadas a `ls` serán más ágiles.
