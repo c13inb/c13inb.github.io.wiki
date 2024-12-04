@@ -18,7 +18,7 @@ Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre
 
 :warning: La primera vez que navegas por las carpetas de `/bak.misc` habrá un rezago (se tarda), porque el sistema debe armar el árbol de directorios. Espera alrededor de un minuto antes de espantarte de que no funciona. Las siguientes llamadas a `ls` serán más ágiles.
 
-:question: Qué pasa si no veo los respaldos? Lo más seguro es que el sistema está "desmontado". Esto sucederá después de apagones del cluster. No te desesperes. Avísale a Luis.
+:question: Qué pasa si no veo los respaldos? Lo más seguro es que el sistema está "desmontado". Esto sucederá después de apagones del cluster. No te desesperes. Avísale a Luis. Si estás segura/o que tu disco no se está respaldando, avísale a Luis, que seguramente olvidó agregarlo a la lista de discos a respaldar.
 
 # Datos antiguos
 
