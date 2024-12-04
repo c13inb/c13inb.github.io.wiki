@@ -2,4 +2,4 @@ Las carpetas HOME de todos los usuarios se respaldan automáticamente todas las 
 
 LOS RESPALDOS DE DATOS SON RESPONSABILIDAD DE LOS USUARIOS, NO DE DON CLUSTERIO.
 
-Los usurios del laboratorio C13 y las de la Dra. García-Gomar (ENES-J) tienen un sistema especial de respaldos, documentado [aquí](./Cluster-Respaldo-C13_ENES). **Los usuarios de otros laboratorios son responsables de sus propios respaldos**. Platiquen con su jefe/jefa sobre opciones.
+Los usuarios del laboratorio C13 y las de la Dra. García-Gomar (ENES-J) tienen un sistema especial de respaldos, documentado [aquí](./Cluster-Respaldo-C13_ENES). **Los usuarios de otros laboratorios son responsables de sus propios respaldos**. Platiquen con su jefe/jefa sobre opciones.
