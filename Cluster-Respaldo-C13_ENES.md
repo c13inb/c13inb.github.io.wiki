@@ -3,7 +3,7 @@
 
 
 # Respaldos del laboratorio C13 y ENES-J
-Los respaldos se realizan periodicamente, preferentemente en horarios que no coincidan con el uso del clúster.
+Los respaldos de las **carpetas dentro de `/misc`** se realizan periodicamente, preferentemente en horarios que no coincidan con el uso del clúster.
 En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, los archivos en la carpeta `Virtual Box` y los archivos contenidos en carpeta con nombre `nobackup`, `TMP*`, `tmp*`, o `temporal*`. Tampoco se respalda `Dropbox`.
 
 # Revisa tus respaldos!
