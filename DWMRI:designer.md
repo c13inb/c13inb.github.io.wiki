@@ -28,3 +28,5 @@ El switch `--nv` permite a singularity utilizar CUDA. No es necesario usarlo si 
 
 La mejoría de Designer2 con respecto a `dwifslpreproc` es notoria.
 ![alt text](images/designervsmrtrix.png)
+
+:information_source: Hice una tabla comparativa de denoisers que puede consultarse en [este pdf](./images/denoisers.pdf).
