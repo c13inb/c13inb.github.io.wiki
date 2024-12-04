@@ -10,11 +10,11 @@ En el respaldo se exceptuan los datos  que se encuentran en la carpeta `tmp`, lo
 Es importante que periódicamente revises que tus respaldos sí se estén haciendo. Localiza algún archivo que hayas generado la semana pasada, por ejemplo, y búscalo en los respaldos.
 
 # Dónde están los respaldos
-Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre de usuario (no sabes ssh? pícale [aquí](./SSh). Una vez en `tesla`, encontrarás los respaldos de `/misc` en la carpeta `/bak.misc`. Dentro de ella, verás diferentes versiones temporales de los respaldos (los últimos 3 días, uno para la semana pasada, y uno para cada uno de los dos meses anteriores).
+Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre de usuario (no sabes ssh? pícale [aquí](./SSh). Una vez en `tesla`, encontrarás los respaldos de `/misc` en la carpeta `/bak.misc`. Dentro de ella, verás diferentes versiones temporales de los respaldos (los últimos 3 días, uno para la semana pasada, y uno para cada uno de los dos meses anteriores). Mira un ejemplo:
 
 ![image](https://github.com/user-attachments/assets/470d1e73-f53a-40cc-8895-949e1ba6c592)
 
-:information_source: Los datos de cada PC se guardan en una carpeta que tiene su nombre. Por ejemplo, `/misc/mansfield` está en las carpetas `/bak.misc/mansfield-*`. Por lo tanto, no esperes encontrar (por ejemplo) datos que estaban en `/misc/carr` dentro de `/bak.misc/lauterbur-*`.
+:information_source: Los datos de cada PC se guardan en una carpeta que tiene su nombre. Por ejemplo, `/misc/mansfield` está en las carpetas `/bak.misc/mansfield-*`. Por lo tanto, no esperes encontrar (por ejemplo) datos que estaban en `/misc/carr` dentro de `/bak.misc/lauterbur-*`. Mira un ejemplo:
 
 ![image](https://github.com/user-attachments/assets/0ee93893-d1ea-4a76-b4af-3425680ae023)
 
