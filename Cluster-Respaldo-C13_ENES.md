@@ -12,11 +12,15 @@ Es importante que periódicamente revises que tus respaldos sí se estén hacien
 # Dónde están los respaldos
 Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre de usuario. Una vez en `tesla`, encontrarás los respaldos de `/misc` en la carpeta `/bak.misc`. Dentro de ella, verás diferentes versiones temporales de los respaldos (los últimos 3 días, uno para la semana pasada, y uno para cada uno de los dos meses anteriores).
 
+![image](https://github.com/user-attachments/assets/470d1e73-f53a-40cc-8895-949e1ba6c592)
+
+:information_source: Los datos de cada PC se guardan en una carpeta que tiene su nombre. Por ejemplo, `/misc/lauterbur` está en las carpetas `/bak.misc/lauterbur-*`. Por lo tanto, no esperes encontrar datos que estaban en `/misc/carr` dentro de `/bak.misc/lauterbur-*`.
+
 :warning: La primera vez que navegas por las carpetas de `/bak.misc` habrá un rezago (se tarda), porque el sistema debe armar el árbol de directorios. Espera alrededor de un minuto antes de espantarte de que no funciona. Las siguientes llamadas a `ls` serán más ágiles.
 
 :question: Qué pasa si no veo los respaldos? Lo más seguro es que el sistema está "desmontado". Esto sucederá después de apagones del cluster. No te desesperes. Avísale a Luis.
 
 # Datos antiguos
 
-Para los datos que fueron procesados con mucha aterioridad y no estén actualmente en uso, es recomendable que se compriman y se guarden en DVD's para poder ser removidos de los discos que están activos en el clúster y, si es posible, hasta de los respaldos en los dispositivos [NAS](http://es.wikipedia.org/wiki/Network-attached_storage).
+Para los datos que fueron procesados con mucha aterioridad y no estén actualmente en uso, es recomendable que se compriman y le avises a Luis para poder ser removidos de los discos que están activos en el clúster.
 
