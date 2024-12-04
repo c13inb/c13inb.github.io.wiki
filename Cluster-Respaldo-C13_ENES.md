@@ -27,5 +27,5 @@ Para ver los respaldos, debes hacer `ssh` a la computadora `tesla` con tu nombre
 
 # Datos antiguos
 
-Para los datos que fueron procesados con mucha aterioridad y no estén actualmente en uso, es recomendable que se compriman y le avises a Luis para poder ser removidos de los discos que están activos en el clúster.
+Para los datos que fueron procesados con mucha aterioridad y no estén actualmente en uso, es recomendable que se compriman y le avises a Luis para poder ser removidos de los discos que están activos en el clúster. Luis tiene discos viejos con datos de ex-alumnos. Si los necesitas, avísale.
 
