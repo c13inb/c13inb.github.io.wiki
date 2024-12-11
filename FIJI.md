@@ -9,6 +9,7 @@ En el siguiente [link](https://imagej.net/software/fiji/downloads) podrás encon
 
 * Videos en su canal de YouTube [aquí](https://www.youtube.com/@fijichannel) 
 * Tutoriales y guias básicas de procesos y análisis [aquí](https://imagej.net/imaging/index)
+* Cómo hacer _stitching_ (mosaicos) con [Fiji-stitching](./Fiji:stitching])
 
 
 ***
