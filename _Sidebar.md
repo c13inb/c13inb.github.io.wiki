@@ -35,6 +35,7 @@
     + [Tractografía](./MRtrix3:-Tractografía)
     + [Multi-tensor](./DWMRI:-Multi-tensor)
     + [Registro](./DWMRI:-Registro)
+    + [DSIstudio](./DWMRI:DSIstudio)
   + [FIJI - Análisis histológico](./FIJI)
     + [Tensor de Estructura](./TensorEstructura)
   + Herramientas Software
