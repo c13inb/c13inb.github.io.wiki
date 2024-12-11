@@ -38,6 +38,7 @@
     + [DSIstudio](./DWMRI:DSIstudio)
   + [FIJI - Análisis histológico](./FIJI)
     + [Tensor de Estructura](./TensorEstructura)
+    + [Stitching](./Fiji:stitching)
   + Herramientas Software
     + [rclone](./rclone)
     + [X2Go](./X2Go)
