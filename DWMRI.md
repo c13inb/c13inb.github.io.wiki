@@ -5,6 +5,7 @@ Procesar datos de imágenes de difusión es bastante complicado, y hay muchos as
 + [Preprocesamiento en roedores](./DWMRI:-Preprocesamiento-roedores)
 + [Preprocesamiento con Designer](./DWMRI:designer)
 + [Tractografía](./MRtrix3:-Tractografía) con MRtrix3.
++ [DSIstudio](./DWMRI:DSIstudio)
 + [Multi-resolution discrete-search](./DWMRI:-Multi-tensor)
 + [Registro](./DWMRI:-Registro)
 + [Resonador GE](./DWI_GE)
