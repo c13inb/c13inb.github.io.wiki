@@ -148,6 +148,7 @@ Las siguientes páginas de la wiki incluyen algunos tutoriales para el uso bási
 * [Desconexión de la antena de superficie 2x2 y conexión de la antena cryo.](./Resonadores:Bruker:-Conexión-Cryo)
 * [Operación del programa Paravision para la adquisición de imágenes ex-vivo.](./Resonadores:Bruker:-Paravision-EXvivo)
 * [Sintonización de la antena de volumen, para escaneos con antena de superficie 2x2.](./Resonadores:Bruker:-Wobble-Superficie)
++ [Generar mapas de B1](./Bruker-B1Map.md)
 
 # Checklists para uso del resonador
 Las siguientes ligas contienen algunos google docs con checklist útiles para el cambio de antenas y uso del resonador.
