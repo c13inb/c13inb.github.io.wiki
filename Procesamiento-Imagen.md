@@ -36,4 +36,4 @@ ImageJ/FIJI es un software para analizar, procesar, editar y visualizar imágene
 + [Traslado de imágenes](./Procesamiento-imagen:-Traslado)
 + Convertir de [DICOM a NIFTI](./Procesamiento-Imagen:-De-DICOM-a-NIFTI)
 + Convertir de [PARREC a NIFTI](./Procesamiento-Imagen:-De-PARREC-a-NIFTI)
-+ Utilizar dcm2bids 
++ Utilizar [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids)
