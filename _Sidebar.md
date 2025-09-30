@@ -24,6 +24,7 @@
        * [MRtrix3](./MRtrix3)
        * [FreeSurfer](./Grosor-cortical)
        * [BIDS](./BIDS)
+          + [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids)
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
