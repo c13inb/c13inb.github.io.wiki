@@ -1,0 +1,1 @@
+* Ir a como usar [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids) en Don Clusterio
