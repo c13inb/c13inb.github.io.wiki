@@ -84,7 +84,7 @@ module load dcm2niix
 module load dcm2bids
 ```
 
-Ahora para que no se secuestre tu computadora hay que armar un scriptcito con formato para qsub ( el siguiente script lo nombre script_dcm2bids.sh pero puedes nombrarlo como gustes, solo no olvides que debe terminar en .sh)
+Ahora, para que no se secuestre tu computadora hay que armar un scriptcito con formato para qsub ( el siguiente script lo nombre script_dcm2bids.sh pero puedes nombrarlo como gustes, solo no olvides que debe terminar en .sh)
 
 ```
 #!/bin/bash
@@ -103,3 +103,6 @@ Y listo, ahora somete con qsub asi:
 
 `qsub script_dcm2bids.sh ` 
 
+Revisa el estado de tu jon con el comando 
+
+`qstat`
