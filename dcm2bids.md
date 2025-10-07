@@ -65,7 +65,9 @@ Es necesario tener el archivo de configuración en formato json para que se pued
 }
 ```
 
-Si estás viendo esta entrada y existe otra versión de dcm2bids instalada en Don Clusterio, en las páginas de [BIDS](https://unfmontreal.github.io/Dcm2Bids/3.2.0/how-to/create-config-file/) encontrarás el ejemplo actual para hacer tu config.json. También si la naturaleza del archivo es otro diferente a resonancias, puedes encontrar la información de cómo especificar en tu json tus [archivos](https://bids-specification.readthedocs.io/en/stable/appendices/entity-table.html) para que se integren en la jerarquía BIDS. 
+Algo que no es intuitivo, es que el nombre que va en SeriesDescription es el nombre de la secuencia al momento de la adquisición. Es decir, si en paravision o en la interfaz del GE o el Philips la secuencia se llamaba 3D_MP-RAGE Super Duper, ese es el nombre del SeriesDescription, no el de la carpeta de los dicom o los Bruker, que quizás por ser directorio se nombró 3d_mp-rage_super_duper.
+
+Si estás viendo esta entrada y existe otra versión de dcm2bids instalada en Don Clusterio, en las páginas de [BIDS](https://unfmontreal.github.io/Dcm2Bids/3.2.0/how-to/create-config-file/) encontrarás el ejemplo actual para hacer tu config.json (busca la versión del dcm2bids que estás utilizando). También si la naturaleza del archivo es otro diferente a resonancias, puedes encontrar la información de cómo especificar en tu json tus [archivos](https://bids-specification.readthedocs.io/en/stable/appendices/entity-table.html) para que se integren en la jerarquía BIDS. 
 
 Estas primeras dos líneas, no se encuentran en la página de BIDS, pero va a ayudar a que se compriman los archivos a formato nifti 
 
@@ -93,7 +95,7 @@ Ahora, para que no se secuestre tu computadora hay que armar un scriptcito con f
 module load dcm2niix/1.0.20250505
 module load dcm2bids/3.2.0
 
-dcm2bids --d /misc/compu/usuario/carpeta_con_archivos -p 01 -s 01 --config /misc/compu/usuario/config.json -o  /misc/compu/usuario/output --force_dcm2bids -l DEBUG
+dcm2bids -d /misc/compu/usuario/carpeta_con_archivos -p 01 -s 01 --config /misc/compu/usuario/config.json -o  /misc/compu/usuario/output --force_dcm2bids -l DEBUG
 
 ```
 
