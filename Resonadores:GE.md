@@ -14,6 +14,8 @@ Quieres más opciones para usar rsync, encuentralas [aqui](https://linux.die.net
 
 Te pedirá tu contraseña para entrar a Don Clusterio y listo, solo espera a que se pase. 
 
-### **No olvides borrar el directorio que guardaste en Charon, ya que el hecho de que esté en Horos y en un directorio aparte, duplica el espacio que está ocupando el directorio de tu participante.** 
+Después de tener tus archivos en el clúster, podrás usar las herramientas de [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids) disponibles. 
 
-## También tienes que enviar desde la interfaz de GE a Fujipacs, para que se guarde tu participante en el almacenamiento de la nube de la URM. 
+### **No olvides** 
+* Borrar el directorio que guardaste en Charon, ya que el hecho de que esté en Horos y en un directorio aparte, duplica el espacio que está ocupando el directorio de tu participante.
+* Enviar desde la interfaz de GE a Fujipacs, para que se guarde tu participante en el almacenamiento de la nube de la URM. 
