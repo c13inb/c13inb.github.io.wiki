@@ -26,6 +26,7 @@
        * [BIDS](./BIDS)
           + [dcm2bids](https://github.com/c13inb/c13inb.github.io/wiki/dcm2bids)
        * [fmriprep (contenedor)](./fmriprep-(contenedor))
+       * [CONN](./CONN_para_analisis_rsfMRI)
     + [Transformación de datos](./Procesamiento-Imagen?id=Transformación-de-Datos)
   + [fMRI](./fMRI)
     + [FEAT](./FEAT)
