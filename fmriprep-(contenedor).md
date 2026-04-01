@@ -21,7 +21,7 @@ Carga primero apptainer
 
 Ya en el directorio donde vayas a trabajar (recuerda que nunca en home) vas a escribir el comando segun la version que quieras descargar:
 
-fmriprep 20.2.0
+fmriprep 20.0.0
 
 `apptainer build fmriprep-20.2.0.sif docker://poldracklab/fmriprep:20.2.0` 
 
